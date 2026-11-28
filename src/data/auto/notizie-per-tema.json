@@ -309,6 +309,14 @@
       "fonte_id": "comune_torino"
     },
     {
+      "id": "8bdbb5a3049f",
+      "titolo": "Il PalaGinnastica di via Pacchiotti intitolato a Patrizia Signor, tra commozione e memoria condivisa",
+      "link": "https://www.comune.torino.it/novita/comunicati/palaginnastica-via-pacchiotti-intitolato-patrizia-signor-commozione-memoria",
+      "data": "2026-11-28T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
       "id": "2b6234975ba4",
       "titolo": "Concerto di Anna (15 dicembre 2026) e concerto de Il Volo (19 dicembre 2026) presso Inalpi Arena - convocazione per assegnazione posteggi e rilascio concessioni temporanee",
       "link": "https://www.comune.torino.it/novita/notizie/concerto-anna-15-dicembre-2026-concerto-de-volo-19-dicembre-2026-presso-inalpi",
@@ -451,12 +459,136 @@
       "data": "2026-11-09T12:00:00+00:00",
       "fonte": "Comune di Torino",
       "fonte_id": "comune_torino"
+    }
+  ],
+  "agricoltura": [
+    {
+      "id": "8bdbb5a3049f",
+      "titolo": "Il PalaGinnastica di via Pacchiotti intitolato a Patrizia Signor, tra commozione e memoria condivisa",
+      "link": "https://www.comune.torino.it/novita/comunicati/palaginnastica-via-pacchiotti-intitolato-patrizia-signor-commozione-memoria",
+      "data": "2026-11-28T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "38e6a57114c5",
+      "titolo": "Nuovi investimenti per le scuole cittadine: al via interventi per 1,75 milioni di euro",
+      "link": "https://www.comune.torino.it/novita/comunicati/nuovi-investimenti-per-scuole-cittadine-al-via-interventi-per-175-milioni-euro",
+      "data": "2026-11-25T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "4a569098328d",
+      "titolo": "Gruppo Tra Dialogo e Confini",
+      "link": "https://www.comune.torino.it/novita/notizie/gruppo-dialogo-confini-0",
+      "data": "2026-11-25T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "cdaafd4a0a5a",
+      "titolo": "Ridurre, riusare, riparare: sedici progetti per dare nuova vita a materiali e risorse",
+      "link": "https://www.comune.torino.it/novita/comunicati/ridurre-riusare-riparare-sedici-progetti-per-dare-nuova-vita-materiali-risorse",
+      "data": "2026-11-24T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "3bc4122a6a78",
+      "titolo": "Boom per il vino piemontese, cresce l'export in controtendenza con il dato nazionale",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/boom-per-vino-piemontese-cresce-lexport-controtendenza-dato-nazionale",
+      "data": "2026-11-20T15:14:48+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "a2c0ec2b878f",
+      "titolo": "Patto per la lettura, primo incontro in Regione",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/patto-per-lettura-primo-incontro-regione",
+      "data": "2026-11-16T16:13:11+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "4e73fabee2df",
+      "titolo": "Cultura, 1,4 milioni per sostenere altri 80 progetti",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/cultura-14-milioni-per-sostenere-altri-80-progetti",
+      "data": "2026-11-10T13:47:44+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
     },
     {
       "id": "1290b15351f7",
       "titolo": "Incontro con il Console Generale della Repubblica Popolare di Cina Chenggang Zang",
       "link": "https://www.regione.piemonte.it/web/pinforma/notizie/incontro-console-generale-della-repubblica-popolare-cina-chenggang-zang",
       "data": "2026-11-06T18:00:00+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "9b8f4bfd5bc7",
+      "titolo": "Il Ddl ColtivaItalia è legge: filiere, allevamento, insediamento dei giovani, moratoria sui mutui, contrasto alla peste suina",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/ddl-coltivaitalia-legge-filiere-allevamento-insediamento-dei-giovani-moratoria-sui-mutui-contrasto",
+      "data": "2026-11-05T15:23:15+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "0d788fd8b4b9",
+      "titolo": "Stati generali della Logistica: focus su infrastrutture e competitività del Nord - Ovest",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/stati-generali-della-logistica-focus-infrastrutture-competitivita-nord-ovest",
+      "data": "2026-10-29T15:28:58+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "b3966324b156",
+      "titolo": "Agricoltura, 8 milioni al Piemonte per abbattere i costi del gasolio",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/agricoltura-8-milioni-al-piemonte-per-abbattere-costi-gasolio",
+      "data": "2026-10-28T15:50:05+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "665163242fe8",
+      "titolo": "Quinta variazione di Bilancio: nuove risorse per personale, servizi e contenzioso movida",
+      "link": "https://www.comune.torino.it/novita/comunicati/quinta-variazione-bilancio-nuove-risorse-per-personale-servizi-contenzioso",
+      "data": "2026-10-19T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    }
+  ],
+  "fondi-europei": [
+    {
+      "id": "8bdbb5a3049f",
+      "titolo": "Il PalaGinnastica di via Pacchiotti intitolato a Patrizia Signor, tra commozione e memoria condivisa",
+      "link": "https://www.comune.torino.it/novita/comunicati/palaginnastica-via-pacchiotti-intitolato-patrizia-signor-commozione-memoria",
+      "data": "2026-11-28T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "38e6a57114c5",
+      "titolo": "Nuovi investimenti per le scuole cittadine: al via interventi per 1,75 milioni di euro",
+      "link": "https://www.comune.torino.it/novita/comunicati/nuovi-investimenti-per-scuole-cittadine-al-via-interventi-per-175-milioni-euro",
+      "data": "2026-11-25T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "a2c0ec2b878f",
+      "titolo": "Patto per la lettura, primo incontro in Regione",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/patto-per-lettura-primo-incontro-regione",
+      "data": "2026-11-16T16:13:11+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "0d788fd8b4b9",
+      "titolo": "Stati generali della Logistica: focus su infrastrutture e competitività del Nord - Ovest",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/stati-generali-della-logistica-focus-infrastrutture-competitivita-nord-ovest",
+      "data": "2026-10-29T15:28:58+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
     }
@@ -947,96 +1079,6 @@
       "fonte_id": "comune_torino"
     }
   ],
-  "agricoltura": [
-    {
-      "id": "38e6a57114c5",
-      "titolo": "Nuovi investimenti per le scuole cittadine: al via interventi per 1,75 milioni di euro",
-      "link": "https://www.comune.torino.it/novita/comunicati/nuovi-investimenti-per-scuole-cittadine-al-via-interventi-per-175-milioni-euro",
-      "data": "2026-11-25T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "4a569098328d",
-      "titolo": "Gruppo Tra Dialogo e Confini",
-      "link": "https://www.comune.torino.it/novita/notizie/gruppo-dialogo-confini-0",
-      "data": "2026-11-25T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "cdaafd4a0a5a",
-      "titolo": "Ridurre, riusare, riparare: sedici progetti per dare nuova vita a materiali e risorse",
-      "link": "https://www.comune.torino.it/novita/comunicati/ridurre-riusare-riparare-sedici-progetti-per-dare-nuova-vita-materiali-risorse",
-      "data": "2026-11-24T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "3bc4122a6a78",
-      "titolo": "Boom per il vino piemontese, cresce l'export in controtendenza con il dato nazionale",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/boom-per-vino-piemontese-cresce-lexport-controtendenza-dato-nazionale",
-      "data": "2026-11-20T15:14:48+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "a2c0ec2b878f",
-      "titolo": "Patto per la lettura, primo incontro in Regione",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/patto-per-lettura-primo-incontro-regione",
-      "data": "2026-11-16T16:13:11+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "4e73fabee2df",
-      "titolo": "Cultura, 1,4 milioni per sostenere altri 80 progetti",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/cultura-14-milioni-per-sostenere-altri-80-progetti",
-      "data": "2026-11-10T13:47:44+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "1290b15351f7",
-      "titolo": "Incontro con il Console Generale della Repubblica Popolare di Cina Chenggang Zang",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/incontro-console-generale-della-repubblica-popolare-cina-chenggang-zang",
-      "data": "2026-11-06T18:00:00+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "9b8f4bfd5bc7",
-      "titolo": "Il Ddl ColtivaItalia è legge: filiere, allevamento, insediamento dei giovani, moratoria sui mutui, contrasto alla peste suina",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/ddl-coltivaitalia-legge-filiere-allevamento-insediamento-dei-giovani-moratoria-sui-mutui-contrasto",
-      "data": "2026-11-05T15:23:15+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "0d788fd8b4b9",
-      "titolo": "Stati generali della Logistica: focus su infrastrutture e competitività del Nord - Ovest",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/stati-generali-della-logistica-focus-infrastrutture-competitivita-nord-ovest",
-      "data": "2026-10-29T15:28:58+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "b3966324b156",
-      "titolo": "Agricoltura, 8 milioni al Piemonte per abbattere i costi del gasolio",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/agricoltura-8-milioni-al-piemonte-per-abbattere-costi-gasolio",
-      "data": "2026-10-28T15:50:05+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "665163242fe8",
-      "titolo": "Quinta variazione di Bilancio: nuove risorse per personale, servizi e contenzioso movida",
-      "link": "https://www.comune.torino.it/novita/comunicati/quinta-variazione-bilancio-nuove-risorse-per-personale-servizi-contenzioso",
-      "data": "2026-10-19T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    }
-  ],
   "istruzione-formazione": [
     {
       "id": "38e6a57114c5",
@@ -1165,32 +1207,6 @@
       "data": "2026-10-20T12:00:00+00:00",
       "fonte": "Comune di Torino",
       "fonte_id": "comune_torino"
-    }
-  ],
-  "fondi-europei": [
-    {
-      "id": "38e6a57114c5",
-      "titolo": "Nuovi investimenti per le scuole cittadine: al via interventi per 1,75 milioni di euro",
-      "link": "https://www.comune.torino.it/novita/comunicati/nuovi-investimenti-per-scuole-cittadine-al-via-interventi-per-175-milioni-euro",
-      "data": "2026-11-25T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "a2c0ec2b878f",
-      "titolo": "Patto per la lettura, primo incontro in Regione",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/patto-per-lettura-primo-incontro-regione",
-      "data": "2026-11-16T16:13:11+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "0d788fd8b4b9",
-      "titolo": "Stati generali della Logistica: focus su infrastrutture e competitività del Nord - Ovest",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/stati-generali-della-logistica-focus-infrastrutture-competitivita-nord-ovest",
-      "data": "2026-10-29T15:28:58+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
     }
   ],
   "commercio-artigianato": [

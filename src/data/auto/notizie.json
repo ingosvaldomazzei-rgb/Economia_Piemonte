@@ -30,6 +30,16 @@
     "colore": "#dc2626"
   },
   {
+    "id": "8bdbb5a3049f",
+    "titolo": "Il PalaGinnastica di via Pacchiotti intitolato a Patrizia Signor, tra commozione e memoria condivisa",
+    "link": "https://www.comune.torino.it/novita/comunicati/palaginnastica-via-pacchiotti-intitolato-patrizia-signor-commozione-memoria",
+    "descrizione": "Tanto pubblico alla cerimonia che lega il nome della professoressa Signor a un impianto già vivo di storia, formazione e quotidianità sportiva",
+    "data": "2026-11-28T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
     "id": "19720851f986",
     "titolo": "Welfare integrativo aziendale, nuova misura per i dipendenti della Regione",
     "link": "https://www.regione.piemonte.it/web/pinforma/notizie/welfare-integrativo-aziendale-nuova-misura-per-dipendenti-della-regione",
@@ -1988,15 +1998,5 @@
     "fonte": "Comune di Torino",
     "fonte_id": "comune_torino",
     "colore": "#dc2626"
-  },
-  {
-    "id": "ffbc70efa5c1",
-    "titolo": "Il Piemonte del Tartufo, comune per comune",
-    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/piemonte-tartufo-comune-per-comune",
-    "descrizione": "Presentata alla Consulta regionale la digitalizzazione delle carte di attitudine e potenzialità tartufigena realizzate da IPLA. Discusse anche le novità normative, la rete micologica e la formazione dei cercatori. La nuova digitalizzazione delle carte regionali permette di consultare,…",
-    "data": "2026-10-19T10:50:31+02:00",
-    "fonte": "Regione Piemonte",
-    "fonte_id": "regione",
-    "colore": "#2563eb"
   }
 ]
