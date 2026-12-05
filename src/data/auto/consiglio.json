@@ -1,5 +1,5 @@
 {
-  "ultimo_aggiornamento": "2026-12-04T20:36:50.219775+00:00",
+  "ultimo_aggiornamento": "2026-12-05T07:04:23.711922+00:00",
   "sedute": [
     {
       "id": "258854783d68",
@@ -2307,12 +2307,12 @@
     }
   ],
   "statistiche": {
-    "totale_sedute": 54,
+    "totale_sedute": 50,
     "totale_interrogazioni": 100,
     "totale_interpellanze": 0,
-    "totale_mozioni": 2,
-    "totale_odg": 98,
-    "mozioni_approvate": 59,
-    "mozioni_respinte": 19
+    "totale_mozioni": 5,
+    "totale_odg": 145,
+    "mozioni_approvate": 77,
+    "mozioni_respinte": 32
   }
 }
