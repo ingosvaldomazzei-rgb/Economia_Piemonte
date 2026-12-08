@@ -1,8 +1,8 @@
 {
   "totale_notizie": 200,
   "notizie_per_fonte": {
-    "comune_torino": 134,
-    "regione": 65,
+    "comune_torino": 131,
+    "regione": 68,
     "consiglio": 1
   },
   "temi_attivi": [
@@ -20,7 +20,7 @@
     },
     {
       "tema": "istruzione-formazione",
-      "conteggio": 14
+      "conteggio": 15
     },
     {
       "tema": "sociale-welfare",
@@ -32,7 +32,11 @@
     },
     {
       "tema": "enti-locali-piccoli-comuni",
-      "conteggio": 12
+      "conteggio": 11
+    },
+    {
+      "tema": "turismo",
+      "conteggio": 10
     },
     {
       "tema": "giovani",
@@ -41,10 +45,6 @@
     {
       "tema": "edilizia-opere-pubbliche",
       "conteggio": 10
-    },
-    {
-      "tema": "turismo",
-      "conteggio": 9
     }
   ],
   "totale_temi_con_notizie": 25

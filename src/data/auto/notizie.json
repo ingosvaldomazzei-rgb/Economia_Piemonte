@@ -20,6 +20,26 @@
     "colore": "#dc2626"
   },
   {
+    "id": "fd0282544815",
+    "titolo": "Metro 2: un viaggio tra le stazioni del futuro. Corelli-Tabacchi: la rigenerazione avanza",
+    "link": "https://www.comune.torino.it/novita/comunicati/metro-2-un-viaggio-stazioni-futuro-corelli-tabacchi-rigenerazione-avanza",
+    "descrizione": "Si avvicina l'avvio dei lavori della Linea 2 e prosegue il nostro viaggio tra le stazioni del futuro.",
+    "data": "2026-12-07T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
+    "id": "1c81fd0dc69a",
+    "titolo": "Turismo, ponte dell'Immacolata da record per il Piemonte",
+    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/turismo-ponte-dellimmacolata-record-per-piemonte",
+    "descrizione": "l ponte dell’Immacolata in Piemonte segna un altro lusinghiero balzo in avanti per le prenotazioni turistiche. Il periodo dal 4 all’8 dicembre 2026 fa registrare in Piemonte un tasso di saturazione medio delle camere vendute online…",
+    "data": "2026-12-06T12:00:00+01:00",
+    "fonte": "Regione Piemonte",
+    "fonte_id": "regione",
+    "colore": "#2563eb"
+  },
+  {
     "id": "980329f0247b",
     "titolo": "Mercati rionali: aperture straordinarie per le festività natalizie 2026",
     "link": "https://www.comune.torino.it/novita/notizie/mercati-rionali-aperture-straordinarie-per-festivita-natalizie-2026",
@@ -58,6 +78,36 @@
     "fonte": "Comune di Torino",
     "fonte_id": "comune_torino",
     "colore": "#dc2626"
+  },
+  {
+    "id": "77b5384ae856",
+    "titolo": "3,5 milioni per la valorizzazione del patrimonio ecclesiastico",
+    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/35-milioni-per-valorizzazione-patrimonio-ecclesiastico",
+    "descrizione": "Con un ulteriore stanziamento di 80 mila euro destinato al completamento degli interventi di valorizzazione delle chiese devozionali, la Regione Piemonte porta a 2 milioni e 280 mila euro il proprio investimento nel triennio 2024-2026 per il patrimonio culturale…",
+    "data": "2026-12-03T11:03:19+01:00",
+    "fonte": "Regione Piemonte",
+    "fonte_id": "regione",
+    "colore": "#2563eb"
+  },
+  {
+    "id": "ee7ab434856e",
+    "titolo": "Il Piemonte presenta alla presidente del Parlamento Europeo l'ospedale da campo EMT2",
+    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/piemonte-presenta-alla-presidente-parlamento-europeo-lospedale-campo-emt2",
+    "descrizione": "La presidente del Parlamento europeo Roberta Metsola ha incontrato oggi a Bruxelles la delegazione guidata dal presidente della Regione Piemonte, Alberto Cirio, accompagnato dall’assessore cuneese Paolo Bongioanni e dal presidente della Commissione Sanità del…",
+    "data": "2026-12-02T20:00:00+01:00",
+    "fonte": "Regione Piemonte",
+    "fonte_id": "regione",
+    "colore": "#2563eb"
+  },
+  {
+    "id": "ada0c14a250e",
+    "titolo": "Ex Ilva, la Regione approva la misura per anticipare la cassa integrazione",
+    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/ex-ilva-regione-approva-misura-per-anticipare-cassa-integrazione",
+    "descrizione": "La Regione Piemonte mantiene gli impegni assunti per affrontare la crisi degli stabilimenti ex Ilva. Nella seduta del 30 novembre, la Giunta regionale ha approvato la misura di intervento e lo schema di Protocollo da sottoporre agli istituti bancari per attivare il meccanismo di…",
+    "data": "2026-12-02T12:03:16+01:00",
+    "fonte": "Regione Piemonte",
+    "fonte_id": "regione",
+    "colore": "#2563eb"
   },
   {
     "id": "a5722d15a09f",
@@ -145,6 +195,16 @@
     "link": "https://www.regione.piemonte.it/web/pinforma/notizie/volley-femminile-coppa-italia-fa-bis-sotto-mole",
     "descrizione": "Il Piemonte si conferma palcoscenico privilegiato per lo sport nazionale. Nel weekend del 13 e 14 febbraio 2027, l'Inalpi Arena di Torino ospita la Final Four di Coppa Italia Frecciarossa di pallavolo femminile, rinnovando l'intesa tra Regione Piemonte, Città di Torino…",
     "data": "2026-12-01T14:30:57+01:00",
+    "fonte": "Regione Piemonte",
+    "fonte_id": "regione",
+    "colore": "#2563eb"
+  },
+  {
+    "id": "b6fc9a6169f4",
+    "titolo": "Scuole paritarie, oltre 6,75 milioni di euro a sostegno della libertà di scelta educativa",
+    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/scuole-paritarie-oltre-675-milioni-euro-sostegno-della-liberta-scelta-educativa",
+    "descrizione": "Riunione lunedì 30 novembre al Grattacielo Piemonte del Tavolo permanente sulla parità scolastica, convocato dal presidente della Regione Piemonte Alberto Cirio e dall’assessore all’Istruzione e Merito Daniela Cameroni per fare il punto sugli interventi regionali a sostegno…",
+    "data": "2026-12-01T12:13:44+01:00",
     "fonte": "Regione Piemonte",
     "fonte_id": "regione",
     "colore": "#2563eb"
@@ -1935,66 +1995,6 @@
     "link": "https://www.comune.torino.it/novita/avvisi/consegna-tessera-elettorale",
     "descrizione": "Consegna della tessera elettorale ai cittadini iscritti nelle liste elettorali",
     "data": "2026-10-26T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "56f98185ce6c",
-    "titolo": "Iniziative per il 25 novembre",
-    "link": "https://www.comune.torino.it/novita/notizie/iniziative-per-25-novembre",
-    "descrizione": "Opuscolo delle iniziative in occasione del 25 novembre, \"Giornata Internazionale per l'Eliminazione della Violenza contro le Donne\"",
-    "data": "2026-10-26T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "a8e7c2ad327c",
-    "titolo": "Il Piemonte al Festival delle Regioni",
-    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/piemonte-al-festival-delle-regioni",
-    "descrizione": "La Regione Piemonte partecipa con un’ampia rappresentanza istituzionale alla quinta edizione del Festival delle Regioni e delle Province autonome, in programma a Firenze dal 25 al 27 ottobre 2026…",
-    "data": "2026-10-25T13:38:50+01:00",
-    "fonte": "Regione Piemonte",
-    "fonte_id": "regione",
-    "colore": "#2563eb"
-  },
-  {
-    "id": "73a04ad54ab3",
-    "titolo": "La Città ricorda Bella Hutter",
-    "link": "https://www.comune.torino.it/novita/comunicati/citta-ricorda-bella-hutter-0",
-    "descrizione": "È stata intitolata questa mattina a Bella Hutter l’area giochi dell’aiuola Balbo di via Cavour 31 con una nuova targa a lei dedicata",
-    "data": "2026-10-24T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "a6e4403dea4e",
-    "titolo": "Distretto manifatturiero del Nord, le cinque Regioni rafforzano l'alleanza con industria e settore bancario",
-    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/distretto-manifatturiero-nord-cinque-regioni-rafforzano-lalleanza-industria-settore-bancario",
-    "descrizione": "Il Distretto manifatturiero unico del Nord prosegue il proprio percorso per rafforzare la competitività del sistema produttivo e costruire una posizione comune sulle politiche industriali nazionali ed europee. Dopo gli appuntamenti di Milano e Torino, le cinque Regioni – Emilia-Romagna, Liguria…",
-    "data": "2026-10-23T20:00:00+02:00",
-    "fonte": "Regione Piemonte",
-    "fonte_id": "regione",
-    "colore": "#2563eb"
-  },
-  {
-    "id": "3159ba75003f",
-    "titolo": "Percorso formativo per genitori di preadolescenti e adolescenti",
-    "link": "https://www.comune.torino.it/novita/notizie/percorso-formativo-per-genitori-preadolescenti-adolescenti",
-    "descrizione": "Cinque incontri per orientarsi nelle sfide dell'adolescenza, acquisire strumenti utili e condividere dubbi, esperienze e strategie educative con altri genitori.",
-    "data": "2026-10-23T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "aa0f8b5d69cd",
-    "titolo": "Un giardino per ricordare Giorgina Arian Levi",
-    "link": "https://www.comune.torino.it/novita/comunicati/un-giardino-per-ricordare-giorgina-arian-levi",
-    "descrizione": "Da questa mattina, il giardino compreso fra via Revello e corso Vittorio Emanuele II è intitolato a Giorgina Arian Levi.",
-    "data": "2026-10-23T12:00:00+00:00",
     "fonte": "Comune di Torino",
     "fonte_id": "comune_torino",
     "colore": "#dc2626"
