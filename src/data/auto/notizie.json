@@ -20,6 +20,16 @@
     "colore": "#dc2626"
   },
   {
+    "id": "80e9fb9a1c32",
+    "titolo": "Sviluppo economico, le Regioni del Nord rafforzano la collaborazione per la competitività industriale",
+    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/sviluppo-economico-regioni-nord-rafforzano-collaborazione-per-competitivita-industriale",
+    "descrizione": "Il Distretto Manifatturiero Unico del Nord consolida il proprio ruolo quale sede di collaborazione istituzionale tra Veneto, Emilia-Romagna, Liguria, Lombardia e Piemonte, per rafforzare la competitività del sistema produttivo,…",
+    "data": "2026-12-09T15:23:23+01:00",
+    "fonte": "Regione Piemonte",
+    "fonte_id": "regione",
+    "colore": "#2563eb"
+  },
+  {
     "id": "170c6c919380",
     "titolo": "Inaugurato il nuovo polo educativo 0-6 di via Pietro Giuria",
     "link": "https://www.comune.torino.it/novita/comunicati/inaugurato-nuovo-polo-educativo-0-6-via-pietro-giuria",
@@ -110,11 +120,31 @@
     "colore": "#dc2626"
   },
   {
+    "id": "836e2efabfb4",
+    "titolo": "Alcotra, approvati a Nizza 24 progetti Italia- Francia",
+    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/alcotra-approvati-nizza-24-progetti-italia-francia",
+    "descrizione": "Il Comitato di sorveglianza del programma Interreg Francia-Italia ALCOTRA, riunitosi venerdì scorso a Nizza, ha selezionato 24 progetti transfrontalieri nell’ambito della seconda finestra del quarto bando. Delle 29…",
+    "data": "2026-12-07T10:00:12+01:00",
+    "fonte": "Regione Piemonte",
+    "fonte_id": "regione",
+    "colore": "#2563eb"
+  },
+  {
     "id": "1c81fd0dc69a",
     "titolo": "Turismo, ponte dell'Immacolata da record per il Piemonte",
     "link": "https://www.regione.piemonte.it/web/pinforma/notizie/turismo-ponte-dellimmacolata-record-per-piemonte",
     "descrizione": "l ponte dell’Immacolata in Piemonte segna un altro lusinghiero balzo in avanti per le prenotazioni turistiche. Il periodo dal 4 all’8 dicembre 2026 fa registrare in Piemonte un tasso di saturazione medio delle camere vendute online…",
     "data": "2026-12-06T12:00:00+01:00",
+    "fonte": "Regione Piemonte",
+    "fonte_id": "regione",
+    "colore": "#2563eb"
+  },
+  {
+    "id": "4857a3a0bcd7",
+    "titolo": "Antinfluenzale, prosegue la campagna. Oltre 785 mila le persone già vaccinate",
+    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/antinfluenzale-prosegue-campagna-oltre-785-mila-persone-gia-vaccinate",
+    "descrizione": "Con l'avvicinarsi del periodo di maggiore circolazione dei virus respiratori, prosegue in Piemonte la campagna di vaccinazione contro l'influenza e di immunizzazione contro il virus respiratorio sinciziale (RSV).…",
+    "data": "2026-12-05T10:00:00+01:00",
     "fonte": "Regione Piemonte",
     "fonte_id": "regione",
     "colore": "#2563eb"
@@ -1964,36 +1994,6 @@
     "titolo": "Il maestro Eugenio Barba a Torino: tre appuntamenti da non perdere",
     "link": "https://www.comune.torino.it/novita/notizie/maestro-eugenio-barba-torino-tre-appuntamenti-non-perdere",
     "descrizione": "Dal 27 al 29 ottobre 2026, Il Mutamento Zona Castalia ETS celebra il novantesimo compleanno di Eugenio Barba, protagonista del teatro contemporaneo.",
-    "data": "2026-10-27T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "4eec753f069f",
-    "titolo": "Scuole più sicure e accessibili, manutenzione per 32 edifici e ascensori alla Rodari e alla Vittorio Amedeo II",
-    "link": "https://www.comune.torino.it/novita/comunicati/scuole-piu-sicure-accessibili-manutenzione-per-32-edifici-ascensori-alla-rodari",
-    "descrizione": "Prosegue l'impegno della Città di Torino per migliorare la sicurezza, l'accessibilità e la qualità degli edifici scolastici.",
-    "data": "2026-10-27T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "2a4397fb0704",
-    "titolo": "Servizio Civile digitale e ambientale ad ITER",
-    "link": "https://www.comune.torino.it/novita/notizie/servizio-civile-digitale-ambientale-ad-iter",
-    "descrizione": "hdsnddmkdm,",
-    "data": "2026-10-27T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "762dd34a8865",
-    "titolo": "400mila euro per la riqualificazione dell’impianto sportivo Regaldi e dei campi da calcio Ruffini",
-    "link": "https://www.comune.torino.it/novita/comunicati/400mila-euro-per-riqualificazione-dellimpianto-sportivo-regaldi-dei-campi-calcio",
-    "descrizione": "Gli interventi di manutenzione straordinaria sono stati approvati oggi in Giunta comunale su proposta dell'assessore allo Sport, Domenico Carretta.",
     "data": "2026-10-27T12:00:00+00:00",
     "fonte": "Comune di Torino",
     "fonte_id": "comune_torino",
