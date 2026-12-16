@@ -9,6 +9,14 @@
       "fonte_id": "comune_torino"
     },
     {
+      "id": "c51b9ff84097",
+      "titolo": "Giovani, oltre 1,6 milioni di euro per nuove opportunità di formazione, lavoro e inclusione con il progetto ‘To Be’",
+      "link": "https://www.comune.torino.it/novita/comunicati/giovani-oltre-16-milioni-euro-per-nuove-opportunita-formazione-lavoro-inclusione",
+      "data": "2026-12-15T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
       "id": "788787cc5972",
       "titolo": "Piazza Bengasi, approvato il piano per sostenere commercio e attività del quartiere",
       "link": "https://www.comune.torino.it/novita/comunicati/piazza-bengasi-approvato-piano-per-sostenere-commercio-attivita-quartiere",
@@ -151,14 +159,6 @@
       "data": "2026-11-09T19:14:33+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
-    },
-    {
-      "id": "20beeb33f913",
-      "titolo": "Lupo, il Piemonte al lavoro per il Piano di gestione della specie",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/lupo-piemonte-al-lavoro-per-piano-gestione-della-specie",
-      "data": "2026-11-04T12:23:57+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
     }
   ],
   "enti-locali-piccoli-comuni": [
@@ -217,14 +217,646 @@
       "data": "2026-11-20T12:00:00+00:00",
       "fonte": "Comune di Torino",
       "fonte_id": "comune_torino"
+    }
+  ],
+  "sanita-regionale": [
+    {
+      "id": "301b88b5f9c0",
+      "titolo": "Minori e persone con disabilità, 37 milioni l’anno per garantire la continuità dei servizi sociosanitari. Rinnovato fino al 2029 l’accordo tra Città e Asl",
+      "link": "https://www.comune.torino.it/novita/comunicati/minori-persone-disabilita-37-milioni-lanno-per-garantire-continuita-dei-servizi",
+      "data": "2026-12-15T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
     },
     {
-      "id": "b558b04041c6",
-      "titolo": "Dalla Regione 6,7 milioni di euro per Polizia locale e Unioni di Comuni",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/dalla-regione-67-milioni-euro-per-polizia-locale-unioni-comuni",
-      "data": "2026-11-04T15:54:09+01:00",
+      "id": "3197aba180e9",
+      "titolo": "Progetto Avrò cura di te",
+      "link": "https://www.comune.torino.it/novita/notizie/progetto-avro-cura-te",
+      "data": "2026-12-15T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "ee7ab434856e",
+      "titolo": "Il Piemonte presenta alla presidente del Parlamento Europeo l'ospedale da campo EMT2",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/piemonte-presenta-alla-presidente-parlamento-europeo-lospedale-campo-emt2",
+      "data": "2026-12-02T20:00:00+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
+    },
+    {
+      "id": "0644a4c4bc0c",
+      "titolo": "Il sindaco Lo Russo incontra l’amministratore delegato del Gruppo FS Strisciuglio, collegamenti ad alta velocità e sviluppo urbano al centro del confronto",
+      "link": "https://www.comune.torino.it/novita/comunicati/sindaco-russo-incontra-lamministratore-delegato-gruppo-fs-strisciuglio",
+      "data": "2026-11-26T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "9db29c9e141c",
+      "titolo": "Lavavetri molesto in zona Ospedale Molinette, denunciato",
+      "link": "https://www.comune.torino.it/novita/comunicati/lavavetri-molesto-zona-ospedale-molinette-denunciato",
+      "data": "2026-11-20T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "a2c0ec2b878f",
+      "titolo": "Patto per la lettura, primo incontro in Regione",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/patto-per-lettura-primo-incontro-regione",
+      "data": "2026-11-16T16:13:11+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "ae14b0ab5e87",
+      "titolo": "Sanità, osservatorio sul personale: 2.700 dipendenti in più oltre il turnover dal 2023",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/sanita-osservatorio-sul-personale-2700-dipendenti-piu-oltre-turnover-dal-2023",
+      "data": "2026-11-09T13:57:01+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    }
+  ],
+  "sociale-welfare": [
+    {
+      "id": "301b88b5f9c0",
+      "titolo": "Minori e persone con disabilità, 37 milioni l’anno per garantire la continuità dei servizi sociosanitari. Rinnovato fino al 2029 l’accordo tra Città e Asl",
+      "link": "https://www.comune.torino.it/novita/comunicati/minori-persone-disabilita-37-milioni-lanno-per-garantire-continuita-dei-servizi",
+      "data": "2026-12-15T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "c51b9ff84097",
+      "titolo": "Giovani, oltre 1,6 milioni di euro per nuove opportunità di formazione, lavoro e inclusione con il progetto ‘To Be’",
+      "link": "https://www.comune.torino.it/novita/comunicati/giovani-oltre-16-milioni-euro-per-nuove-opportunita-formazione-lavoro-inclusione",
+      "data": "2026-12-15T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "ebdc85aa85ed",
+      "titolo": "Ex Ilva, al Senato approvato il decreto",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/ex-ilva-al-senato-approvato-decreto",
+      "data": "2026-12-10T20:00:00+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "170c6c919380",
+      "titolo": "Inaugurato il nuovo polo educativo 0-6 di via Pietro Giuria",
+      "link": "https://www.comune.torino.it/novita/comunicati/inaugurato-nuovo-polo-educativo-0-6-via-pietro-giuria",
+      "data": "2026-12-09T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "a5722d15a09f",
+      "titolo": "Piano Inverno 2026-2027, Torino consolida la rete di servizi e percorsi di accoglienza",
+      "link": "https://www.comune.torino.it/novita/comunicati/piano-inverno-2026-2027-torino-consolida-rete-servizi-percorsi-accoglienza",
+      "data": "2026-12-02T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "19720851f986",
+      "titolo": "Welfare integrativo aziendale, nuova misura per i dipendenti della Regione",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/welfare-integrativo-aziendale-nuova-misura-per-dipendenti-della-regione",
+      "data": "2026-11-27T13:01:48+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "2ef79e240c60",
+      "titolo": "Benessere digitale, Torino adotta le raccomandazioni per bambine e bambini da 0 a 6 anni",
+      "link": "https://www.comune.torino.it/novita/comunicati/benessere-digitale-torino-adotta-raccomandazioni-per-bambine-bambini-0-6-anni",
+      "data": "2026-11-25T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "dd8ced64a864",
+      "titolo": "Una famiglia, una casa: 1000 alloggi per le giovani famiglie",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/una-famiglia-una-casa-1000-alloggi-per-giovani-famiglie",
+      "data": "2026-11-24T15:08:13+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "38800ca3a2dd",
+      "titolo": "Da ex bagni pubblici a polo per l’abitare sociale e l’autonomia. Inaugurato Roccavione Hub",
+      "link": "https://www.comune.torino.it/novita/comunicati/ex-bagni-pubblici-polo-per-labitare-sociale-lautonomia-inaugurato-roccavione-hub",
+      "data": "2026-11-24T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "b3cf77d2f5ca",
+      "titolo": "Potrebbe sempre servire?",
+      "link": "https://www.comune.torino.it/novita/notizie/potrebbe-sempre-servire",
+      "data": "2026-11-19T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "b05de598f910",
+      "titolo": "Giovani, inclusione e prossimità: domani, 20 novembre, l'evento di presentazione del progetto \"Presi Bene\"",
+      "link": "https://www.comune.torino.it/novita/comunicati/giovani-inclusione-prossimita-domani-20-novembre-levento-presentazione-progetto",
+      "data": "2026-11-19T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "5344f986c78b",
+      "titolo": "Spazi pubblici dedicati al ricordo di Germana Erba, Emma Strada e Vincenza Castria",
+      "link": "https://www.comune.torino.it/novita/comunicati/spazi-pubblici-dedicati-al-ricordo-germana-erba-emma-strada-vincenza-castria",
+      "data": "2026-11-17T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "9bf997bcc574",
+      "titolo": "Sicurezza urbana, un approccio integrato alle dipendenze e al reinserimento sociale",
+      "link": "https://www.comune.torino.it/novita/comunicati/sicurezza-urbana-un-approccio-integrato-alle-dipendenze-al-reinserimento-sociale",
+      "data": "2026-11-16T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "7fc683200887",
+      "titolo": "Vendita abusiva di giocattoli davanti a una scuola: sanzione e sequestro",
+      "link": "https://www.comune.torino.it/novita/comunicati/vendita-abusiva-giocattoli-davanti-una-scuola-sanzione-sequestro",
+      "data": "2026-11-06T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    }
+  ],
+  "energia": [
+    {
+      "id": "5f4f5d846631",
+      "titolo": "Efficientamento energetico, approvati 5 progetti: lavori per 9,8 milioni di euro",
+      "link": "https://www.comune.torino.it/novita/comunicati/efficientamento-energetico-approvati-5-progetti-lavori-per-98-milioni-euro",
+      "data": "2026-12-15T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "788787cc5972",
+      "titolo": "Piazza Bengasi, approvato il piano per sostenere commercio e attività del quartiere",
+      "link": "https://www.comune.torino.it/novita/comunicati/piazza-bengasi-approvato-piano-per-sostenere-commercio-attivita-quartiere",
+      "data": "2026-12-10T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "9df94f4f04ad",
+      "titolo": "Accordo governo - Regione: 242 milioni per interventi strategici in Piemonte",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/accordo-governo-regione-242-milioni-per-interventi-strategici-piemonte",
+      "data": "2026-11-19T15:39:26+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "90bde7fa61ac",
+      "titolo": "Efficientamento energetico per due scuole e una biblioteca: approvati lavori per 1,7 milioni di euro",
+      "link": "https://www.comune.torino.it/novita/comunicati/efficientamento-energetico-per-due-scuole-una-biblioteca-approvati-lavori-per-17",
+      "data": "2026-11-17T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    }
+  ],
+  "istruzione-formazione": [
+    {
+      "id": "5f4f5d846631",
+      "titolo": "Efficientamento energetico, approvati 5 progetti: lavori per 9,8 milioni di euro",
+      "link": "https://www.comune.torino.it/novita/comunicati/efficientamento-energetico-approvati-5-progetti-lavori-per-98-milioni-euro",
+      "data": "2026-12-15T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "b6fc9a6169f4",
+      "titolo": "Scuole paritarie, oltre 6,75 milioni di euro a sostegno della libertà di scelta educativa",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/scuole-paritarie-oltre-675-milioni-euro-sostegno-della-liberta-scelta-educativa",
+      "data": "2026-12-01T12:13:44+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "38e6a57114c5",
+      "titolo": "Nuovi investimenti per le scuole cittadine: al via interventi per 1,75 milioni di euro",
+      "link": "https://www.comune.torino.it/novita/comunicati/nuovi-investimenti-per-scuole-cittadine-al-via-interventi-per-175-milioni-euro",
+      "data": "2026-11-25T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "2ef79e240c60",
+      "titolo": "Benessere digitale, Torino adotta le raccomandazioni per bambine e bambini da 0 a 6 anni",
+      "link": "https://www.comune.torino.it/novita/comunicati/benessere-digitale-torino-adotta-raccomandazioni-per-bambine-bambini-0-6-anni",
+      "data": "2026-11-25T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "098b9a9b9814",
+      "titolo": "Il Corecom Piemonte rilancia “ONLINE, ONLIFE”",
+      "link": "https://www.cr.piemonte.it/cms/corecom/articoli/comunicati-stampa/il-corecom-piemonte-rilancia-online-onlife",
+      "data": "2026-11-23T12:53:05+00:00",
+      "fonte": "Consiglio Regionale",
+      "fonte_id": "consiglio"
+    },
+    {
+      "id": "f7dae5392ba2",
+      "titolo": "Voucher scuola, la Regione finanzia tutte le domande",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/voucher-scuola-regione-finanzia-tutte-domande",
+      "data": "2026-11-20T14:58:48+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "5ca6eb47f884",
+      "titolo": "Chicco di Grano, inaugurata la nuova sede in via Brissogne",
+      "link": "https://www.comune.torino.it/novita/comunicati/chicco-grano-inaugurata-nuova-sede-via-brissogne",
+      "data": "2026-11-20T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "90bde7fa61ac",
+      "titolo": "Efficientamento energetico per due scuole e una biblioteca: approvati lavori per 1,7 milioni di euro",
+      "link": "https://www.comune.torino.it/novita/comunicati/efficientamento-energetico-per-due-scuole-una-biblioteca-approvati-lavori-per-17",
+      "data": "2026-11-17T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "a2c0ec2b878f",
+      "titolo": "Patto per la lettura, primo incontro in Regione",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/patto-per-lettura-primo-incontro-regione",
+      "data": "2026-11-16T16:13:11+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "d7c5bb011035",
+      "titolo": "Allarme bomba nelle scuole, 463 segnalazioni in Piemonte. Il presidente Cirio: \"Vigili e pronti ad intervenire, domani scuole aperte\"",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/allarme-bomba-nelle-scuole-463-segnalazioni-piemonte-presidente-cirio-vigili-pronti-ad-intervenire",
+      "data": "2026-11-11T19:15:26+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "9a679ac52346",
+      "titolo": "Allarme bomba nelle scuole, 463 segnalazioni in Piemonte",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/allarme-bomba-nelle-scuole-463-segnalazioni-piemonte",
+      "data": "2026-11-11T19:15:26+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "7fc683200887",
+      "titolo": "Vendita abusiva di giocattoli davanti a una scuola: sanzione e sequestro",
+      "link": "https://www.comune.torino.it/novita/comunicati/vendita-abusiva-giocattoli-davanti-una-scuola-sanzione-sequestro",
+      "data": "2026-11-06T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    }
+  ],
+  "commercio-artigianato": [
+    {
+      "id": "5d69e27daf19",
+      "titolo": "Commercio: via libera dalla Giunta ai nuovi distretti urbani Torino nord e Torino sud",
+      "link": "https://www.comune.torino.it/novita/comunicati/commercio-via-libera-dalla-giunta-ai-nuovi-distretti-urbani-torino-nord-torino",
+      "data": "2026-12-15T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "788787cc5972",
+      "titolo": "Piazza Bengasi, approvato il piano per sostenere commercio e attività del quartiere",
+      "link": "https://www.comune.torino.it/novita/comunicati/piazza-bengasi-approvato-piano-per-sostenere-commercio-attivita-quartiere",
+      "data": "2026-12-10T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "980329f0247b",
+      "titolo": "Mercati rionali: aperture straordinarie per le festività natalizie 2026",
+      "link": "https://www.comune.torino.it/novita/notizie/mercati-rionali-aperture-straordinarie-per-festivita-natalizie-2026",
+      "data": "2026-12-04T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "8b9e30a62d79",
+      "titolo": "Concessione del servizio di gestione del bar ristoro sito all’interno del Palazzo del ghiaccio di via Sanremo n. 67.",
+      "link": "https://www.comune.torino.it/novita/avvisi/concessione-servizio-gestione-bar-ristoro-sito-allinterno-palazzo-ghiaccio-via",
+      "data": "2026-12-03T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "b87097dc5dc2",
+      "titolo": "Commercio, un nuovo bando da oltre 5 milioni",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/commercio-un-nuovo-bando-oltre-5-milioni",
+      "data": "2026-12-01T09:39:27+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "6f83374f1917",
+      "titolo": "Bandi per le concessioni di posteggio: incontro con le Associazioni di categoria",
+      "link": "https://www.comune.torino.it/novita/comunicati/bandi-per-concessioni-posteggio-incontro-associazioni-categoria",
+      "data": "2026-11-25T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "88538498622e",
+      "titolo": "Il Set Perfetto: presentati i numeri finali di Casa Tennis, Casa Gusto e degli eventi diffusi organizzati per le Nitto ATP Finals",
+      "link": "https://www.comune.torino.it/novita/comunicati/set-perfetto-presentati-numeri-finali-casa-tennis-casa-gusto-degli-eventi",
+      "data": "2026-11-23T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "1290b15351f7",
+      "titolo": "Incontro con il Console Generale della Repubblica Popolare di Cina Chenggang Zang",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/incontro-console-generale-della-repubblica-popolare-cina-chenggang-zang",
+      "data": "2026-11-06T18:00:00+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    }
+  ],
+  "pianificazione-territoriale": [
+    {
+      "id": "5d69e27daf19",
+      "titolo": "Commercio: via libera dalla Giunta ai nuovi distretti urbani Torino nord e Torino sud",
+      "link": "https://www.comune.torino.it/novita/comunicati/commercio-via-libera-dalla-giunta-ai-nuovi-distretti-urbani-torino-nord-torino",
+      "data": "2026-12-15T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "ee8d7ca534d2",
+      "titolo": "1 milione di euro ai 25 sistemi bibliotecari del Piemonte",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/1-milione-euro-ai-25-sistemi-bibliotecari-piemonte",
+      "data": "2026-12-01T15:28:26+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "e4a3dce3d35c",
+      "titolo": "Nuovo Piano Regolatore, la Giunta approva il progetto definitivo. Ora all’esame del Consiglio comunale",
+      "link": "https://www.comune.torino.it/novita/comunicati/nuovo-piano-regolatore-giunta-approva-progetto-definitivo-ora-allesame-consiglio",
+      "data": "2026-12-01T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "c0862c7dd723",
+      "titolo": "Avviso pubblico rivolto a enti e associazioni del territorio per manifestare l'interesse a partecipare alla co-progettazione delle attività da realizzare presso l'Ex Safov (via Balbo 9/b) e da inserire all'interno di un patto educativo di comunità",
+      "link": "https://www.comune.torino.it/novita/avvisi/avviso-pubblico-rivolto-enti-associazioni-territorio-per-manifestare-linteresse",
+      "data": "2026-11-24T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "b05de598f910",
+      "titolo": "Giovani, inclusione e prossimità: domani, 20 novembre, l'evento di presentazione del progetto \"Presi Bene\"",
+      "link": "https://www.comune.torino.it/novita/comunicati/giovani-inclusione-prossimita-domani-20-novembre-levento-presentazione-progetto",
+      "data": "2026-11-19T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "a2c0ec2b878f",
+      "titolo": "Patto per la lettura, primo incontro in Regione",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/patto-per-lettura-primo-incontro-regione",
+      "data": "2026-11-16T16:13:11+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    }
+  ],
+  "giovani": [
+    {
+      "id": "c51b9ff84097",
+      "titolo": "Giovani, oltre 1,6 milioni di euro per nuove opportunità di formazione, lavoro e inclusione con il progetto ‘To Be’",
+      "link": "https://www.comune.torino.it/novita/comunicati/giovani-oltre-16-milioni-euro-per-nuove-opportunita-formazione-lavoro-inclusione",
+      "data": "2026-12-15T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "8ce355935b69",
+      "titolo": "Cultura, la Regione alla Fiera del Libro di Guadalajara",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/cultura-regione-alla-fiera-libro-guadalajara",
+      "data": "2026-11-30T10:37:02+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "dd8ced64a864",
+      "titolo": "Una famiglia, una casa: 1000 alloggi per le giovani famiglie",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/una-famiglia-una-casa-1000-alloggi-per-giovani-famiglie",
+      "data": "2026-11-24T15:08:13+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "71ae533954d4",
+      "titolo": "Olimpiadi Torino 2006, la gestione passa alla Regione",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/olimpiadi-torino-2006-gestione-passa-alla-regione",
+      "data": "2026-11-23T15:46:19+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "b05de598f910",
+      "titolo": "Giovani, inclusione e prossimità: domani, 20 novembre, l'evento di presentazione del progetto \"Presi Bene\"",
+      "link": "https://www.comune.torino.it/novita/comunicati/giovani-inclusione-prossimita-domani-20-novembre-levento-presentazione-progetto",
+      "data": "2026-11-19T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "69b68cc70734",
+      "titolo": "Open 011, inaugurata la casa della mobilità giovanile e dell’intercultura",
+      "link": "https://www.comune.torino.it/novita/comunicati/open-011-inaugurata-casa-della-mobilita-giovanile-dellintercultura",
+      "data": "2026-11-18T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "be123f659eef",
+      "titolo": "25 novembre, Torino rinnova il proprio impegno contro la violenza sulle donne",
+      "link": "https://www.comune.torino.it/novita/comunicati/25-novembre-torino-rinnova-proprio-impegno-contro-violenza-sulle-donne",
+      "data": "2026-11-17T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    }
+  ],
+  "cultura-beni-culturali": [
+    {
+      "id": "f4dd47b59e14",
+      "titolo": "Valentino, approvato l’accordo di Partenariato Speciale Pubblico Privato per la rifunzionalizzazione del Borgo",
+      "link": "https://www.comune.torino.it/novita/comunicati/valentino-approvato-laccordo-partenariato-speciale-pubblico-privato-per",
+      "data": "2026-12-15T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "219cfaed2956",
+      "titolo": "Aperta la nuova Biblioteca Centrale, oltre 20mila metri quadrati e la sala di lettura più grande d’Europa. Torino Esposizioni rinasce come luogo di cultura",
+      "link": "https://www.comune.torino.it/novita/comunicati/aperta-nuova-biblioteca-centrale-oltre-20mila-metri-quadrati-sala-lettura-piu",
+      "data": "2026-12-11T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "77b5384ae856",
+      "titolo": "3,5 milioni per la valorizzazione del patrimonio ecclesiastico",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/35-milioni-per-valorizzazione-patrimonio-ecclesiastico",
+      "data": "2026-12-03T11:03:19+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "4d1a5b5acb49",
+      "titolo": "Intelligenza artificiale e governance urbana, il sindaco Lo Russo a Parigi per la sesta tavola rotonda Ocse sulle smart cities",
+      "link": "https://www.comune.torino.it/novita/comunicati/intelligenza-artificiale-governance-urbana-sindaco-russo-parigi-per-sesta-tavola",
+      "data": "2026-12-02T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "954e0f61b256",
+      "titolo": "POSSIBILI DISSERVIZI AGLI SPORTELLI DELLA POLIZIA LOCALE",
+      "link": "https://www.comune.torino.it/novita/avvisi/possibili-disservizi-agli-sportelli-della-polizia-locale",
+      "data": "2026-11-30T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "cc7abbc07b0c",
+      "titolo": "Aliquote IMU invariate per il 2027",
+      "link": "https://www.comune.torino.it/novita/comunicati/aliquote-imu-invariate-per-2027",
+      "data": "2026-11-30T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "bdab7f7ccf47",
+      "titolo": "Metro 2. un viaggio tra le stazioni del futuro. Mole-Giardini Reali: una stazione tra cultura, storia e natura",
+      "link": "https://www.comune.torino.it/novita/comunicati/metro-2-un-viaggio-stazioni-futuro-mole-giardini-reali-una-stazione-cultura",
+      "data": "2026-11-30T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "1ec79618c74f",
+      "titolo": "Salute riproduttiva delle donne, il Piemonte capofila della campagna nazionale di prevenzione e informazione",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/salute-riproduttiva-delle-donne-piemonte-capofila-della-campagna-nazionale-prevenzione-informazione",
+      "data": "2026-11-30T11:27:36+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "8ce355935b69",
+      "titolo": "Cultura, la Regione alla Fiera del Libro di Guadalajara",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/cultura-regione-alla-fiera-libro-guadalajara",
+      "data": "2026-11-30T10:37:02+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "2b6234975ba4",
+      "titolo": "Concerto di Anna (15 dicembre 2026) e concerto de Il Volo (19 dicembre 2026) presso Inalpi Arena - convocazione per assegnazione posteggi e rilascio concessioni temporanee",
+      "link": "https://www.comune.torino.it/novita/notizie/concerto-anna-15-dicembre-2026-concerto-de-volo-19-dicembre-2026-presso-inalpi",
+      "data": "2026-11-27T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "f0ba98f01b82",
+      "titolo": "Giornata internazionale per l'eliminazione della violenza contro le donne",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/giornata-internazionale-per-leliminazione-della-violenza-contro-donne",
+      "data": "2026-11-25T11:22:21+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "8c5104d215b3",
+      "titolo": "Linee STAR gratuite il sabato e nei festivi dal 5 dicembre al 6 gennaio, in centro sosta a pagamento l’8, il 13 e il 20 dicembre",
+      "link": "https://www.comune.torino.it/novita/comunicati/linee-star-gratuite-sabato-nei-festivi-5-dicembre-al-6-gennaio-centro-sosta",
+      "data": "2026-11-24T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "c0862c7dd723",
+      "titolo": "Avviso pubblico rivolto a enti e associazioni del territorio per manifestare l'interesse a partecipare alla co-progettazione delle attività da realizzare presso l'Ex Safov (via Balbo 9/b) e da inserire all'interno di un patto educativo di comunità",
+      "link": "https://www.comune.torino.it/novita/avvisi/avviso-pubblico-rivolto-enti-associazioni-territorio-per-manifestare-linteresse",
+      "data": "2026-11-24T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "dfa31c6dd08b",
+      "titolo": "Casa Tennis e Casa Gusto: tutti i numeri del Set Perfetto",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/casa-tennis-casa-gusto-tutti-numeri-set-perfetto",
+      "data": "2026-11-23T13:55:48+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "ddf8038eae7d",
+      "titolo": "“Catch the ball!”, il flashmob di teatro-danza in via Roma",
+      "link": "https://www.comune.torino.it/novita/comunicati/catch-the-ball-flashmob-teatro-danza-via-roma",
+      "data": "2026-11-21T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "3c49ecbbe932",
+      "titolo": "Luci d’Artista, alla scoperta della 29esima edizione con i tour guidati nelle circoscrizioni",
+      "link": "https://www.comune.torino.it/novita/comunicati/luci-dartista-alla-scoperta-della-29esima-edizione-tour-guidati-nelle",
+      "data": "2026-11-20T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "783f6313c632",
+      "titolo": "Tennis Takes Over, Torino fa festa: sabato 21 e domenica 22 novembre una notte e una mattina tra musica, sport e cultura",
+      "link": "https://www.comune.torino.it/novita/comunicati/tennis-takes-over-torino-fa-festa-sabato-21-domenica-22-novembre-una-notte-una",
+      "data": "2026-11-20T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "9df94f4f04ad",
+      "titolo": "Accordo governo - Regione: 242 milioni per interventi strategici in Piemonte",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/accordo-governo-regione-242-milioni-per-interventi-strategici-piemonte",
+      "data": "2026-11-19T15:39:26+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "bba4041b5633",
+      "titolo": "Prima cabina di regia contro lo sfruttamento lavorativo e il caporalato",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/prima-cabina-regia-contro-sfruttamento-lavorativo-caporalato",
+      "data": "2026-11-18T14:56:10+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "69b68cc70734",
+      "titolo": "Open 011, inaugurata la casa della mobilità giovanile e dell’intercultura",
+      "link": "https://www.comune.torino.it/novita/comunicati/open-011-inaugurata-casa-della-mobilita-giovanile-dellintercultura",
+      "data": "2026-11-18T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
     }
   ],
   "bilancio-regionale": [
@@ -373,14 +1005,6 @@
       "data": "2026-11-06T18:00:00+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
-    },
-    {
-      "id": "9b8f4bfd5bc7",
-      "titolo": "Il Ddl ColtivaItalia è legge: filiere, allevamento, insediamento dei giovani, moratoria sui mutui, contrasto alla peste suina",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/ddl-coltivaitalia-legge-filiere-allevamento-insediamento-dei-giovani-moratoria-sui-mutui-contrasto",
-      "data": "2026-11-05T15:23:15+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
     }
   ],
   "fondi-europei": [
@@ -439,14 +1063,6 @@
       "titolo": "Accordo governo - Regione: 242 milioni per interventi strategici in Piemonte",
       "link": "https://www.regione.piemonte.it/web/pinforma/notizie/accordo-governo-regione-242-milioni-per-interventi-strategici-piemonte",
       "data": "2026-11-19T15:39:26+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "20beeb33f913",
-      "titolo": "Lupo, il Piemonte al lavoro per il Piano di gestione della specie",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/lupo-piemonte-al-lavoro-per-piano-gestione-della-specie",
-      "data": "2026-11-04T12:23:57+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
     }
@@ -613,168 +1229,6 @@
       "fonte_id": "regione"
     }
   ],
-  "cultura-beni-culturali": [
-    {
-      "id": "219cfaed2956",
-      "titolo": "Aperta la nuova Biblioteca Centrale, oltre 20mila metri quadrati e la sala di lettura più grande d’Europa. Torino Esposizioni rinasce come luogo di cultura",
-      "link": "https://www.comune.torino.it/novita/comunicati/aperta-nuova-biblioteca-centrale-oltre-20mila-metri-quadrati-sala-lettura-piu",
-      "data": "2026-12-11T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "77b5384ae856",
-      "titolo": "3,5 milioni per la valorizzazione del patrimonio ecclesiastico",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/35-milioni-per-valorizzazione-patrimonio-ecclesiastico",
-      "data": "2026-12-03T11:03:19+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "4d1a5b5acb49",
-      "titolo": "Intelligenza artificiale e governance urbana, il sindaco Lo Russo a Parigi per la sesta tavola rotonda Ocse sulle smart cities",
-      "link": "https://www.comune.torino.it/novita/comunicati/intelligenza-artificiale-governance-urbana-sindaco-russo-parigi-per-sesta-tavola",
-      "data": "2026-12-02T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "954e0f61b256",
-      "titolo": "POSSIBILI DISSERVIZI AGLI SPORTELLI DELLA POLIZIA LOCALE",
-      "link": "https://www.comune.torino.it/novita/avvisi/possibili-disservizi-agli-sportelli-della-polizia-locale",
-      "data": "2026-11-30T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "cc7abbc07b0c",
-      "titolo": "Aliquote IMU invariate per il 2027",
-      "link": "https://www.comune.torino.it/novita/comunicati/aliquote-imu-invariate-per-2027",
-      "data": "2026-11-30T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "bdab7f7ccf47",
-      "titolo": "Metro 2. un viaggio tra le stazioni del futuro. Mole-Giardini Reali: una stazione tra cultura, storia e natura",
-      "link": "https://www.comune.torino.it/novita/comunicati/metro-2-un-viaggio-stazioni-futuro-mole-giardini-reali-una-stazione-cultura",
-      "data": "2026-11-30T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "1ec79618c74f",
-      "titolo": "Salute riproduttiva delle donne, il Piemonte capofila della campagna nazionale di prevenzione e informazione",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/salute-riproduttiva-delle-donne-piemonte-capofila-della-campagna-nazionale-prevenzione-informazione",
-      "data": "2026-11-30T11:27:36+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "8ce355935b69",
-      "titolo": "Cultura, la Regione alla Fiera del Libro di Guadalajara",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/cultura-regione-alla-fiera-libro-guadalajara",
-      "data": "2026-11-30T10:37:02+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "2b6234975ba4",
-      "titolo": "Concerto di Anna (15 dicembre 2026) e concerto de Il Volo (19 dicembre 2026) presso Inalpi Arena - convocazione per assegnazione posteggi e rilascio concessioni temporanee",
-      "link": "https://www.comune.torino.it/novita/notizie/concerto-anna-15-dicembre-2026-concerto-de-volo-19-dicembre-2026-presso-inalpi",
-      "data": "2026-11-27T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "f0ba98f01b82",
-      "titolo": "Giornata internazionale per l'eliminazione della violenza contro le donne",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/giornata-internazionale-per-leliminazione-della-violenza-contro-donne",
-      "data": "2026-11-25T11:22:21+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "8c5104d215b3",
-      "titolo": "Linee STAR gratuite il sabato e nei festivi dal 5 dicembre al 6 gennaio, in centro sosta a pagamento l’8, il 13 e il 20 dicembre",
-      "link": "https://www.comune.torino.it/novita/comunicati/linee-star-gratuite-sabato-nei-festivi-5-dicembre-al-6-gennaio-centro-sosta",
-      "data": "2026-11-24T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "c0862c7dd723",
-      "titolo": "Avviso pubblico rivolto a enti e associazioni del territorio per manifestare l'interesse a partecipare alla co-progettazione delle attività da realizzare presso l'Ex Safov (via Balbo 9/b) e da inserire all'interno di un patto educativo di comunità",
-      "link": "https://www.comune.torino.it/novita/avvisi/avviso-pubblico-rivolto-enti-associazioni-territorio-per-manifestare-linteresse",
-      "data": "2026-11-24T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "dfa31c6dd08b",
-      "titolo": "Casa Tennis e Casa Gusto: tutti i numeri del Set Perfetto",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/casa-tennis-casa-gusto-tutti-numeri-set-perfetto",
-      "data": "2026-11-23T13:55:48+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "ddf8038eae7d",
-      "titolo": "“Catch the ball!”, il flashmob di teatro-danza in via Roma",
-      "link": "https://www.comune.torino.it/novita/comunicati/catch-the-ball-flashmob-teatro-danza-via-roma",
-      "data": "2026-11-21T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "3c49ecbbe932",
-      "titolo": "Luci d’Artista, alla scoperta della 29esima edizione con i tour guidati nelle circoscrizioni",
-      "link": "https://www.comune.torino.it/novita/comunicati/luci-dartista-alla-scoperta-della-29esima-edizione-tour-guidati-nelle",
-      "data": "2026-11-20T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "783f6313c632",
-      "titolo": "Tennis Takes Over, Torino fa festa: sabato 21 e domenica 22 novembre una notte e una mattina tra musica, sport e cultura",
-      "link": "https://www.comune.torino.it/novita/comunicati/tennis-takes-over-torino-fa-festa-sabato-21-domenica-22-novembre-una-notte-una",
-      "data": "2026-11-20T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "9df94f4f04ad",
-      "titolo": "Accordo governo - Regione: 242 milioni per interventi strategici in Piemonte",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/accordo-governo-regione-242-milioni-per-interventi-strategici-piemonte",
-      "data": "2026-11-19T15:39:26+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "bba4041b5633",
-      "titolo": "Prima cabina di regia contro lo sfruttamento lavorativo e il caporalato",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/prima-cabina-regia-contro-sfruttamento-lavorativo-caporalato",
-      "data": "2026-11-18T14:56:10+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "69b68cc70734",
-      "titolo": "Open 011, inaugurata la casa della mobilità giovanile e dell’intercultura",
-      "link": "https://www.comune.torino.it/novita/comunicati/open-011-inaugurata-casa-della-mobilita-giovanile-dellintercultura",
-      "data": "2026-11-18T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "5344f986c78b",
-      "titolo": "Spazi pubblici dedicati al ricordo di Germana Erba, Emma Strada e Vincenza Castria",
-      "link": "https://www.comune.torino.it/novita/comunicati/spazi-pubblici-dedicati-al-ricordo-germana-erba-emma-strada-vincenza-castria",
-      "data": "2026-11-17T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    }
-  ],
   "edilizia-opere-pubbliche": [
     {
       "id": "5daae250b461",
@@ -853,188 +1307,6 @@
       "titolo": "“Torino cambia – Spazi che uniscono”, lavori in via Germagnano, strada del Cascinotto e via Sempione",
       "link": "https://www.comune.torino.it/novita/comunicati/torino-cambia-spazi-che-uniscono-lavori-via-germagnano-strada-cascinotto-via",
       "data": "2026-11-06T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    }
-  ],
-  "sociale-welfare": [
-    {
-      "id": "ebdc85aa85ed",
-      "titolo": "Ex Ilva, al Senato approvato il decreto",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/ex-ilva-al-senato-approvato-decreto",
-      "data": "2026-12-10T20:00:00+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "170c6c919380",
-      "titolo": "Inaugurato il nuovo polo educativo 0-6 di via Pietro Giuria",
-      "link": "https://www.comune.torino.it/novita/comunicati/inaugurato-nuovo-polo-educativo-0-6-via-pietro-giuria",
-      "data": "2026-12-09T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "a5722d15a09f",
-      "titolo": "Piano Inverno 2026-2027, Torino consolida la rete di servizi e percorsi di accoglienza",
-      "link": "https://www.comune.torino.it/novita/comunicati/piano-inverno-2026-2027-torino-consolida-rete-servizi-percorsi-accoglienza",
-      "data": "2026-12-02T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "19720851f986",
-      "titolo": "Welfare integrativo aziendale, nuova misura per i dipendenti della Regione",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/welfare-integrativo-aziendale-nuova-misura-per-dipendenti-della-regione",
-      "data": "2026-11-27T13:01:48+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "2ef79e240c60",
-      "titolo": "Benessere digitale, Torino adotta le raccomandazioni per bambine e bambini da 0 a 6 anni",
-      "link": "https://www.comune.torino.it/novita/comunicati/benessere-digitale-torino-adotta-raccomandazioni-per-bambine-bambini-0-6-anni",
-      "data": "2026-11-25T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "dd8ced64a864",
-      "titolo": "Una famiglia, una casa: 1000 alloggi per le giovani famiglie",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/una-famiglia-una-casa-1000-alloggi-per-giovani-famiglie",
-      "data": "2026-11-24T15:08:13+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "38800ca3a2dd",
-      "titolo": "Da ex bagni pubblici a polo per l’abitare sociale e l’autonomia. Inaugurato Roccavione Hub",
-      "link": "https://www.comune.torino.it/novita/comunicati/ex-bagni-pubblici-polo-per-labitare-sociale-lautonomia-inaugurato-roccavione-hub",
-      "data": "2026-11-24T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "b3cf77d2f5ca",
-      "titolo": "Potrebbe sempre servire?",
-      "link": "https://www.comune.torino.it/novita/notizie/potrebbe-sempre-servire",
-      "data": "2026-11-19T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "b05de598f910",
-      "titolo": "Giovani, inclusione e prossimità: domani, 20 novembre, l'evento di presentazione del progetto \"Presi Bene\"",
-      "link": "https://www.comune.torino.it/novita/comunicati/giovani-inclusione-prossimita-domani-20-novembre-levento-presentazione-progetto",
-      "data": "2026-11-19T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "5344f986c78b",
-      "titolo": "Spazi pubblici dedicati al ricordo di Germana Erba, Emma Strada e Vincenza Castria",
-      "link": "https://www.comune.torino.it/novita/comunicati/spazi-pubblici-dedicati-al-ricordo-germana-erba-emma-strada-vincenza-castria",
-      "data": "2026-11-17T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "9bf997bcc574",
-      "titolo": "Sicurezza urbana, un approccio integrato alle dipendenze e al reinserimento sociale",
-      "link": "https://www.comune.torino.it/novita/comunicati/sicurezza-urbana-un-approccio-integrato-alle-dipendenze-al-reinserimento-sociale",
-      "data": "2026-11-16T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "7fc683200887",
-      "titolo": "Vendita abusiva di giocattoli davanti a una scuola: sanzione e sequestro",
-      "link": "https://www.comune.torino.it/novita/comunicati/vendita-abusiva-giocattoli-davanti-una-scuola-sanzione-sequestro",
-      "data": "2026-11-06T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    }
-  ],
-  "commercio-artigianato": [
-    {
-      "id": "788787cc5972",
-      "titolo": "Piazza Bengasi, approvato il piano per sostenere commercio e attività del quartiere",
-      "link": "https://www.comune.torino.it/novita/comunicati/piazza-bengasi-approvato-piano-per-sostenere-commercio-attivita-quartiere",
-      "data": "2026-12-10T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "980329f0247b",
-      "titolo": "Mercati rionali: aperture straordinarie per le festività natalizie 2026",
-      "link": "https://www.comune.torino.it/novita/notizie/mercati-rionali-aperture-straordinarie-per-festivita-natalizie-2026",
-      "data": "2026-12-04T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "8b9e30a62d79",
-      "titolo": "Concessione del servizio di gestione del bar ristoro sito all’interno del Palazzo del ghiaccio di via Sanremo n. 67.",
-      "link": "https://www.comune.torino.it/novita/avvisi/concessione-servizio-gestione-bar-ristoro-sito-allinterno-palazzo-ghiaccio-via",
-      "data": "2026-12-03T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "b87097dc5dc2",
-      "titolo": "Commercio, un nuovo bando da oltre 5 milioni",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/commercio-un-nuovo-bando-oltre-5-milioni",
-      "data": "2026-12-01T09:39:27+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "6f83374f1917",
-      "titolo": "Bandi per le concessioni di posteggio: incontro con le Associazioni di categoria",
-      "link": "https://www.comune.torino.it/novita/comunicati/bandi-per-concessioni-posteggio-incontro-associazioni-categoria",
-      "data": "2026-11-25T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "88538498622e",
-      "titolo": "Il Set Perfetto: presentati i numeri finali di Casa Tennis, Casa Gusto e degli eventi diffusi organizzati per le Nitto ATP Finals",
-      "link": "https://www.comune.torino.it/novita/comunicati/set-perfetto-presentati-numeri-finali-casa-tennis-casa-gusto-degli-eventi",
-      "data": "2026-11-23T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "1290b15351f7",
-      "titolo": "Incontro con il Console Generale della Repubblica Popolare di Cina Chenggang Zang",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/incontro-console-generale-della-repubblica-popolare-cina-chenggang-zang",
-      "data": "2026-11-06T18:00:00+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    }
-  ],
-  "energia": [
-    {
-      "id": "788787cc5972",
-      "titolo": "Piazza Bengasi, approvato il piano per sostenere commercio e attività del quartiere",
-      "link": "https://www.comune.torino.it/novita/comunicati/piazza-bengasi-approvato-piano-per-sostenere-commercio-attivita-quartiere",
-      "data": "2026-12-10T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "9df94f4f04ad",
-      "titolo": "Accordo governo - Regione: 242 milioni per interventi strategici in Piemonte",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/accordo-governo-regione-242-milioni-per-interventi-strategici-piemonte",
-      "data": "2026-11-19T15:39:26+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "90bde7fa61ac",
-      "titolo": "Efficientamento energetico per due scuole e una biblioteca: approvati lavori per 1,7 milioni di euro",
-      "link": "https://www.comune.torino.it/novita/comunicati/efficientamento-energetico-per-due-scuole-una-biblioteca-approvati-lavori-per-17",
-      "data": "2026-11-17T12:00:00+00:00",
       "fonte": "Comune di Torino",
       "fonte_id": "comune_torino"
     }
@@ -1129,14 +1401,6 @@
       "data": "2026-11-06T18:00:00+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
-    },
-    {
-      "id": "5c6402b2b8aa",
-      "titolo": "CASA GUSTO: aperte le prenotazioni per le degustazioni e le visite guidate",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/casa-gusto-aperte-prenotazioni-per-degustazioni-visite-guidate",
-      "data": "2026-11-05T07:39:46+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
     }
   ],
   "montagna": [
@@ -1165,48 +1429,6 @@
       "fonte_id": "regione"
     }
   ],
-  "sanita-regionale": [
-    {
-      "id": "ee7ab434856e",
-      "titolo": "Il Piemonte presenta alla presidente del Parlamento Europeo l'ospedale da campo EMT2",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/piemonte-presenta-alla-presidente-parlamento-europeo-lospedale-campo-emt2",
-      "data": "2026-12-02T20:00:00+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "0644a4c4bc0c",
-      "titolo": "Il sindaco Lo Russo incontra l’amministratore delegato del Gruppo FS Strisciuglio, collegamenti ad alta velocità e sviluppo urbano al centro del confronto",
-      "link": "https://www.comune.torino.it/novita/comunicati/sindaco-russo-incontra-lamministratore-delegato-gruppo-fs-strisciuglio",
-      "data": "2026-11-26T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "9db29c9e141c",
-      "titolo": "Lavavetri molesto in zona Ospedale Molinette, denunciato",
-      "link": "https://www.comune.torino.it/novita/comunicati/lavavetri-molesto-zona-ospedale-molinette-denunciato",
-      "data": "2026-11-20T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "a2c0ec2b878f",
-      "titolo": "Patto per la lettura, primo incontro in Regione",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/patto-per-lettura-primo-incontro-regione",
-      "data": "2026-11-16T16:13:11+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "ae14b0ab5e87",
-      "titolo": "Sanità, osservatorio sul personale: 2.700 dipendenti in più oltre il turnover dal 2023",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/sanita-osservatorio-sul-personale-2700-dipendenti-piu-oltre-turnover-dal-2023",
-      "data": "2026-11-09T13:57:01+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    }
-  ],
   "ambiente-qualita-aria": [
     {
       "id": "4320dd5e37e0",
@@ -1215,204 +1437,6 @@
       "data": "2026-12-02T12:00:00+00:00",
       "fonte": "Comune di Torino",
       "fonte_id": "comune_torino"
-    }
-  ],
-  "pianificazione-territoriale": [
-    {
-      "id": "ee8d7ca534d2",
-      "titolo": "1 milione di euro ai 25 sistemi bibliotecari del Piemonte",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/1-milione-euro-ai-25-sistemi-bibliotecari-piemonte",
-      "data": "2026-12-01T15:28:26+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "e4a3dce3d35c",
-      "titolo": "Nuovo Piano Regolatore, la Giunta approva il progetto definitivo. Ora all’esame del Consiglio comunale",
-      "link": "https://www.comune.torino.it/novita/comunicati/nuovo-piano-regolatore-giunta-approva-progetto-definitivo-ora-allesame-consiglio",
-      "data": "2026-12-01T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "c0862c7dd723",
-      "titolo": "Avviso pubblico rivolto a enti e associazioni del territorio per manifestare l'interesse a partecipare alla co-progettazione delle attività da realizzare presso l'Ex Safov (via Balbo 9/b) e da inserire all'interno di un patto educativo di comunità",
-      "link": "https://www.comune.torino.it/novita/avvisi/avviso-pubblico-rivolto-enti-associazioni-territorio-per-manifestare-linteresse",
-      "data": "2026-11-24T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "b05de598f910",
-      "titolo": "Giovani, inclusione e prossimità: domani, 20 novembre, l'evento di presentazione del progetto \"Presi Bene\"",
-      "link": "https://www.comune.torino.it/novita/comunicati/giovani-inclusione-prossimita-domani-20-novembre-levento-presentazione-progetto",
-      "data": "2026-11-19T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "a2c0ec2b878f",
-      "titolo": "Patto per la lettura, primo incontro in Regione",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/patto-per-lettura-primo-incontro-regione",
-      "data": "2026-11-16T16:13:11+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    }
-  ],
-  "istruzione-formazione": [
-    {
-      "id": "b6fc9a6169f4",
-      "titolo": "Scuole paritarie, oltre 6,75 milioni di euro a sostegno della libertà di scelta educativa",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/scuole-paritarie-oltre-675-milioni-euro-sostegno-della-liberta-scelta-educativa",
-      "data": "2026-12-01T12:13:44+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "38e6a57114c5",
-      "titolo": "Nuovi investimenti per le scuole cittadine: al via interventi per 1,75 milioni di euro",
-      "link": "https://www.comune.torino.it/novita/comunicati/nuovi-investimenti-per-scuole-cittadine-al-via-interventi-per-175-milioni-euro",
-      "data": "2026-11-25T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "2ef79e240c60",
-      "titolo": "Benessere digitale, Torino adotta le raccomandazioni per bambine e bambini da 0 a 6 anni",
-      "link": "https://www.comune.torino.it/novita/comunicati/benessere-digitale-torino-adotta-raccomandazioni-per-bambine-bambini-0-6-anni",
-      "data": "2026-11-25T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "098b9a9b9814",
-      "titolo": "Il Corecom Piemonte rilancia “ONLINE, ONLIFE”",
-      "link": "https://www.cr.piemonte.it/cms/corecom/articoli/comunicati-stampa/il-corecom-piemonte-rilancia-online-onlife",
-      "data": "2026-11-23T12:53:05+00:00",
-      "fonte": "Consiglio Regionale",
-      "fonte_id": "consiglio"
-    },
-    {
-      "id": "f7dae5392ba2",
-      "titolo": "Voucher scuola, la Regione finanzia tutte le domande",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/voucher-scuola-regione-finanzia-tutte-domande",
-      "data": "2026-11-20T14:58:48+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "5ca6eb47f884",
-      "titolo": "Chicco di Grano, inaugurata la nuova sede in via Brissogne",
-      "link": "https://www.comune.torino.it/novita/comunicati/chicco-grano-inaugurata-nuova-sede-via-brissogne",
-      "data": "2026-11-20T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "90bde7fa61ac",
-      "titolo": "Efficientamento energetico per due scuole e una biblioteca: approvati lavori per 1,7 milioni di euro",
-      "link": "https://www.comune.torino.it/novita/comunicati/efficientamento-energetico-per-due-scuole-una-biblioteca-approvati-lavori-per-17",
-      "data": "2026-11-17T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "a2c0ec2b878f",
-      "titolo": "Patto per la lettura, primo incontro in Regione",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/patto-per-lettura-primo-incontro-regione",
-      "data": "2026-11-16T16:13:11+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "d7c5bb011035",
-      "titolo": "Allarme bomba nelle scuole, 463 segnalazioni in Piemonte. Il presidente Cirio: \"Vigili e pronti ad intervenire, domani scuole aperte\"",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/allarme-bomba-nelle-scuole-463-segnalazioni-piemonte-presidente-cirio-vigili-pronti-ad-intervenire",
-      "data": "2026-11-11T19:15:26+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "9a679ac52346",
-      "titolo": "Allarme bomba nelle scuole, 463 segnalazioni in Piemonte",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/allarme-bomba-nelle-scuole-463-segnalazioni-piemonte",
-      "data": "2026-11-11T19:15:26+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "7fc683200887",
-      "titolo": "Vendita abusiva di giocattoli davanti a una scuola: sanzione e sequestro",
-      "link": "https://www.comune.torino.it/novita/comunicati/vendita-abusiva-giocattoli-davanti-una-scuola-sanzione-sequestro",
-      "data": "2026-11-06T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "459c97fe737f",
-      "titolo": "Il futuro del tartufo si coltiva a scuola: da Chieri parte il tour negli istituti agrari",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/futuro-tartufo-si-coltiva-scuola-chieri-parte-tour-negli-istituti-agrari",
-      "data": "2026-11-03T15:38:18+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    }
-  ],
-  "giovani": [
-    {
-      "id": "8ce355935b69",
-      "titolo": "Cultura, la Regione alla Fiera del Libro di Guadalajara",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/cultura-regione-alla-fiera-libro-guadalajara",
-      "data": "2026-11-30T10:37:02+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "dd8ced64a864",
-      "titolo": "Una famiglia, una casa: 1000 alloggi per le giovani famiglie",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/una-famiglia-una-casa-1000-alloggi-per-giovani-famiglie",
-      "data": "2026-11-24T15:08:13+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "71ae533954d4",
-      "titolo": "Olimpiadi Torino 2006, la gestione passa alla Regione",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/olimpiadi-torino-2006-gestione-passa-alla-regione",
-      "data": "2026-11-23T15:46:19+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "b05de598f910",
-      "titolo": "Giovani, inclusione e prossimità: domani, 20 novembre, l'evento di presentazione del progetto \"Presi Bene\"",
-      "link": "https://www.comune.torino.it/novita/comunicati/giovani-inclusione-prossimita-domani-20-novembre-levento-presentazione-progetto",
-      "data": "2026-11-19T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "69b68cc70734",
-      "titolo": "Open 011, inaugurata la casa della mobilità giovanile e dell’intercultura",
-      "link": "https://www.comune.torino.it/novita/comunicati/open-011-inaugurata-casa-della-mobilita-giovanile-dellintercultura",
-      "data": "2026-11-18T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "be123f659eef",
-      "titolo": "25 novembre, Torino rinnova il proprio impegno contro la violenza sulle donne",
-      "link": "https://www.comune.torino.it/novita/comunicati/25-novembre-torino-rinnova-proprio-impegno-contro-violenza-sulle-donne",
-      "data": "2026-11-17T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "9b8f4bfd5bc7",
-      "titolo": "Il Ddl ColtivaItalia è legge: filiere, allevamento, insediamento dei giovani, moratoria sui mutui, contrasto alla peste suina",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/ddl-coltivaitalia-legge-filiere-allevamento-insediamento-dei-giovani-moratoria-sui-mutui-contrasto",
-      "data": "2026-11-05T15:23:15+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
     }
   ],
   "crisi-automotive": [
@@ -1515,14 +1539,6 @@
       "titolo": "Fuori protocollo, oltre 100 iscritti al primo gruppo di lettura per dipendenti regionali",
       "link": "https://www.regione.piemonte.it/web/pinforma/notizie/fuori-protocollo-oltre-100-iscritti-al-primo-gruppo-lettura-per-dipendenti-regionali",
       "data": "2026-11-16T15:18:07+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "20beeb33f913",
-      "titolo": "Lupo, il Piemonte al lavoro per il Piano di gestione della specie",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/lupo-piemonte-al-lavoro-per-piano-gestione-della-specie",
-      "data": "2026-11-04T12:23:57+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
     }
