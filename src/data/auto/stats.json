@@ -1,22 +1,22 @@
 {
   "totale_notizie": 200,
   "notizie_per_fonte": {
-    "comune_torino": 151,
-    "regione": 48,
+    "comune_torino": 142,
+    "regione": 57,
     "consiglio": 1
   },
   "temi_attivi": [
+    {
+      "tema": "sport",
+      "conteggio": 20
+    },
     {
       "tema": "cultura-beni-culturali",
       "conteggio": 20
     },
     {
       "tema": "lavoro-occupazione",
-      "conteggio": 20
-    },
-    {
-      "tema": "sport",
-      "conteggio": 20
+      "conteggio": 19
     },
     {
       "tema": "sociale-welfare",
@@ -24,28 +24,28 @@
     },
     {
       "tema": "istruzione-formazione",
+      "conteggio": 12
+    },
+    {
+      "tema": "enti-locali-piccoli-comuni",
       "conteggio": 11
     },
     {
-      "tema": "agricoltura",
-      "conteggio": 9
+      "tema": "edilizia-opere-pubbliche",
+      "conteggio": 10
     },
     {
-      "tema": "edilizia-opere-pubbliche",
-      "conteggio": 9
+      "tema": "agricoltura",
+      "conteggio": 10
     },
     {
       "tema": "sanita-regionale",
       "conteggio": 8
     },
     {
-      "tema": "bilancio-regionale",
-      "conteggio": 8
-    },
-    {
-      "tema": "attivita-produttive",
+      "tema": "commercio-artigianato",
       "conteggio": 8
     }
   ],
-  "totale_temi_con_notizie": 25
+  "totale_temi_con_notizie": 24
 }
