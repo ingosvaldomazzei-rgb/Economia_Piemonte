@@ -1,4 +1,166 @@
 {
+  "sport": [
+    {
+      "id": "36b8202667ac",
+      "titolo": "Pattinaggio su ghiaccio in Piazza Solferino prezzi agevolati per i possessori della Torino Sport Card - Let's To.",
+      "link": "https://www.comune.torino.it/novita/notizie/pattinaggio-ghiaccio-piazza-solferino-prezzi-agevolati-per-possessori-della",
+      "data": "2026-12-17T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "523abf268c67",
+      "titolo": "Regione Piemonte e Fondazione Crt insieme per scuola, università e sport",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/regione-piemonte-fondazione-crt-insieme-per-scuola-universita-sport",
+      "data": "2026-12-16T14:26:31+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "a548110c3572",
+      "titolo": "Distretti del Commercio, nuovo bando da 5 milioni",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/distretti-commercio-nuovo-bando-5-milioni",
+      "data": "2026-12-16T11:47:16+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "8d98217649d8",
+      "titolo": "Evento FRIENDS FOR A LEGEND (09 gennaio 2026) presso Inalpi Arena - convocazione per assegnazione posteggi e rilascio concessioni temporanee",
+      "link": "https://www.comune.torino.it/novita/notizie/evento-friends-for-legend-09-gennaio-2026-presso-inalpi-arena-convocazione-per",
+      "data": "2026-12-14T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "26fd993b43b3",
+      "titolo": "Trasporti più efficienti, strade più sicure: 13, 7 milioni per la mobilità sostenibile",
+      "link": "https://www.comune.torino.it/novita/comunicati/trasporti-piu-efficienti-strade-piu-sicure-13-7-milioni-per-mobilita-sostenibile",
+      "data": "2026-12-10T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "504ce1ce4d65",
+      "titolo": "Via libera al nuovo Regolamento per il trasporto di persone con disabilità impossibilitate all'uso dei mezzi pubblici",
+      "link": "https://www.comune.torino.it/novita/comunicati/via-libera-al-nuovo-regolamento-per-trasporto-persone-disabilita-impossibilitate",
+      "data": "2026-12-09T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "933b13193f89",
+      "titolo": "Volley femminile, la Coppa Italia fa il bis sotto la Mole",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/volley-femminile-coppa-italia-fa-bis-sotto-mole",
+      "data": "2026-12-01T14:30:57+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "b87097dc5dc2",
+      "titolo": "Commercio, un nuovo bando da oltre 5 milioni",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/commercio-un-nuovo-bando-oltre-5-milioni",
+      "data": "2026-12-01T09:39:27+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "954e0f61b256",
+      "titolo": "POSSIBILI DISSERVIZI AGLI SPORTELLI DELLA POLIZIA LOCALE",
+      "link": "https://www.comune.torino.it/novita/avvisi/possibili-disservizi-agli-sportelli-della-polizia-locale",
+      "data": "2026-11-30T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "8bdbb5a3049f",
+      "titolo": "Il PalaGinnastica di via Pacchiotti intitolato a Patrizia Signor, tra commozione e memoria condivisa",
+      "link": "https://www.comune.torino.it/novita/comunicati/palaginnastica-via-pacchiotti-intitolato-patrizia-signor-commozione-memoria",
+      "data": "2026-11-28T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "2b6234975ba4",
+      "titolo": "Concerto di Anna (15 dicembre 2026) e concerto de Il Volo (19 dicembre 2026) presso Inalpi Arena - convocazione per assegnazione posteggi e rilascio concessioni temporanee",
+      "link": "https://www.comune.torino.it/novita/notizie/concerto-anna-15-dicembre-2026-concerto-de-volo-19-dicembre-2026-presso-inalpi",
+      "data": "2026-11-27T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "219d4aff1e3d",
+      "titolo": "A VTM 2026 oltre 5.000 B2B: Piemonte motore dell’innovazione della mobilità del futuro",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/vtm-2026-oltre-5000-b2b-piemonte-motore-dellinnovazione-della-mobilita-futuro",
+      "data": "2026-11-25T14:04:06+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "8caf150448b9",
+      "titolo": "A VTM i numeri del futuro della mobilità",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/vtm-numeri-futuro-della-mobilita",
+      "data": "2026-11-23T16:44:10+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "71ae533954d4",
+      "titolo": "Olimpiadi Torino 2006, la gestione passa alla Regione",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/olimpiadi-torino-2006-gestione-passa-alla-regione",
+      "data": "2026-11-23T15:46:19+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "88538498622e",
+      "titolo": "Il Set Perfetto: presentati i numeri finali di Casa Tennis, Casa Gusto e degli eventi diffusi organizzati per le Nitto ATP Finals",
+      "link": "https://www.comune.torino.it/novita/comunicati/set-perfetto-presentati-numeri-finali-casa-tennis-casa-gusto-degli-eventi",
+      "data": "2026-11-23T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "783f6313c632",
+      "titolo": "Tennis Takes Over, Torino fa festa: sabato 21 e domenica 22 novembre una notte e una mattina tra musica, sport e cultura",
+      "link": "https://www.comune.torino.it/novita/comunicati/tennis-takes-over-torino-fa-festa-sabato-21-domenica-22-novembre-una-notte-una",
+      "data": "2026-11-20T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "ffe171032648",
+      "titolo": "Notre Dame de Paris (04- 07 dicembre 2026) e concerto di Cesare Cremonini (09,10 e 12 dicembre 2026) presso Inalpi Arena - convocazione per assegnazione posteggi e rilascio concessioni temporanee",
+      "link": "https://www.comune.torino.it/novita/notizie/notre-dame-de-paris-04-07-dicembre-2026-concerto-cesare-cremonini-0910-12",
+      "data": "2026-11-20T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "80748d8b454e",
+      "titolo": "Il Giganotosauro torna al Museo Regionale di Scienze Naturali",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/giganotosauro-torna-al-museo-regionale-scienze-naturali",
+      "data": "2026-11-19T09:46:39+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "adc596c87909",
+      "titolo": "Servizio di trasporto per le persone con disabilità: via libera della Giunta alla revisione del regolamento",
+      "link": "https://www.comune.torino.it/novita/comunicati/servizio-trasporto-per-persone-disabilita-via-libera-della-giunta-alla-revisione",
+      "data": "2026-11-17T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "debfad889580",
+      "titolo": "A Casa Tennis celebrati oltre 200 atleti piemontesi",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/casa-tennis-celebrati-oltre-200-atleti-piemontesi",
+      "data": "2026-11-17T09:39:09+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    }
+  ],
   "universita-ricerca": [
     {
       "id": "9e1807fc3edf",
@@ -243,168 +405,6 @@
       "data": "2026-11-16T15:10:43+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
-    }
-  ],
-  "sport": [
-    {
-      "id": "523abf268c67",
-      "titolo": "Regione Piemonte e Fondazione Crt insieme per scuola, università e sport",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/regione-piemonte-fondazione-crt-insieme-per-scuola-universita-sport",
-      "data": "2026-12-16T14:26:31+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "a548110c3572",
-      "titolo": "Distretti del Commercio, nuovo bando da 5 milioni",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/distretti-commercio-nuovo-bando-5-milioni",
-      "data": "2026-12-16T11:47:16+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "8d98217649d8",
-      "titolo": "Evento FRIENDS FOR A LEGEND (09 gennaio 2026) presso Inalpi Arena - convocazione per assegnazione posteggi e rilascio concessioni temporanee",
-      "link": "https://www.comune.torino.it/novita/notizie/evento-friends-for-legend-09-gennaio-2026-presso-inalpi-arena-convocazione-per",
-      "data": "2026-12-14T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "26fd993b43b3",
-      "titolo": "Trasporti più efficienti, strade più sicure: 13, 7 milioni per la mobilità sostenibile",
-      "link": "https://www.comune.torino.it/novita/comunicati/trasporti-piu-efficienti-strade-piu-sicure-13-7-milioni-per-mobilita-sostenibile",
-      "data": "2026-12-10T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "504ce1ce4d65",
-      "titolo": "Via libera al nuovo Regolamento per il trasporto di persone con disabilità impossibilitate all'uso dei mezzi pubblici",
-      "link": "https://www.comune.torino.it/novita/comunicati/via-libera-al-nuovo-regolamento-per-trasporto-persone-disabilita-impossibilitate",
-      "data": "2026-12-09T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "933b13193f89",
-      "titolo": "Volley femminile, la Coppa Italia fa il bis sotto la Mole",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/volley-femminile-coppa-italia-fa-bis-sotto-mole",
-      "data": "2026-12-01T14:30:57+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "b87097dc5dc2",
-      "titolo": "Commercio, un nuovo bando da oltre 5 milioni",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/commercio-un-nuovo-bando-oltre-5-milioni",
-      "data": "2026-12-01T09:39:27+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "954e0f61b256",
-      "titolo": "POSSIBILI DISSERVIZI AGLI SPORTELLI DELLA POLIZIA LOCALE",
-      "link": "https://www.comune.torino.it/novita/avvisi/possibili-disservizi-agli-sportelli-della-polizia-locale",
-      "data": "2026-11-30T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "8bdbb5a3049f",
-      "titolo": "Il PalaGinnastica di via Pacchiotti intitolato a Patrizia Signor, tra commozione e memoria condivisa",
-      "link": "https://www.comune.torino.it/novita/comunicati/palaginnastica-via-pacchiotti-intitolato-patrizia-signor-commozione-memoria",
-      "data": "2026-11-28T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "2b6234975ba4",
-      "titolo": "Concerto di Anna (15 dicembre 2026) e concerto de Il Volo (19 dicembre 2026) presso Inalpi Arena - convocazione per assegnazione posteggi e rilascio concessioni temporanee",
-      "link": "https://www.comune.torino.it/novita/notizie/concerto-anna-15-dicembre-2026-concerto-de-volo-19-dicembre-2026-presso-inalpi",
-      "data": "2026-11-27T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "219d4aff1e3d",
-      "titolo": "A VTM 2026 oltre 5.000 B2B: Piemonte motore dell’innovazione della mobilità del futuro",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/vtm-2026-oltre-5000-b2b-piemonte-motore-dellinnovazione-della-mobilita-futuro",
-      "data": "2026-11-25T14:04:06+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "8caf150448b9",
-      "titolo": "A VTM i numeri del futuro della mobilità",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/vtm-numeri-futuro-della-mobilita",
-      "data": "2026-11-23T16:44:10+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "71ae533954d4",
-      "titolo": "Olimpiadi Torino 2006, la gestione passa alla Regione",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/olimpiadi-torino-2006-gestione-passa-alla-regione",
-      "data": "2026-11-23T15:46:19+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "88538498622e",
-      "titolo": "Il Set Perfetto: presentati i numeri finali di Casa Tennis, Casa Gusto e degli eventi diffusi organizzati per le Nitto ATP Finals",
-      "link": "https://www.comune.torino.it/novita/comunicati/set-perfetto-presentati-numeri-finali-casa-tennis-casa-gusto-degli-eventi",
-      "data": "2026-11-23T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "783f6313c632",
-      "titolo": "Tennis Takes Over, Torino fa festa: sabato 21 e domenica 22 novembre una notte e una mattina tra musica, sport e cultura",
-      "link": "https://www.comune.torino.it/novita/comunicati/tennis-takes-over-torino-fa-festa-sabato-21-domenica-22-novembre-una-notte-una",
-      "data": "2026-11-20T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "ffe171032648",
-      "titolo": "Notre Dame de Paris (04- 07 dicembre 2026) e concerto di Cesare Cremonini (09,10 e 12 dicembre 2026) presso Inalpi Arena - convocazione per assegnazione posteggi e rilascio concessioni temporanee",
-      "link": "https://www.comune.torino.it/novita/notizie/notre-dame-de-paris-04-07-dicembre-2026-concerto-cesare-cremonini-0910-12",
-      "data": "2026-11-20T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "80748d8b454e",
-      "titolo": "Il Giganotosauro torna al Museo Regionale di Scienze Naturali",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/giganotosauro-torna-al-museo-regionale-scienze-naturali",
-      "data": "2026-11-19T09:46:39+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "adc596c87909",
-      "titolo": "Servizio di trasporto per le persone con disabilità: via libera della Giunta alla revisione del regolamento",
-      "link": "https://www.comune.torino.it/novita/comunicati/servizio-trasporto-per-persone-disabilita-via-libera-della-giunta-alla-revisione",
-      "data": "2026-11-17T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "debfad889580",
-      "titolo": "A Casa Tennis celebrati oltre 200 atleti piemontesi",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/casa-tennis-celebrati-oltre-200-atleti-piemontesi",
-      "data": "2026-11-17T09:39:09+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "840f08b1a56a",
-      "titolo": "Inaugurate Casa Tennis e Casa Gusto 2026",
-      "link": "https://www.comune.torino.it/novita/comunicati/inaugurate-casa-tennis-casa-gusto-2026",
-      "data": "2026-11-13T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
     }
   ],
   "cultura-beni-culturali": [
