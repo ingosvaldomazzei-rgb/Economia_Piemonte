@@ -20,6 +20,46 @@
     "colore": "#dc2626"
   },
   {
+    "id": "113fc290f40f",
+    "titolo": "Protezione Civile, il Gruppo comunale dei Volontari festeggia i 20 anni con una cerimonia a Palazzo Civico",
+    "link": "https://www.comune.torino.it/novita/comunicati/protezione-civile-gruppo-comunale-dei-volontari-festeggia-20-anni-una-cerimonia",
+    "descrizione": "Nella cerimonia ufficiale in sala Carpanini erano presenti il sindaco Stefano Lo Russo e l’assessore con delega alla Protezione civile Francesco Tresso",
+    "data": "2026-12-18T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
+    "id": "bf39348a99c5",
+    "titolo": "Biblioteca Centrale, quasi quarantamila ingressi in quattro giorni. Apertura prolungata nel fine settimana",
+    "link": "https://www.comune.torino.it/novita/comunicati/biblioteca-centrale-quasi-quarantamila-ingressi-quattro-giorni-apertura",
+    "descrizione": "A una settimana dall’apertura, crescono l’interesse e la voglia di scoprire da vicino la nuova Biblioteca Centrale al Valentino.",
+    "data": "2026-12-18T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
+    "id": "5d3cd04db95d",
+    "titolo": "Torino, molestie sessuali a bordo di un autobus: arrestato un 67enne",
+    "link": "https://www.comune.torino.it/novita/comunicati/torino-molestie-sessuali-bordo-un-autobus-arrestato-un-67enne",
+    "descrizione": "Protagonista della vicenda un cittadino italiano di 67 anni, arrestato dagli agenti del Reparto Operativo Speciale (ROS) della Polizia Locale di Torino.",
+    "data": "2026-12-18T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
+    "id": "039be69c1fb1",
+    "titolo": "Tariffe 2027 per urbanistica, edilizia privata e ambiente urbano",
+    "link": "https://www.comune.torino.it/novita/avvisi/tariffe-2027-per-urbanistica-edilizia-privata-ambiente-urbano",
+    "descrizione": "Dal 1° gennaio 2027 si applicano le nuove tariffe relative a diritti, atti e procedure in materia di urbanistica, edilizia privata e ambiente urbano.",
+    "data": "2026-12-18T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
     "id": "054aacfbacb7",
     "titolo": "Chiusura Archivio Storico il 24 e il 31 dicembre 2026 alle ore 14:00",
     "link": "https://www.comune.torino.it/novita/avvisi/chiusura-archivio-storico-24-31-dicembre-2026-alle-ore-1400",
@@ -243,7 +283,7 @@
     "id": "3197aba180e9",
     "titolo": "Progetto Avrò cura di te",
     "link": "https://www.comune.torino.it/novita/notizie/progetto-avro-cura-te",
-    "descrizione": "serve ad offrire sostegno e vicinanza a bambini e ragazzi che affrontano periodi di ricovero ospedaliero",
+    "descrizione": "Serve ad offrire sostegno e vicinanza a bambini e ragazzi che affrontano periodi di ricovero ospedaliero",
     "data": "2026-12-15T12:00:00+00:00",
     "fonte": "Comune di Torino",
     "fonte_id": "comune_torino",
@@ -1958,45 +1998,5 @@
     "fonte": "Regione Piemonte",
     "fonte_id": "regione",
     "colore": "#2563eb"
-  },
-  {
-    "id": "7952144c0d03",
-    "titolo": "\"Autonomia in Cascina\", a Falchera nuovi spazi per costruire progetti di vita indipendente per le persone con disabilità",
-    "link": "https://www.comune.torino.it/novita/comunicati/autonomia-cascina-falchera-nuovi-spazi-per-costruire-progetti-vita-indipendente",
-    "descrizione": "Sono stati inaugurati a Cascina Falchera gli spazi di Autonomia in Cascina, progetto promosso dalla Città di Torino e realizzato dal Consorzio Kairos.",
-    "data": "2026-11-10T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "9f4151e9490a",
-    "titolo": "Più spazi per gli studenti ai Murazzi: la Giunta da il via libera a dieci anni di aule studio con Edisu",
-    "link": "https://www.comune.torino.it/novita/comunicati/piu-spazi-per-studenti-ai-murazzi-giunta-via-libera-dieci-anni-aule-studio-edisu",
-    "descrizione": "Questa mattina la Giunta Comunale ha approvato la delibera che segna una svolta per la valorizzazione del patrimonio cittadino.",
-    "data": "2026-11-10T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "60aa6f38d919",
-    "titolo": "Sharing, approvate le nuove regole per bici, monopattini e scooter",
-    "link": "https://www.comune.torino.it/novita/comunicati/sharing-approvate-nuove-regole-per-bici-monopattini-scooter",
-    "descrizione": "Una rete di postazioni dedicate in tutti i quartieri, una distribuzione dei mezzi più organizzata e un servizio unico.",
-    "data": "2026-11-10T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "bef9c560b609",
-    "titolo": "Manutenzione delle strade: 1,7 milioni di euro per interventi nei quartieri e sulla collina. Approvati i progetti",
-    "link": "https://www.comune.torino.it/novita/comunicati/manutenzione-delle-strade-17-milioni-euro-per-interventi-nei-quartieri-sulla",
-    "descrizione": "Da corso Matteotti a strada della Creusa, da via Napione a via Pirano, fino alla collina di Superga.",
-    "data": "2026-11-10T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
   }
 ]
