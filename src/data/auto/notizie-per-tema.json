@@ -1,4 +1,22 @@
 {
+  "ambiente-qualita-aria": [
+    {
+      "id": "508cbbb8bba3",
+      "titolo": "Misure antismog: da domani, sabato 19 dicembre, torna il livello 0 (bianco)",
+      "link": "https://www.comune.torino.it/novita/comunicati/misure-antismog-domani-sabato-19-dicembre-torna-livello-0-bianco",
+      "data": "2026-12-18T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "4320dd5e37e0",
+      "titolo": "Semaforo antismog: domani, giovedì 3 dicembre, scatta il livello 2 (rosso)",
+      "link": "https://www.comune.torino.it/novita/comunicati/semaforo-antismog-domani-giovedi-3-dicembre-scatta-livello-2-rosso",
+      "data": "2026-12-02T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    }
+  ],
   "sport": [
     {
       "id": "36b8202667ac",
@@ -497,6 +515,14 @@
       "fonte_id": "comune_torino"
     },
     {
+      "id": "67f4393eada2",
+      "titolo": "Avviso pubblico “Circoscrizioni, che spettacolo... dal vivo! 2027”",
+      "link": "https://www.comune.torino.it/novita/avvisi/avviso-pubblico-circoscrizioni-che-spettacolo-vivo-2027",
+      "data": "2026-11-26T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
       "id": "f0ba98f01b82",
       "titolo": "Giornata internazionale per l'eliminazione della violenza contro le donne",
       "link": "https://www.regione.piemonte.it/web/pinforma/notizie/giornata-internazionale-per-leliminazione-della-violenza-contro-donne",
@@ -557,14 +583,6 @@
       "titolo": "Accordo governo - Regione: 242 milioni per interventi strategici in Piemonte",
       "link": "https://www.regione.piemonte.it/web/pinforma/notizie/accordo-governo-regione-242-milioni-per-interventi-strategici-piemonte",
       "data": "2026-11-19T15:39:26+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "bba4041b5633",
-      "titolo": "Prima cabina di regia contro lo sfruttamento lavorativo e il caporalato",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/prima-cabina-regia-contro-sfruttamento-lavorativo-caporalato",
-      "data": "2026-11-18T14:56:10+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
     }
@@ -1525,16 +1543,6 @@
       "data": "2026-11-16T15:10:43+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
-    }
-  ],
-  "ambiente-qualita-aria": [
-    {
-      "id": "4320dd5e37e0",
-      "titolo": "Semaforo antismog: domani, giovedì 3 dicembre, scatta il livello 2 (rosso)",
-      "link": "https://www.comune.torino.it/novita/comunicati/semaforo-antismog-domani-giovedi-3-dicembre-scatta-livello-2-rosso",
-      "data": "2026-12-02T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
     }
   ],
   "attivita-produttive": [
