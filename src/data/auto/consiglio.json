@@ -1,13 +1,13 @@
 {
-  "ultimo_aggiornamento": "2026-12-18T21:49:39.172308+00:00",
+  "ultimo_aggiornamento": "2026-12-19T04:42:35.202895+00:00",
   "sedute": [
     {
       "id": "258854783d68",
       "tipo": "seduta",
       "numero": "124",
-      "titolo": "Seduta n. 124 del 18/12/2026",
-      "data": "2026-12-18T00:00:00+00:00",
-      "link": "https://www.cr.piemonte.it/seduteconsiglio/appl/search/seduta.php?numero_seduta=124&data_seduta=18-12-2026",
+      "titolo": "Seduta n. 124 del 21/12/2026",
+      "data": "2026-12-21T00:00:00+00:00",
+      "link": "https://www.cr.piemonte.it/seduteconsiglio/appl/search/seduta.php?numero_seduta=124&data_seduta=21-12-2026",
       "sintesi_url": "",
       "sintesi_testo": ""
     },
@@ -18,7 +18,7 @@
       "titolo": "Seduta n. 123 del 17/12/2026",
       "data": "2026-12-17T00:00:00+00:00",
       "link": "https://www.cr.piemonte.it/seduteconsiglio/appl/search/seduta.php?numero_seduta=123&data_seduta=17-12-2026",
-      "sintesi_url": "",
+      "sintesi_url": "https://www.cr.piemonte.it/seduteconsiglio/appl/search/download.php?num_seduta=89549&nome_file=Sintesi%20n.%20123_17%20dicembre2026.pdf&tipo=sintesi",
       "sintesi_testo": ""
     },
     {
@@ -28,7 +28,7 @@
       "titolo": "Seduta n. 122 del 16/12/2026",
       "data": "2026-12-16T00:00:00+00:00",
       "link": "https://www.cr.piemonte.it/seduteconsiglio/appl/search/seduta.php?numero_seduta=122&data_seduta=16-12-2026",
-      "sintesi_url": "",
+      "sintesi_url": "https://www.cr.piemonte.it/seduteconsiglio/appl/search/download.php?num_seduta=89548&nome_file=Sintesi%20n.%20122_16%20dicembre2026.pdf&tipo=sintesi",
       "sintesi_testo": ""
     },
     {
@@ -38,7 +38,7 @@
       "titolo": "Seduta n. 121 del 15/12/2026",
       "data": "2026-12-15T00:00:00+00:00",
       "link": "https://www.cr.piemonte.it/seduteconsiglio/appl/search/seduta.php?numero_seduta=121&data_seduta=15-12-2026",
-      "sintesi_url": "",
+      "sintesi_url": "https://www.cr.piemonte.it/seduteconsiglio/appl/search/download.php?num_seduta=89547&nome_file=Sintesi%20n.%20121_15%20dicembre2026.pdf&tipo=sintesi",
       "sintesi_testo": ""
     },
     {
@@ -48,7 +48,7 @@
       "titolo": "Seduta n. 120 del 14/12/2026",
       "data": "2026-12-14T00:00:00+00:00",
       "link": "https://www.cr.piemonte.it/seduteconsiglio/appl/search/seduta.php?numero_seduta=120&data_seduta=14-12-2026",
-      "sintesi_url": "",
+      "sintesi_url": "https://www.cr.piemonte.it/seduteconsiglio/appl/search/download.php?num_seduta=89546&nome_file=Sintesi%20n.%20120_14%20dicembre2026.pdf&tipo=sintesi",
       "sintesi_testo": ""
     },
     {
@@ -2308,11 +2308,11 @@
   ],
   "statistiche": {
     "totale_sedute": 50,
-    "totale_interrogazioni": 149,
-    "totale_interpellanze": 1,
-    "totale_mozioni": 2,
-    "totale_odg": 98,
-    "mozioni_approvate": 59,
-    "mozioni_respinte": 19
+    "totale_interrogazioni": 100,
+    "totale_interpellanze": 0,
+    "totale_mozioni": 9,
+    "totale_odg": 191,
+    "mozioni_approvate": 103,
+    "mozioni_respinte": 40
   }
 }
