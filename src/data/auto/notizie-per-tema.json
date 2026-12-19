@@ -1,4 +1,110 @@
 {
+  "istruzione-formazione": [
+    {
+      "id": "ddc3aad925f9",
+      "titolo": "L'ex scuola di via Venaria diventa la nuova casa degli scout",
+      "link": "https://www.comune.torino.it/novita/comunicati/lex-scuola-via-venaria-diventa-nuova-casa-degli-scout",
+      "data": "2026-12-19T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "523abf268c67",
+      "titolo": "Regione Piemonte e Fondazione Crt insieme per scuola, università e sport",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/regione-piemonte-fondazione-crt-insieme-per-scuola-universita-sport",
+      "data": "2026-12-16T14:26:31+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "5f4f5d846631",
+      "titolo": "Efficientamento energetico, approvati 5 progetti: lavori per 9,8 milioni di euro",
+      "link": "https://www.comune.torino.it/novita/comunicati/efficientamento-energetico-approvati-5-progetti-lavori-per-98-milioni-euro",
+      "data": "2026-12-15T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "b6fc9a6169f4",
+      "titolo": "Scuole paritarie, oltre 6,75 milioni di euro a sostegno della libertà di scelta educativa",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/scuole-paritarie-oltre-675-milioni-euro-sostegno-della-liberta-scelta-educativa",
+      "data": "2026-12-01T12:13:44+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "38e6a57114c5",
+      "titolo": "Nuovi investimenti per le scuole cittadine: al via interventi per 1,75 milioni di euro",
+      "link": "https://www.comune.torino.it/novita/comunicati/nuovi-investimenti-per-scuole-cittadine-al-via-interventi-per-175-milioni-euro",
+      "data": "2026-11-25T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "2ef79e240c60",
+      "titolo": "Benessere digitale, Torino adotta le raccomandazioni per bambine e bambini da 0 a 6 anni",
+      "link": "https://www.comune.torino.it/novita/comunicati/benessere-digitale-torino-adotta-raccomandazioni-per-bambine-bambini-0-6-anni",
+      "data": "2026-11-25T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "098b9a9b9814",
+      "titolo": "Il Corecom Piemonte rilancia “ONLINE, ONLIFE”",
+      "link": "https://www.cr.piemonte.it/cms/corecom/articoli/comunicati-stampa/il-corecom-piemonte-rilancia-online-onlife",
+      "data": "2026-11-23T12:53:05+00:00",
+      "fonte": "Consiglio Regionale",
+      "fonte_id": "consiglio"
+    },
+    {
+      "id": "f7dae5392ba2",
+      "titolo": "Voucher scuola, la Regione finanzia tutte le domande",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/voucher-scuola-regione-finanzia-tutte-domande",
+      "data": "2026-11-20T14:58:48+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "5ca6eb47f884",
+      "titolo": "Chicco di Grano, inaugurata la nuova sede in via Brissogne",
+      "link": "https://www.comune.torino.it/novita/comunicati/chicco-grano-inaugurata-nuova-sede-via-brissogne",
+      "data": "2026-11-20T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "90bde7fa61ac",
+      "titolo": "Efficientamento energetico per due scuole e una biblioteca: approvati lavori per 1,7 milioni di euro",
+      "link": "https://www.comune.torino.it/novita/comunicati/efficientamento-energetico-per-due-scuole-una-biblioteca-approvati-lavori-per-17",
+      "data": "2026-11-17T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "a2c0ec2b878f",
+      "titolo": "Patto per la lettura, primo incontro in Regione",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/patto-per-lettura-primo-incontro-regione",
+      "data": "2026-11-16T16:13:11+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "d7c5bb011035",
+      "titolo": "Allarme bomba nelle scuole, 463 segnalazioni in Piemonte. Il presidente Cirio: \"Vigili e pronti ad intervenire, domani scuole aperte\"",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/allarme-bomba-nelle-scuole-463-segnalazioni-piemonte-presidente-cirio-vigili-pronti-ad-intervenire",
+      "data": "2026-11-11T19:15:26+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "9a679ac52346",
+      "titolo": "Allarme bomba nelle scuole, 463 segnalazioni in Piemonte",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/allarme-bomba-nelle-scuole-463-segnalazioni-piemonte",
+      "data": "2026-11-11T19:15:26+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    }
+  ],
   "ambiente-qualita-aria": [
     {
       "id": "508cbbb8bba3",
@@ -435,104 +541,6 @@
       "fonte_id": "regione"
     }
   ],
-  "istruzione-formazione": [
-    {
-      "id": "523abf268c67",
-      "titolo": "Regione Piemonte e Fondazione Crt insieme per scuola, università e sport",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/regione-piemonte-fondazione-crt-insieme-per-scuola-universita-sport",
-      "data": "2026-12-16T14:26:31+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "5f4f5d846631",
-      "titolo": "Efficientamento energetico, approvati 5 progetti: lavori per 9,8 milioni di euro",
-      "link": "https://www.comune.torino.it/novita/comunicati/efficientamento-energetico-approvati-5-progetti-lavori-per-98-milioni-euro",
-      "data": "2026-12-15T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "b6fc9a6169f4",
-      "titolo": "Scuole paritarie, oltre 6,75 milioni di euro a sostegno della libertà di scelta educativa",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/scuole-paritarie-oltre-675-milioni-euro-sostegno-della-liberta-scelta-educativa",
-      "data": "2026-12-01T12:13:44+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "38e6a57114c5",
-      "titolo": "Nuovi investimenti per le scuole cittadine: al via interventi per 1,75 milioni di euro",
-      "link": "https://www.comune.torino.it/novita/comunicati/nuovi-investimenti-per-scuole-cittadine-al-via-interventi-per-175-milioni-euro",
-      "data": "2026-11-25T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "2ef79e240c60",
-      "titolo": "Benessere digitale, Torino adotta le raccomandazioni per bambine e bambini da 0 a 6 anni",
-      "link": "https://www.comune.torino.it/novita/comunicati/benessere-digitale-torino-adotta-raccomandazioni-per-bambine-bambini-0-6-anni",
-      "data": "2026-11-25T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "098b9a9b9814",
-      "titolo": "Il Corecom Piemonte rilancia “ONLINE, ONLIFE”",
-      "link": "https://www.cr.piemonte.it/cms/corecom/articoli/comunicati-stampa/il-corecom-piemonte-rilancia-online-onlife",
-      "data": "2026-11-23T12:53:05+00:00",
-      "fonte": "Consiglio Regionale",
-      "fonte_id": "consiglio"
-    },
-    {
-      "id": "f7dae5392ba2",
-      "titolo": "Voucher scuola, la Regione finanzia tutte le domande",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/voucher-scuola-regione-finanzia-tutte-domande",
-      "data": "2026-11-20T14:58:48+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "5ca6eb47f884",
-      "titolo": "Chicco di Grano, inaugurata la nuova sede in via Brissogne",
-      "link": "https://www.comune.torino.it/novita/comunicati/chicco-grano-inaugurata-nuova-sede-via-brissogne",
-      "data": "2026-11-20T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "90bde7fa61ac",
-      "titolo": "Efficientamento energetico per due scuole e una biblioteca: approvati lavori per 1,7 milioni di euro",
-      "link": "https://www.comune.torino.it/novita/comunicati/efficientamento-energetico-per-due-scuole-una-biblioteca-approvati-lavori-per-17",
-      "data": "2026-11-17T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "a2c0ec2b878f",
-      "titolo": "Patto per la lettura, primo incontro in Regione",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/patto-per-lettura-primo-incontro-regione",
-      "data": "2026-11-16T16:13:11+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "d7c5bb011035",
-      "titolo": "Allarme bomba nelle scuole, 463 segnalazioni in Piemonte. Il presidente Cirio: \"Vigili e pronti ad intervenire, domani scuole aperte\"",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/allarme-bomba-nelle-scuole-463-segnalazioni-piemonte-presidente-cirio-vigili-pronti-ad-intervenire",
-      "data": "2026-11-11T19:15:26+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "9a679ac52346",
-      "titolo": "Allarme bomba nelle scuole, 463 segnalazioni in Piemonte",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/allarme-bomba-nelle-scuole-463-segnalazioni-piemonte",
-      "data": "2026-11-11T19:15:26+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    }
-  ],
   "cultura-beni-culturali": [
     {
       "id": "56d514a4088a",
@@ -897,14 +905,6 @@
       "titolo": "Patto per la lettura, primo incontro in Regione",
       "link": "https://www.regione.piemonte.it/web/pinforma/notizie/patto-per-lettura-primo-incontro-regione",
       "data": "2026-11-16T16:13:11+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "4e73fabee2df",
-      "titolo": "Cultura, 1,4 milioni per sostenere altri 80 progetti",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/cultura-14-milioni-per-sostenere-altri-80-progetti",
-      "data": "2026-11-10T13:47:44+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
     }
@@ -1625,14 +1625,6 @@
       "data": "2026-11-11T15:09:00+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
-    },
-    {
-      "id": "356b886ef8bc",
-      "titolo": "Disuguaglianze di genere ai tempi dell’Intelligenza Artificiale: Palazzo Civico celebra i 10 anni della Carta d'intenti",
-      "link": "https://www.comune.torino.it/novita/comunicati/disuguaglianze-genere-ai-tempi-dellintelligenza-artificiale-palazzo-civico",
-      "data": "2026-11-11T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
     }
   ],
   "crisi-automotive": [

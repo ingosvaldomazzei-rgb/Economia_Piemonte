@@ -10,6 +10,26 @@
     "colore": "#dc2626"
   },
   {
+    "id": "3b5401388900",
+    "titolo": "Ex Biblioteca Civica Centrale, al via la procedura pubblica per dare nuova vita all'edificio di via della Cittadella",
+    "link": "https://www.comune.torino.it/novita/comunicati/ex-biblioteca-civica-centrale-al-via-procedura-pubblica-per-dare-nuova-vita",
+    "descrizione": "È stato pubblicato in Gazzetta Ufficiale il bando per l’asta pubblica con cui la Città di Torino mette a disposizione l’ex Biblioteca Civica Centrale.",
+    "data": "2026-12-19T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
+    "id": "ddc3aad925f9",
+    "titolo": "L'ex scuola di via Venaria diventa la nuova casa degli scout",
+    "link": "https://www.comune.torino.it/novita/comunicati/lex-scuola-via-venaria-diventa-nuova-casa-degli-scout",
+    "descrizione": "È stata inaugurata questo pomeriggio la nuova sede del gruppo scout CNGEI Torino 3, negli spazi dell’ex scuola Parri-Vian di via Venaria 100.",
+    "data": "2026-12-19T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
     "id": "508cbbb8bba3",
     "titolo": "Misure antismog: da domani, sabato 19 dicembre, torna il livello 0 (bianco)",
     "link": "https://www.comune.torino.it/novita/comunicati/misure-antismog-domani-sabato-19-dicembre-torna-livello-0-bianco",
@@ -23,7 +43,7 @@
     "id": "113fc290f40f",
     "titolo": "Protezione Civile, il Gruppo comunale dei Volontari festeggia i 20 anni con una cerimonia a Palazzo Civico",
     "link": "https://www.comune.torino.it/novita/comunicati/protezione-civile-gruppo-comunale-dei-volontari-festeggia-20-anni-una-cerimonia",
-    "descrizione": "Nella cerimonia ufficiale in sala Carpanini erano presenti il sindaco Stefano Lo Russo e l’assessore con delega alla Protezione civile Francesco Tresso",
+    "descrizione": "Nella cerimonia ufficiale in sala Carpanini erano presenti il sindaco Stefano Lo Russo e l’assessore con delega alla Protezione civile Francesco Tresso.",
     "data": "2026-12-18T12:00:00+00:00",
     "fonte": "Comune di Torino",
     "fonte_id": "comune_torino",
@@ -1978,25 +1998,5 @@
     "fonte": "Comune di Torino",
     "fonte_id": "comune_torino",
     "colore": "#dc2626"
-  },
-  {
-    "id": "356b886ef8bc",
-    "titolo": "Disuguaglianze di genere ai tempi dell’Intelligenza Artificiale: Palazzo Civico celebra i 10 anni della Carta d'intenti",
-    "link": "https://www.comune.torino.it/novita/comunicati/disuguaglianze-genere-ai-tempi-dellintelligenza-artificiale-palazzo-civico",
-    "descrizione": "Una giornata di confronto tra soggetti pubblici e privati, con imprese al femminile, venerdì 13 novembre in Sala Carpanini",
-    "data": "2026-11-11T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "4e73fabee2df",
-    "titolo": "Cultura, 1,4 milioni per sostenere altri 80 progetti",
-    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/cultura-14-milioni-per-sostenere-altri-80-progetti",
-    "descrizione": "Nuove risorse per circa 1,4 milioni di euro destinate a sostenere il sistema culturale piemontese. La Regione Piemonte amplia nel 2026 la platea dei beneficiari dei finanziamenti regionali attraverso lo scorrimento delle graduatorie dei bandi relativi al triennio 2025-2027, consentendo…",
-    "data": "2026-11-10T13:47:44+01:00",
-    "fonte": "Regione Piemonte",
-    "fonte_id": "regione",
-    "colore": "#2563eb"
   }
 ]
