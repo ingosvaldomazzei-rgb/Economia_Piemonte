@@ -127,30 +127,6 @@
       "data": "2026-11-17T12:00:00+00:00",
       "fonte": "Comune di Torino",
       "fonte_id": "comune_torino"
-    },
-    {
-      "id": "d7d5c891614f",
-      "titolo": "Cavalcaferrovia di corso Siracusa, da lunedì 16 novembre nuova fase di lavoro. In corso Mortara intervento sulla rete di teleriscaldamento: cambia la viabilità",
-      "link": "https://www.comune.torino.it/novita/comunicati/cavalcaferrovia-corso-siracusa-lunedi-16-novembre-nuova-fase-lavoro-corso",
-      "data": "2026-11-13T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "bc829934e7b1",
-      "titolo": "Nitto ATP Finals 2026: svelati i gironi, Cobolli sfida Alcaraz e Bolelli/Vavassori guidano il doppio",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/nitto-atp-finals-2026-svelati-gironi-cobolli-sfida-alcaraz-bolellivavassori-guidano-doppio",
-      "data": "2026-11-12T15:14:44+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "0a8b630be0da",
-      "titolo": "Nitto ATP Finals 2026, al via i primi incontri",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/nitto-atp-finals-2026-al-via-primi-incontri",
-      "data": "2026-11-12T15:14:44+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
     }
   ],
   "turismo": [
@@ -201,6 +177,202 @@
       "data": "2026-11-18T16:12:07+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
+    }
+  ],
+  "istruzione-formazione": [
+    {
+      "id": "efc68f3656a3",
+      "titolo": "Calo demografico e scuola, il Consiglio chiede uno studio sul futuro della rete scolastica",
+      "link": "https://www.comune.torino.it/novita/comunicati/calo-demografico-scuola-consiglio-chiede-uno-studio-sul-futuro-della-rete",
+      "data": "2026-12-21T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "ddc3aad925f9",
+      "titolo": "L'ex scuola di via Venaria diventa la nuova casa degli scout",
+      "link": "https://www.comune.torino.it/novita/comunicati/lex-scuola-via-venaria-diventa-nuova-casa-degli-scout",
+      "data": "2026-12-19T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "523abf268c67",
+      "titolo": "Regione Piemonte e Fondazione Crt insieme per scuola, università e sport",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/regione-piemonte-fondazione-crt-insieme-per-scuola-universita-sport",
+      "data": "2026-12-16T14:26:31+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "5f4f5d846631",
+      "titolo": "Efficientamento energetico, approvati 5 progetti: lavori per 9,8 milioni di euro",
+      "link": "https://www.comune.torino.it/novita/comunicati/efficientamento-energetico-approvati-5-progetti-lavori-per-98-milioni-euro",
+      "data": "2026-12-15T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "b6fc9a6169f4",
+      "titolo": "Scuole paritarie, oltre 6,75 milioni di euro a sostegno della libertà di scelta educativa",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/scuole-paritarie-oltre-675-milioni-euro-sostegno-della-liberta-scelta-educativa",
+      "data": "2026-12-01T12:13:44+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "38e6a57114c5",
+      "titolo": "Nuovi investimenti per le scuole cittadine: al via interventi per 1,75 milioni di euro",
+      "link": "https://www.comune.torino.it/novita/comunicati/nuovi-investimenti-per-scuole-cittadine-al-via-interventi-per-175-milioni-euro",
+      "data": "2026-11-25T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "2ef79e240c60",
+      "titolo": "Benessere digitale, Torino adotta le raccomandazioni per bambine e bambini da 0 a 6 anni",
+      "link": "https://www.comune.torino.it/novita/comunicati/benessere-digitale-torino-adotta-raccomandazioni-per-bambine-bambini-0-6-anni",
+      "data": "2026-11-25T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "098b9a9b9814",
+      "titolo": "Il Corecom Piemonte rilancia “ONLINE, ONLIFE”",
+      "link": "https://www.cr.piemonte.it/cms/corecom/articoli/comunicati-stampa/il-corecom-piemonte-rilancia-online-onlife",
+      "data": "2026-11-23T12:53:05+00:00",
+      "fonte": "Consiglio Regionale",
+      "fonte_id": "consiglio"
+    },
+    {
+      "id": "f7dae5392ba2",
+      "titolo": "Voucher scuola, la Regione finanzia tutte le domande",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/voucher-scuola-regione-finanzia-tutte-domande",
+      "data": "2026-11-20T14:58:48+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "5ca6eb47f884",
+      "titolo": "Chicco di Grano, inaugurata la nuova sede in via Brissogne",
+      "link": "https://www.comune.torino.it/novita/comunicati/chicco-grano-inaugurata-nuova-sede-via-brissogne",
+      "data": "2026-11-20T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "90bde7fa61ac",
+      "titolo": "Efficientamento energetico per due scuole e una biblioteca: approvati lavori per 1,7 milioni di euro",
+      "link": "https://www.comune.torino.it/novita/comunicati/efficientamento-energetico-per-due-scuole-una-biblioteca-approvati-lavori-per-17",
+      "data": "2026-11-17T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "a2c0ec2b878f",
+      "titolo": "Patto per la lettura, primo incontro in Regione",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/patto-per-lettura-primo-incontro-regione",
+      "data": "2026-11-16T16:13:11+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    }
+  ],
+  "enti-locali-piccoli-comuni": [
+    {
+      "id": "33c7e00a452e",
+      "titolo": "“Sospendere l’iter del nuovo Codice della Strada e concertare le nuove norme con i Comuni”",
+      "link": "https://www.comune.torino.it/novita/comunicati/sospendere-liter-nuovo-codice-della-strada-concertare-nuove-norme-comuni",
+      "data": "2026-12-21T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "1ccd27506da3",
+      "titolo": "Enti locali, oltre 4,7 milioni a sostegno della gestione associata delle funzioni comunali",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/enti-locali-oltre-47-milioni-sostegno-della-gestione-associata-delle-funzioni-comunali",
+      "data": "2026-12-16T11:46:27+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "dcbc31319521",
+      "titolo": "Evento LA PRIMA NOTTE DEL 2027 presso Inalpi Arena - Rilascio concessioni occupazione temporanea del suolo pubblico per attività di vendita di prodotti non alimentari e alimentari in occasione di concerti ed eventi",
+      "link": "https://www.comune.torino.it/novita/notizie/evento-prima-notte-2027-presso-inalpi-arena-rilascio-concessioni-occupazione",
+      "data": "2026-12-15T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "8a62851e0316",
+      "titolo": "Regioni: 1.000 esperti, ridotti tempi e arretrati della PA",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/regioni-1000-esperti-ridotti-tempi-arretrati-della-pa",
+      "data": "2026-12-15T10:00:14+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "a7b1d51e15db",
+      "titolo": "Polizia locale, dalla Regione 2 milioni a sostegno di 167 enti locali",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/polizia-locale-dalla-regione-2-milioni-sostegno-167-enti-locali",
+      "data": "2026-12-14T15:05:36+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "8cb8a55dd4aa",
+      "titolo": "Oltre 20,2 milioni per i Piani regionali anti incendi boschivi",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/oltre-202-milioni-per-piani-regionali-anti-incendi-boschivi",
+      "data": "2026-12-14T11:58:50+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "864ad3f85988",
+      "titolo": "Piemonte neve, la forza di un sistema. Le stazioni propongono 305 interventi per oltre 1,15 miliardi",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/piemonte-neve-forza-un-sistema-stazioni-propongono-305-interventi-per-oltre-115-miliardi",
+      "data": "2026-11-30T17:03:31+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "1bbc33abd230",
+      "titolo": "Le comunicazioni del sindaco in Sala Rossa sull’occupazione della bocciofila di parco Michelotti",
+      "link": "https://www.comune.torino.it/novita/comunicati/comunicazioni-sindaco-sala-rossa-sulloccupazione-della-bocciofila-parco",
+      "data": "2026-11-30T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "c0862c7dd723",
+      "titolo": "Avviso pubblico rivolto a enti e associazioni del territorio per manifestare l'interesse a partecipare alla co-progettazione delle attività da realizzare presso l'Ex Safov (via Balbo 9/b) e da inserire all'interno di un patto educativo di comunità",
+      "link": "https://www.comune.torino.it/novita/avvisi/avviso-pubblico-rivolto-enti-associazioni-territorio-per-manifestare-linteresse",
+      "data": "2026-11-24T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "098b9a9b9814",
+      "titolo": "Il Corecom Piemonte rilancia “ONLINE, ONLIFE”",
+      "link": "https://www.cr.piemonte.it/cms/corecom/articoli/comunicati-stampa/il-corecom-piemonte-rilancia-online-onlife",
+      "data": "2026-11-23T12:53:05+00:00",
+      "fonte": "Consiglio Regionale",
+      "fonte_id": "consiglio"
+    },
+    {
+      "id": "eadb6e7dda83",
+      "titolo": "Protezione Civile, Torino rinnova la Sala Unità di Crisi: nove schermi e nuove radio per gestire le emergenze anche senza le reti di comunicazione ordinarie",
+      "link": "https://www.comune.torino.it/novita/comunicati/protezione-civile-torino-rinnova-sala-unita-crisi-nove-schermi-nuove-radio-per",
+      "data": "2026-11-23T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "5ca6eb47f884",
+      "titolo": "Chicco di Grano, inaugurata la nuova sede in via Brissogne",
+      "link": "https://www.comune.torino.it/novita/comunicati/chicco-grano-inaugurata-nuova-sede-via-brissogne",
+      "data": "2026-11-20T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
     }
   ],
   "cultura-beni-culturali": [
@@ -363,96 +535,6 @@
       "data": "2026-11-20T12:00:00+00:00",
       "fonte": "Comune di Torino",
       "fonte_id": "comune_torino"
-    }
-  ],
-  "istruzione-formazione": [
-    {
-      "id": "ddc3aad925f9",
-      "titolo": "L'ex scuola di via Venaria diventa la nuova casa degli scout",
-      "link": "https://www.comune.torino.it/novita/comunicati/lex-scuola-via-venaria-diventa-nuova-casa-degli-scout",
-      "data": "2026-12-19T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "523abf268c67",
-      "titolo": "Regione Piemonte e Fondazione Crt insieme per scuola, università e sport",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/regione-piemonte-fondazione-crt-insieme-per-scuola-universita-sport",
-      "data": "2026-12-16T14:26:31+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "5f4f5d846631",
-      "titolo": "Efficientamento energetico, approvati 5 progetti: lavori per 9,8 milioni di euro",
-      "link": "https://www.comune.torino.it/novita/comunicati/efficientamento-energetico-approvati-5-progetti-lavori-per-98-milioni-euro",
-      "data": "2026-12-15T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "b6fc9a6169f4",
-      "titolo": "Scuole paritarie, oltre 6,75 milioni di euro a sostegno della libertà di scelta educativa",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/scuole-paritarie-oltre-675-milioni-euro-sostegno-della-liberta-scelta-educativa",
-      "data": "2026-12-01T12:13:44+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "38e6a57114c5",
-      "titolo": "Nuovi investimenti per le scuole cittadine: al via interventi per 1,75 milioni di euro",
-      "link": "https://www.comune.torino.it/novita/comunicati/nuovi-investimenti-per-scuole-cittadine-al-via-interventi-per-175-milioni-euro",
-      "data": "2026-11-25T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "2ef79e240c60",
-      "titolo": "Benessere digitale, Torino adotta le raccomandazioni per bambine e bambini da 0 a 6 anni",
-      "link": "https://www.comune.torino.it/novita/comunicati/benessere-digitale-torino-adotta-raccomandazioni-per-bambine-bambini-0-6-anni",
-      "data": "2026-11-25T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "098b9a9b9814",
-      "titolo": "Il Corecom Piemonte rilancia “ONLINE, ONLIFE”",
-      "link": "https://www.cr.piemonte.it/cms/corecom/articoli/comunicati-stampa/il-corecom-piemonte-rilancia-online-onlife",
-      "data": "2026-11-23T12:53:05+00:00",
-      "fonte": "Consiglio Regionale",
-      "fonte_id": "consiglio"
-    },
-    {
-      "id": "f7dae5392ba2",
-      "titolo": "Voucher scuola, la Regione finanzia tutte le domande",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/voucher-scuola-regione-finanzia-tutte-domande",
-      "data": "2026-11-20T14:58:48+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "5ca6eb47f884",
-      "titolo": "Chicco di Grano, inaugurata la nuova sede in via Brissogne",
-      "link": "https://www.comune.torino.it/novita/comunicati/chicco-grano-inaugurata-nuova-sede-via-brissogne",
-      "data": "2026-11-20T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "90bde7fa61ac",
-      "titolo": "Efficientamento energetico per due scuole e una biblioteca: approvati lavori per 1,7 milioni di euro",
-      "link": "https://www.comune.torino.it/novita/comunicati/efficientamento-energetico-per-due-scuole-una-biblioteca-approvati-lavori-per-17",
-      "data": "2026-11-17T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "a2c0ec2b878f",
-      "titolo": "Patto per la lettura, primo incontro in Regione",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/patto-per-lettura-primo-incontro-regione",
-      "data": "2026-11-16T16:13:11+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
     }
   ],
   "ambiente-qualita-aria": [
@@ -1095,96 +1177,6 @@
       "data": "2026-11-16T16:13:11+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
-    }
-  ],
-  "enti-locali-piccoli-comuni": [
-    {
-      "id": "1ccd27506da3",
-      "titolo": "Enti locali, oltre 4,7 milioni a sostegno della gestione associata delle funzioni comunali",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/enti-locali-oltre-47-milioni-sostegno-della-gestione-associata-delle-funzioni-comunali",
-      "data": "2026-12-16T11:46:27+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "dcbc31319521",
-      "titolo": "Evento LA PRIMA NOTTE DEL 2027 presso Inalpi Arena - Rilascio concessioni occupazione temporanea del suolo pubblico per attività di vendita di prodotti non alimentari e alimentari in occasione di concerti ed eventi",
-      "link": "https://www.comune.torino.it/novita/notizie/evento-prima-notte-2027-presso-inalpi-arena-rilascio-concessioni-occupazione",
-      "data": "2026-12-15T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "8a62851e0316",
-      "titolo": "Regioni: 1.000 esperti, ridotti tempi e arretrati della PA",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/regioni-1000-esperti-ridotti-tempi-arretrati-della-pa",
-      "data": "2026-12-15T10:00:14+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "a7b1d51e15db",
-      "titolo": "Polizia locale, dalla Regione 2 milioni a sostegno di 167 enti locali",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/polizia-locale-dalla-regione-2-milioni-sostegno-167-enti-locali",
-      "data": "2026-12-14T15:05:36+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "8cb8a55dd4aa",
-      "titolo": "Oltre 20,2 milioni per i Piani regionali anti incendi boschivi",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/oltre-202-milioni-per-piani-regionali-anti-incendi-boschivi",
-      "data": "2026-12-14T11:58:50+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "864ad3f85988",
-      "titolo": "Piemonte neve, la forza di un sistema. Le stazioni propongono 305 interventi per oltre 1,15 miliardi",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/piemonte-neve-forza-un-sistema-stazioni-propongono-305-interventi-per-oltre-115-miliardi",
-      "data": "2026-11-30T17:03:31+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "1bbc33abd230",
-      "titolo": "Le comunicazioni del sindaco in Sala Rossa sull’occupazione della bocciofila di parco Michelotti",
-      "link": "https://www.comune.torino.it/novita/comunicati/comunicazioni-sindaco-sala-rossa-sulloccupazione-della-bocciofila-parco",
-      "data": "2026-11-30T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "c0862c7dd723",
-      "titolo": "Avviso pubblico rivolto a enti e associazioni del territorio per manifestare l'interesse a partecipare alla co-progettazione delle attività da realizzare presso l'Ex Safov (via Balbo 9/b) e da inserire all'interno di un patto educativo di comunità",
-      "link": "https://www.comune.torino.it/novita/avvisi/avviso-pubblico-rivolto-enti-associazioni-territorio-per-manifestare-linteresse",
-      "data": "2026-11-24T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "098b9a9b9814",
-      "titolo": "Il Corecom Piemonte rilancia “ONLINE, ONLIFE”",
-      "link": "https://www.cr.piemonte.it/cms/corecom/articoli/comunicati-stampa/il-corecom-piemonte-rilancia-online-onlife",
-      "data": "2026-11-23T12:53:05+00:00",
-      "fonte": "Consiglio Regionale",
-      "fonte_id": "consiglio"
-    },
-    {
-      "id": "eadb6e7dda83",
-      "titolo": "Protezione Civile, Torino rinnova la Sala Unità di Crisi: nove schermi e nuove radio per gestire le emergenze anche senza le reti di comunicazione ordinarie",
-      "link": "https://www.comune.torino.it/novita/comunicati/protezione-civile-torino-rinnova-sala-unita-crisi-nove-schermi-nuove-radio-per",
-      "data": "2026-11-23T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "5ca6eb47f884",
-      "titolo": "Chicco di Grano, inaugurata la nuova sede in via Brissogne",
-      "link": "https://www.comune.torino.it/novita/comunicati/chicco-grano-inaugurata-nuova-sede-via-brissogne",
-      "data": "2026-11-20T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
     }
   ],
   "sociale-welfare": [
