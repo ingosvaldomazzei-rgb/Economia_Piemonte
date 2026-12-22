@@ -161,6 +161,64 @@
       "fonte_id": "comune_torino"
     }
   ],
+  "attivita-produttive": [
+    {
+      "id": "7ac3def14b49",
+      "titolo": "Sponsorizzazioni del verde pubblico: l'iniziativa continua anche nel 2027",
+      "link": "https://www.comune.torino.it/novita/notizie/sponsorizzazioni-verde-pubblico-liniziativa-continua-anche-nel-2027",
+      "data": "2026-12-22T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "bc02643ad3c6",
+      "titolo": "Distretto Aerospazio Piemonte, numeri in crescita e visione strategica",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/distretto-aerospazio-piemonte-numeri-crescita-visione-strategica",
+      "data": "2026-12-22T11:41:29+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "e1ce84c84bf2",
+      "titolo": "5G4LIVES: Torino premiata dalla Commissione europea",
+      "link": "https://www.comune.torino.it/novita/notizie/5g4lives-torino-premiata-dalla-commissione-europea",
+      "data": "2026-12-02T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "219d4aff1e3d",
+      "titolo": "A VTM 2026 oltre 5.000 B2B: Piemonte motore dell’innovazione della mobilità del futuro",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/vtm-2026-oltre-5000-b2b-piemonte-motore-dellinnovazione-della-mobilita-futuro",
+      "data": "2026-11-25T14:04:06+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "38e6a57114c5",
+      "titolo": "Nuovi investimenti per le scuole cittadine: al via interventi per 1,75 milioni di euro",
+      "link": "https://www.comune.torino.it/novita/comunicati/nuovi-investimenti-per-scuole-cittadine-al-via-interventi-per-175-milioni-euro",
+      "data": "2026-11-25T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "8caf150448b9",
+      "titolo": "A VTM i numeri del futuro della mobilità",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/vtm-numeri-futuro-della-mobilita",
+      "data": "2026-11-23T16:44:10+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "0e58ed9362da",
+      "titolo": "Torino tra i protagonisti dell’innovazione europea: 5G4LIVES finalista agli European Digital Connectivity Awards 2026.",
+      "link": "https://www.comune.torino.it/novita/notizie/torino-protagonisti-dellinnovazione-europea-5g4lives-finalista-agli-european",
+      "data": "2026-11-19T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    }
+  ],
   "sanita-regionale": [
     {
       "id": "bc02643ad3c6",
@@ -231,56 +289,6 @@
       "titolo": "Lavavetri molesto in zona Ospedale Molinette, denunciato",
       "link": "https://www.comune.torino.it/novita/comunicati/lavavetri-molesto-zona-ospedale-molinette-denunciato",
       "data": "2026-11-20T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    }
-  ],
-  "attivita-produttive": [
-    {
-      "id": "bc02643ad3c6",
-      "titolo": "Distretto Aerospazio Piemonte, numeri in crescita e visione strategica",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/distretto-aerospazio-piemonte-numeri-crescita-visione-strategica",
-      "data": "2026-12-22T11:41:29+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "e1ce84c84bf2",
-      "titolo": "5G4LIVES: Torino premiata dalla Commissione europea",
-      "link": "https://www.comune.torino.it/novita/notizie/5g4lives-torino-premiata-dalla-commissione-europea",
-      "data": "2026-12-02T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "219d4aff1e3d",
-      "titolo": "A VTM 2026 oltre 5.000 B2B: Piemonte motore dell’innovazione della mobilità del futuro",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/vtm-2026-oltre-5000-b2b-piemonte-motore-dellinnovazione-della-mobilita-futuro",
-      "data": "2026-11-25T14:04:06+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "38e6a57114c5",
-      "titolo": "Nuovi investimenti per le scuole cittadine: al via interventi per 1,75 milioni di euro",
-      "link": "https://www.comune.torino.it/novita/comunicati/nuovi-investimenti-per-scuole-cittadine-al-via-interventi-per-175-milioni-euro",
-      "data": "2026-11-25T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "8caf150448b9",
-      "titolo": "A VTM i numeri del futuro della mobilità",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/vtm-numeri-futuro-della-mobilita",
-      "data": "2026-11-23T16:44:10+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "0e58ed9362da",
-      "titolo": "Torino tra i protagonisti dell’innovazione europea: 5G4LIVES finalista agli European Digital Connectivity Awards 2026.",
-      "link": "https://www.comune.torino.it/novita/notizie/torino-protagonisti-dellinnovazione-europea-5g4lives-finalista-agli-european",
-      "data": "2026-11-19T12:00:00+00:00",
       "fonte": "Comune di Torino",
       "fonte_id": "comune_torino"
     }
@@ -629,14 +637,6 @@
       "data": "2026-11-17T12:00:00+00:00",
       "fonte": "Comune di Torino",
       "fonte_id": "comune_torino"
-    },
-    {
-      "id": "adc596c87909",
-      "titolo": "Servizio di trasporto per le persone con disabilità: via libera della Giunta alla revisione del regolamento",
-      "link": "https://www.comune.torino.it/novita/comunicati/servizio-trasporto-per-persone-disabilita-via-libera-della-giunta-alla-revisione",
-      "data": "2026-11-17T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
     }
   ],
   "turismo": [
@@ -767,14 +767,6 @@
       "titolo": "Chicco di Grano, inaugurata la nuova sede in via Brissogne",
       "link": "https://www.comune.torino.it/novita/comunicati/chicco-grano-inaugurata-nuova-sede-via-brissogne",
       "data": "2026-11-20T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "90bde7fa61ac",
-      "titolo": "Efficientamento energetico per due scuole e una biblioteca: approvati lavori per 1,7 milioni di euro",
-      "link": "https://www.comune.torino.it/novita/comunicati/efficientamento-energetico-per-due-scuole-una-biblioteca-approvati-lavori-per-17",
-      "data": "2026-11-17T12:00:00+00:00",
       "fonte": "Comune di Torino",
       "fonte_id": "comune_torino"
     }
@@ -1123,22 +1115,6 @@
       "data": "2026-11-19T09:46:39+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
-    },
-    {
-      "id": "adc596c87909",
-      "titolo": "Servizio di trasporto per le persone con disabilità: via libera della Giunta alla revisione del regolamento",
-      "link": "https://www.comune.torino.it/novita/comunicati/servizio-trasporto-per-persone-disabilita-via-libera-della-giunta-alla-revisione",
-      "data": "2026-11-17T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "debfad889580",
-      "titolo": "A Casa Tennis celebrati oltre 200 atleti piemontesi",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/casa-tennis-celebrati-oltre-200-atleti-piemontesi",
-      "data": "2026-11-17T09:39:09+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
     }
   ],
   "commercio-artigianato": [
@@ -1395,14 +1371,6 @@
       "data": "2026-11-19T15:39:26+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
-    },
-    {
-      "id": "90bde7fa61ac",
-      "titolo": "Efficientamento energetico per due scuole e una biblioteca: approvati lavori per 1,7 milioni di euro",
-      "link": "https://www.comune.torino.it/novita/comunicati/efficientamento-energetico-per-due-scuole-una-biblioteca-approvati-lavori-per-17",
-      "data": "2026-11-17T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
     }
   ],
   "pianificazione-territoriale": [
