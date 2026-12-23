@@ -10,6 +10,56 @@
     "colore": "#dc2626"
   },
   {
+    "id": "fd31f8565c63",
+    "titolo": "Una città, tanti protagonisti e protagoniste",
+    "link": "https://www.comune.torino.it/novita/comunicati/una-citta-tanti-protagonisti-protagoniste",
+    "descrizione": "Nella mattinata del 23 dicembre 2026 si è svolta nella Sala Carpanini di Palazzo Civico la tradizionale conferenza stampa di fine anno del Consiglio Comunale",
+    "data": "2026-12-23T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
+    "id": "5adf7e309447",
+    "titolo": "Laboratorio Mamme e Bebè - Biblioteca Centrale",
+    "link": "https://www.comune.torino.it/novita/notizie/laboratorio-mamme-bebe-biblioteca-centrale",
+    "descrizione": "Ciclo di incontri gratuiti per le mamme e i loro bimbi e bimbe presso lo Spazio Famiglie della nuova Biblioteca Centrale di Torino.",
+    "data": "2026-12-23T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
+    "id": "448351d9fe81",
+    "titolo": "Spina 3, via libera della giunta al completamento del Comprensorio Vitali: in arrivo oltre 6,6 milioni di euro di opere pubbliche su parco e viabilità",
+    "link": "https://www.comune.torino.it/novita/comunicati/spina-3-via-libera-della-giunta-al-completamento-comprensorio-vitali-arrivo",
+    "descrizione": "La Giunta Comunale ha approvato l’aggiornamento della convenzione urbanistica e l’adeguamento del progetto di fattibilità tecnico-economica relativi.",
+    "data": "2026-12-23T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
+    "id": "e43fdf8fbefe",
+    "titolo": "Complesso Bonafous, 300mila euro per il nuovo vivaio forestale",
+    "link": "https://www.comune.torino.it/novita/comunicati/complesso-bonafous-300mila-euro-per-nuovo-vivaio-forestale",
+    "descrizione": "La Giunta comunale, su proposta dell'assessore al Verde Francesco Tresso, ha approvato ieri il progetto di fattibilità tecnico-economica dell'intervento.",
+    "data": "2026-12-23T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
+    "id": "4eb833df8e0a",
+    "titolo": "IO SONO COSÌ- attività per famiglie",
+    "link": "https://www.comune.torino.it/novita/notizie/io-sono-cosi-attivita-per-famiglie",
+    "descrizione": "Attività per famiglie realizzata ida ITER in collaborazione con Palazzo Madama.",
+    "data": "2026-12-23T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
     "id": "7ac397ffc4f1",
     "titolo": "Villa San Remigio, i giardini accolgono il pubblico per la prima volta: al via le prenotazioni per visitare i lavori",
     "link": "https://www.regione.piemonte.it/web/pinforma/notizie/villa-san-remigio-giardini-accolgono-pubblico-per-prima-volta-al-via-prenotazioni-per-visitare",
@@ -1945,56 +1995,6 @@
     "link": "https://www.comune.torino.it/novita/comunicati/presentati-11-progetti-selezionati-dalla-citta-nella-terza-edizione-youth",
     "descrizione": "In tutto sono undici i progetti selezionati dalla Città di Torino nell’ambito della terza edizione del Youth Climate Action Fund.",
     "data": "2026-11-18T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "69b68cc70734",
-    "titolo": "Open 011, inaugurata la casa della mobilità giovanile e dell’intercultura",
-    "link": "https://www.comune.torino.it/novita/comunicati/open-011-inaugurata-casa-della-mobilita-giovanile-dellintercultura",
-    "descrizione": "È stata inaugurata questo pomeriggio Open 011, Casa della Mobilità giovanile e dell'intercultura: il rinnovato spazio di corso Venezia 11.",
-    "data": "2026-11-18T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "4ec4222e4aef",
-    "titolo": "Inflazione a Torino, i dati di ottobre: prezzi in aumento dell'1,2%, pesano i beni energetici",
-    "link": "https://www.comune.torino.it/novita/comunicati/inflazione-torino-dati-ottobre-prezzi-aumento-dell12-pesano-beni-energetici",
-    "descrizione": "L’Ufficio di Statistica della Città ha diffuso oggi i dati sui prezzi al consumo per l’intera collettività (NIC) relativi al mese di ottobre 2026.",
-    "data": "2026-11-17T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "5344f986c78b",
-    "titolo": "Spazi pubblici dedicati al ricordo di Germana Erba, Emma Strada e Vincenza Castria",
-    "link": "https://www.comune.torino.it/novita/comunicati/spazi-pubblici-dedicati-al-ricordo-germana-erba-emma-strada-vincenza-castria",
-    "descrizione": "Spazi pubblici intitolati a tre donne distintesi nei campi dell'arte, della scienza e dell'impegno sociale: Germana Erba, Emma Strada e Vincenza Castria",
-    "data": "2026-11-17T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "c15153c13826",
-    "titolo": "Torino aggiorna il regolamento su suolo pubblico e pubblicità: più semplificazioni dal 2027",
-    "link": "https://www.comune.torino.it/novita/comunicati/torino-aggiorna-regolamento-suolo-pubblico-pubblicita-piu-semplificazioni-2027",
-    "descrizione": "Questa mattina la Giunta Comunale ha approvato la delibera per l'aggiornamento del Regolamento n.395.",
-    "data": "2026-11-17T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "be123f659eef",
-    "titolo": "25 novembre, Torino rinnova il proprio impegno contro la violenza sulle donne",
-    "link": "https://www.comune.torino.it/novita/comunicati/25-novembre-torino-rinnova-proprio-impegno-contro-violenza-sulle-donne",
-    "descrizione": "Convegni, campagne di sensibilizzazione, iniziative culturali, attività rivolte ai giovani e l'illuminazione della Mole Antonelliana.",
-    "data": "2026-11-17T12:00:00+00:00",
     "fonte": "Comune di Torino",
     "fonte_id": "comune_torino",
     "colore": "#dc2626"
