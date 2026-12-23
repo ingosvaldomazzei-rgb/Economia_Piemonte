@@ -185,14 +185,6 @@
       "data": "2026-11-20T12:00:00+00:00",
       "fonte": "Comune di Torino",
       "fonte_id": "comune_torino"
-    },
-    {
-      "id": "c811260cd0c7",
-      "titolo": "Progetto Falchera. Bando pubblico di social housing",
-      "link": "https://www.comune.torino.it/novita/notizie/progetto-falchera-bando-pubblico-social-housing",
-      "data": "2026-11-18T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
     }
   ],
   "montagna": [
@@ -217,6 +209,64 @@
       "titolo": "Piemonte neve, la forza di un sistema. Le stazioni propongono 305 interventi per oltre 1,15 miliardi",
       "link": "https://www.regione.piemonte.it/web/pinforma/notizie/piemonte-neve-forza-un-sistema-stazioni-propongono-305-interventi-per-oltre-115-miliardi",
       "data": "2026-11-30T17:03:31+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    }
+  ],
+  "turismo": [
+    {
+      "id": "6dfb548a0827",
+      "titolo": "CFM - vacanze di Natale",
+      "link": "https://www.comune.torino.it/novita/avvisi/cfm-vacanze-natale",
+      "data": "2026-12-23T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "8af0250ef660",
+      "titolo": "Costituzione della proprietà superficiaria novantanovennale con vincolo di destinazione d'uso dell'immobile di proprietà comunale sito in Torino, via Giordano Bruno n. 181 (ex MOI)",
+      "link": "https://www.comune.torino.it/novita/avvisi/costituzione-della-proprieta-superficiaria-novantanovennale-vincolo-destinazione",
+      "data": "2026-12-21T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "a548110c3572",
+      "titolo": "Distretti del Commercio, nuovo bando da 5 milioni",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/distretti-commercio-nuovo-bando-5-milioni",
+      "data": "2026-12-16T11:47:16+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "1c81fd0dc69a",
+      "titolo": "Turismo, ponte dell'Immacolata da record per il Piemonte",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/turismo-ponte-dellimmacolata-record-per-piemonte",
+      "data": "2026-12-06T12:00:00+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "b87097dc5dc2",
+      "titolo": "Commercio, un nuovo bando da oltre 5 milioni",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/commercio-un-nuovo-bando-oltre-5-milioni",
+      "data": "2026-12-01T09:39:27+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "c9f6ca2bf546",
+      "titolo": "Ristrutturazione edilizia finisce in sequestro. Realizzavano mini appartamenti senza autorizzazione, scoperti dalla Polizia Locale",
+      "link": "https://www.comune.torino.it/novita/comunicati/ristrutturazione-edilizia-finisce-sequestro-realizzavano-mini-appartamenti-senza",
+      "data": "2026-11-23T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "e11f2d9253e7",
+      "titolo": "Turismo invernale, il Piemonte su Rai e Mediaset",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/turismo-invernale-piemonte-rai-mediaset",
+      "data": "2026-11-18T16:12:07+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
     }
@@ -849,56 +899,6 @@
       "titolo": "Lavoro e formazione, il Piemonte rivoluziona le politiche attive post Gol",
       "link": "https://www.regione.piemonte.it/web/pinforma/notizie/lavoro-formazione-piemonte-rivoluziona-politiche-attive-post-gol",
       "data": "2026-11-18T13:44:56+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    }
-  ],
-  "turismo": [
-    {
-      "id": "8af0250ef660",
-      "titolo": "Costituzione della proprietà superficiaria novantanovennale con vincolo di destinazione d'uso dell'immobile di proprietà comunale sito in Torino, via Giordano Bruno n. 181 (ex MOI)",
-      "link": "https://www.comune.torino.it/novita/avvisi/costituzione-della-proprieta-superficiaria-novantanovennale-vincolo-destinazione",
-      "data": "2026-12-21T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "a548110c3572",
-      "titolo": "Distretti del Commercio, nuovo bando da 5 milioni",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/distretti-commercio-nuovo-bando-5-milioni",
-      "data": "2026-12-16T11:47:16+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "1c81fd0dc69a",
-      "titolo": "Turismo, ponte dell'Immacolata da record per il Piemonte",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/turismo-ponte-dellimmacolata-record-per-piemonte",
-      "data": "2026-12-06T12:00:00+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "b87097dc5dc2",
-      "titolo": "Commercio, un nuovo bando da oltre 5 milioni",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/commercio-un-nuovo-bando-oltre-5-milioni",
-      "data": "2026-12-01T09:39:27+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "c9f6ca2bf546",
-      "titolo": "Ristrutturazione edilizia finisce in sequestro. Realizzavano mini appartamenti senza autorizzazione, scoperti dalla Polizia Locale",
-      "link": "https://www.comune.torino.it/novita/comunicati/ristrutturazione-edilizia-finisce-sequestro-realizzavano-mini-appartamenti-senza",
-      "data": "2026-11-23T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "e11f2d9253e7",
-      "titolo": "Turismo invernale, il Piemonte su Rai e Mediaset",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/turismo-invernale-piemonte-rai-mediaset",
-      "data": "2026-11-18T16:12:07+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
     }
