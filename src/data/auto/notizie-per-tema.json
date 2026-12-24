@@ -1,4 +1,78 @@
 {
+  "commercio-artigianato": [
+    {
+      "id": "127500603db7",
+      "titolo": "Avviso di aggiudicazione - Procedura negoziata n. G01118",
+      "link": "https://www.comune.torino.it/novita/avvisi/avviso-aggiudicazione-procedura-negoziata-n-g01118",
+      "data": "2026-12-24T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "a548110c3572",
+      "titolo": "Distretti del Commercio, nuovo bando da 5 milioni",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/distretti-commercio-nuovo-bando-5-milioni",
+      "data": "2026-12-16T11:47:16+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "5d69e27daf19",
+      "titolo": "Commercio: via libera dalla Giunta ai nuovi distretti urbani Torino nord e Torino sud",
+      "link": "https://www.comune.torino.it/novita/comunicati/commercio-via-libera-dalla-giunta-ai-nuovi-distretti-urbani-torino-nord-torino",
+      "data": "2026-12-15T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "788787cc5972",
+      "titolo": "Piazza Bengasi, approvato il piano per sostenere commercio e attività del quartiere",
+      "link": "https://www.comune.torino.it/novita/comunicati/piazza-bengasi-approvato-piano-per-sostenere-commercio-attivita-quartiere",
+      "data": "2026-12-10T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "980329f0247b",
+      "titolo": "Mercati rionali: aperture straordinarie per le festività natalizie 2026",
+      "link": "https://www.comune.torino.it/novita/notizie/mercati-rionali-aperture-straordinarie-per-festivita-natalizie-2026",
+      "data": "2026-12-04T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "8b9e30a62d79",
+      "titolo": "Concessione del servizio di gestione del bar ristoro sito all’interno del Palazzo del ghiaccio di via Sanremo n. 67.",
+      "link": "https://www.comune.torino.it/novita/avvisi/concessione-servizio-gestione-bar-ristoro-sito-allinterno-palazzo-ghiaccio-via",
+      "data": "2026-12-03T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "b87097dc5dc2",
+      "titolo": "Commercio, un nuovo bando da oltre 5 milioni",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/commercio-un-nuovo-bando-oltre-5-milioni",
+      "data": "2026-12-01T09:39:27+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "6f83374f1917",
+      "titolo": "Bandi per le concessioni di posteggio: incontro con le Associazioni di categoria",
+      "link": "https://www.comune.torino.it/novita/comunicati/bandi-per-concessioni-posteggio-incontro-associazioni-categoria",
+      "data": "2026-11-25T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "88538498622e",
+      "titolo": "Il Set Perfetto: presentati i numeri finali di Casa Tennis, Casa Gusto e degli eventi diffusi organizzati per le Nitto ATP Finals",
+      "link": "https://www.comune.torino.it/novita/comunicati/set-perfetto-presentati-numeri-finali-casa-tennis-casa-gusto-degli-eventi",
+      "data": "2026-11-23T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    }
+  ],
   "sociale-welfare": [
     {
       "id": "5adf7e309447",
@@ -1239,72 +1313,6 @@
       "data": "2026-11-19T09:46:39+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
-    }
-  ],
-  "commercio-artigianato": [
-    {
-      "id": "a548110c3572",
-      "titolo": "Distretti del Commercio, nuovo bando da 5 milioni",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/distretti-commercio-nuovo-bando-5-milioni",
-      "data": "2026-12-16T11:47:16+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "5d69e27daf19",
-      "titolo": "Commercio: via libera dalla Giunta ai nuovi distretti urbani Torino nord e Torino sud",
-      "link": "https://www.comune.torino.it/novita/comunicati/commercio-via-libera-dalla-giunta-ai-nuovi-distretti-urbani-torino-nord-torino",
-      "data": "2026-12-15T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "788787cc5972",
-      "titolo": "Piazza Bengasi, approvato il piano per sostenere commercio e attività del quartiere",
-      "link": "https://www.comune.torino.it/novita/comunicati/piazza-bengasi-approvato-piano-per-sostenere-commercio-attivita-quartiere",
-      "data": "2026-12-10T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "980329f0247b",
-      "titolo": "Mercati rionali: aperture straordinarie per le festività natalizie 2026",
-      "link": "https://www.comune.torino.it/novita/notizie/mercati-rionali-aperture-straordinarie-per-festivita-natalizie-2026",
-      "data": "2026-12-04T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "8b9e30a62d79",
-      "titolo": "Concessione del servizio di gestione del bar ristoro sito all’interno del Palazzo del ghiaccio di via Sanremo n. 67.",
-      "link": "https://www.comune.torino.it/novita/avvisi/concessione-servizio-gestione-bar-ristoro-sito-allinterno-palazzo-ghiaccio-via",
-      "data": "2026-12-03T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "b87097dc5dc2",
-      "titolo": "Commercio, un nuovo bando da oltre 5 milioni",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/commercio-un-nuovo-bando-oltre-5-milioni",
-      "data": "2026-12-01T09:39:27+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "6f83374f1917",
-      "titolo": "Bandi per le concessioni di posteggio: incontro con le Associazioni di categoria",
-      "link": "https://www.comune.torino.it/novita/comunicati/bandi-per-concessioni-posteggio-incontro-associazioni-categoria",
-      "data": "2026-11-25T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "88538498622e",
-      "titolo": "Il Set Perfetto: presentati i numeri finali di Casa Tennis, Casa Gusto e degli eventi diffusi organizzati per le Nitto ATP Finals",
-      "link": "https://www.comune.torino.it/novita/comunicati/set-perfetto-presentati-numeri-finali-casa-tennis-casa-gusto-degli-eventi",
-      "data": "2026-11-23T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
     }
   ],
   "agricoltura": [
