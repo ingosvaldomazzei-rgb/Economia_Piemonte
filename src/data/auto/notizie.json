@@ -10,6 +10,16 @@
     "colore": "#dc2626"
   },
   {
+    "id": "ea0c52961f77",
+    "titolo": "Torino-Lione, via libera del Cipess ai 50,1 milioni per la Valle di Susa",
+    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/torino-lione-via-libera-cipess-ai-501-milioni-per-valle-susa",
+    "descrizione": "“Il via libera del Cipess rappresenta un ulteriore importante passo avanti nel percorso di realizzazione della linea ferroviaria Torino-Lione e conferma l’attenzione del Governo nei confronti dei territori interessati dall’opera. Lo stanziamento di oltre 50 milioni di euro per finanziare…",
+    "data": "2026-12-23T14:31:59+01:00",
+    "fonte": "Regione Piemonte",
+    "fonte_id": "regione",
+    "colore": "#2563eb"
+  },
+  {
     "id": "fd31f8565c63",
     "titolo": "Una città, tanti protagonisti e protagoniste",
     "link": "https://www.comune.torino.it/novita/comunicati/una-citta-tanti-protagonisti-protagoniste",
@@ -1988,15 +1998,5 @@
     "fonte": "Regione Piemonte",
     "fonte_id": "regione",
     "colore": "#2563eb"
-  },
-  {
-    "id": "1a40dd18ff0f",
-    "titolo": "Solo sì è sì. Il consenso e i diritti delle donne, ieri e oggi",
-    "link": "https://www.comune.torino.it/novita/notizie/solo-si-si-consenso-diritti-delle-donne-ieri-oggi",
-    "descrizione": "Mercoledì 24 novembre - Convegno in occasione della Giornata Internazionale per l'eliminazione della violenza contro le donne.",
-    "data": "2026-11-18T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
   }
 ]
