@@ -125,6 +125,14 @@
       "fonte_id": "comune_torino"
     },
     {
+      "id": "2970de99add6",
+      "titolo": "Capodanno 2027 a Torino: la Prima Notte del ’27, la festa al Pala Gianni Asti e il concerto al Teatro Regio",
+      "link": "https://www.comune.torino.it/novita/comunicati/capodanno-2027-torino-prima-notte-27-festa-al-pala-gianni-asti-concerto-al",
+      "data": "2026-12-28T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
       "id": "7ac397ffc4f1",
       "titolo": "Villa San Remigio, i giardini accolgono il pubblico per la prima volta: al via le prenotazioni per visitare i lavori",
       "link": "https://www.regione.piemonte.it/web/pinforma/notizie/villa-san-remigio-giardini-accolgono-pubblico-per-prima-volta-al-via-prenotazioni-per-visitare",
@@ -267,14 +275,6 @@
       "data": "2026-11-24T12:00:00+00:00",
       "fonte": "Comune di Torino",
       "fonte_id": "comune_torino"
-    },
-    {
-      "id": "dfa31c6dd08b",
-      "titolo": "Casa Tennis e Casa Gusto: tutti i numeri del Set Perfetto",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/casa-tennis-casa-gusto-tutti-numeri-set-perfetto",
-      "data": "2026-11-23T13:55:48+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
     }
   ],
   "montagna": [
@@ -311,81 +311,15 @@
       "fonte_id": "regione"
     }
   ],
-  "commercio-artigianato": [
-    {
-      "id": "127500603db7",
-      "titolo": "Avviso di aggiudicazione - Procedura negoziata n. G01118",
-      "link": "https://www.comune.torino.it/novita/avvisi/avviso-aggiudicazione-procedura-negoziata-n-g01118",
-      "data": "2026-12-24T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "a548110c3572",
-      "titolo": "Distretti del Commercio, nuovo bando da 5 milioni",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/distretti-commercio-nuovo-bando-5-milioni",
-      "data": "2026-12-16T11:47:16+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "5d69e27daf19",
-      "titolo": "Commercio: via libera dalla Giunta ai nuovi distretti urbani Torino nord e Torino sud",
-      "link": "https://www.comune.torino.it/novita/comunicati/commercio-via-libera-dalla-giunta-ai-nuovi-distretti-urbani-torino-nord-torino",
-      "data": "2026-12-15T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "788787cc5972",
-      "titolo": "Piazza Bengasi, approvato il piano per sostenere commercio e attività del quartiere",
-      "link": "https://www.comune.torino.it/novita/comunicati/piazza-bengasi-approvato-piano-per-sostenere-commercio-attivita-quartiere",
-      "data": "2026-12-10T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "980329f0247b",
-      "titolo": "Mercati rionali: aperture straordinarie per le festività natalizie 2026",
-      "link": "https://www.comune.torino.it/novita/notizie/mercati-rionali-aperture-straordinarie-per-festivita-natalizie-2026",
-      "data": "2026-12-04T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "8b9e30a62d79",
-      "titolo": "Concessione del servizio di gestione del bar ristoro sito all’interno del Palazzo del ghiaccio di via Sanremo n. 67.",
-      "link": "https://www.comune.torino.it/novita/avvisi/concessione-servizio-gestione-bar-ristoro-sito-allinterno-palazzo-ghiaccio-via",
-      "data": "2026-12-03T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "b87097dc5dc2",
-      "titolo": "Commercio, un nuovo bando da oltre 5 milioni",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/commercio-un-nuovo-bando-oltre-5-milioni",
-      "data": "2026-12-01T09:39:27+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "6f83374f1917",
-      "titolo": "Bandi per le concessioni di posteggio: incontro con le Associazioni di categoria",
-      "link": "https://www.comune.torino.it/novita/comunicati/bandi-per-concessioni-posteggio-incontro-associazioni-categoria",
-      "data": "2026-11-25T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "88538498622e",
-      "titolo": "Il Set Perfetto: presentati i numeri finali di Casa Tennis, Casa Gusto e degli eventi diffusi organizzati per le Nitto ATP Finals",
-      "link": "https://www.comune.torino.it/novita/comunicati/set-perfetto-presentati-numeri-finali-casa-tennis-casa-gusto-degli-eventi",
-      "data": "2026-11-23T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    }
-  ],
   "sociale-welfare": [
+    {
+      "id": "62c5425d3c40",
+      "titolo": "Beni confiscati, 130mila euro per il Castelletto del Bramafame e via Bardonecchia",
+      "link": "https://www.comune.torino.it/novita/comunicati/beni-confiscati-130mila-euro-per-castelletto-bramafame-via-bardonecchia",
+      "data": "2026-12-28T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
     {
       "id": "5adf7e309447",
       "titolo": "Laboratorio Mamme e Bebè - Biblioteca Centrale",
@@ -471,6 +405,80 @@
       "titolo": "Da ex bagni pubblici a polo per l’abitare sociale e l’autonomia. Inaugurato Roccavione Hub",
       "link": "https://www.comune.torino.it/novita/comunicati/ex-bagni-pubblici-polo-per-labitare-sociale-lautonomia-inaugurato-roccavione-hub",
       "data": "2026-11-24T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    }
+  ],
+  "commercio-artigianato": [
+    {
+      "id": "127500603db7",
+      "titolo": "Avviso di aggiudicazione - Procedura negoziata n. G01118",
+      "link": "https://www.comune.torino.it/novita/avvisi/avviso-aggiudicazione-procedura-negoziata-n-g01118",
+      "data": "2026-12-24T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "a548110c3572",
+      "titolo": "Distretti del Commercio, nuovo bando da 5 milioni",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/distretti-commercio-nuovo-bando-5-milioni",
+      "data": "2026-12-16T11:47:16+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "5d69e27daf19",
+      "titolo": "Commercio: via libera dalla Giunta ai nuovi distretti urbani Torino nord e Torino sud",
+      "link": "https://www.comune.torino.it/novita/comunicati/commercio-via-libera-dalla-giunta-ai-nuovi-distretti-urbani-torino-nord-torino",
+      "data": "2026-12-15T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "788787cc5972",
+      "titolo": "Piazza Bengasi, approvato il piano per sostenere commercio e attività del quartiere",
+      "link": "https://www.comune.torino.it/novita/comunicati/piazza-bengasi-approvato-piano-per-sostenere-commercio-attivita-quartiere",
+      "data": "2026-12-10T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "980329f0247b",
+      "titolo": "Mercati rionali: aperture straordinarie per le festività natalizie 2026",
+      "link": "https://www.comune.torino.it/novita/notizie/mercati-rionali-aperture-straordinarie-per-festivita-natalizie-2026",
+      "data": "2026-12-04T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "8b9e30a62d79",
+      "titolo": "Concessione del servizio di gestione del bar ristoro sito all’interno del Palazzo del ghiaccio di via Sanremo n. 67.",
+      "link": "https://www.comune.torino.it/novita/avvisi/concessione-servizio-gestione-bar-ristoro-sito-allinterno-palazzo-ghiaccio-via",
+      "data": "2026-12-03T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "b87097dc5dc2",
+      "titolo": "Commercio, un nuovo bando da oltre 5 milioni",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/commercio-un-nuovo-bando-oltre-5-milioni",
+      "data": "2026-12-01T09:39:27+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "6f83374f1917",
+      "titolo": "Bandi per le concessioni di posteggio: incontro con le Associazioni di categoria",
+      "link": "https://www.comune.torino.it/novita/comunicati/bandi-per-concessioni-posteggio-incontro-associazioni-categoria",
+      "data": "2026-11-25T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "88538498622e",
+      "titolo": "Il Set Perfetto: presentati i numeri finali di Casa Tennis, Casa Gusto e degli eventi diffusi organizzati per le Nitto ATP Finals",
+      "link": "https://www.comune.torino.it/novita/comunicati/set-perfetto-presentati-numeri-finali-casa-tennis-casa-gusto-degli-eventi",
+      "data": "2026-11-23T12:00:00+00:00",
       "fonte": "Comune di Torino",
       "fonte_id": "comune_torino"
     }
@@ -803,14 +811,6 @@
       "titolo": "Alcotra, approvati a Nizza 24 progetti Italia- Francia",
       "link": "https://www.regione.piemonte.it/web/pinforma/notizie/alcotra-approvati-nizza-24-progetti-italia-francia",
       "data": "2026-12-07T10:00:12+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "9df94f4f04ad",
-      "titolo": "Accordo governo - Regione: 242 milioni per interventi strategici in Piemonte",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/accordo-governo-regione-242-milioni-per-interventi-strategici-piemonte",
-      "data": "2026-11-19T15:39:26+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
     }
@@ -1225,14 +1225,6 @@
       "data": "2026-11-23T16:44:10+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
-    },
-    {
-      "id": "8664f7cc2fff",
-      "titolo": "Avviati i lavori preliminari per la realizzazione della Metro 2",
-      "link": "https://www.comune.torino.it/novita/comunicati/avviati-lavori-preliminari-per-realizzazione-della-metro-2",
-      "data": "2026-11-19T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
     }
   ],
   "sport": [
@@ -1455,14 +1447,6 @@
       "data": "2026-12-10T12:00:00+00:00",
       "fonte": "Comune di Torino",
       "fonte_id": "comune_torino"
-    },
-    {
-      "id": "9df94f4f04ad",
-      "titolo": "Accordo governo - Regione: 242 milioni per interventi strategici in Piemonte",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/accordo-governo-regione-242-milioni-per-interventi-strategici-piemonte",
-      "data": "2026-11-19T15:39:26+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
     }
   ],
   "pianificazione-territoriale": [
