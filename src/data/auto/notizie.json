@@ -10,6 +10,66 @@
     "colore": "#dc2626"
   },
   {
+    "id": "beef0c9ff475",
+    "titolo": "Data Center, il Piemonte approva il disegno di legge per governare le infrastrutture della crescita digitale",
+    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/data-center-piemonte-approva-disegno-legge-per-governare-infrastrutture-della-crescita-digitale",
+    "descrizione": "La Giunta regionale ha approvato il disegno di legge che regola l’insediamento dei data center sul territorio piemontese: una normativa organica che ha l’obiettivo di accompagnare la nuova stagione di investimenti, rafforzando la competitività delle imprese, la sovranità digitale e la tutela…",
+    "data": "2026-12-29T14:27:01+01:00",
+    "fonte": "Regione Piemonte",
+    "fonte_id": "regione",
+    "colore": "#2563eb"
+  },
+  {
+    "id": "6c51027f9f78",
+    "titolo": "Pellerina, opere di miglioramento all'interno del Parco",
+    "link": "https://www.comune.torino.it/novita/notizie/pellerina-opere-miglioramento-allinterno-parco",
+    "descrizione": "Realizzate alcune opere di miglioramento degli stradini in stabilizzato all'interno del Parco Pellerina",
+    "data": "2026-12-29T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
+    "id": "d3e08a88e610",
+    "titolo": "Animali e festività",
+    "link": "https://www.comune.torino.it/novita/notizie/animali-festivita",
+    "descrizione": "I consigli della veterinaria, ma anche una riflessione della comportamentalista sulla relazione",
+    "data": "2026-12-29T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
+    "id": "8a9519982b69",
+    "titolo": "Educazione ambientale, la Regione finanzia 48 progetti per avvicinare gli studenti piemontesi al mondo delle api",
+    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/educazione-ambientale-regione-finanzia-48-progetti-per-avvicinare-gli-studenti-piemontesi-al-mondo",
+    "descrizione": "Saranno 48 le scuole piemontesi che, nel corso di quest’anno scolastico, potranno realizzare progetti di educazione ambientale partendo dalla conoscenza del mondo delle api e del loro prezioso ruolo in natura: la Regione Piemonte ha approvato gli esiti della seconda edizione del…",
+    "data": "2026-12-29T11:42:35+01:00",
+    "fonte": "Regione Piemonte",
+    "fonte_id": "regione",
+    "colore": "#2563eb"
+  },
+  {
+    "id": "7324867d64f9",
+    "titolo": "Agroalimentare, bando da 7 milioni per la promozione in area Unione Europea",
+    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/agroalimentare-bando-7-milioni-per-promozione-area-unione-europea",
+    "descrizione": "È aperto il bando della Regione Piemonte che mette a disposizione 7 milioni di euro a sostegno delle iniziative di promozione nello spazio dell’Unione europea dei prodotti agroalimentari piemontesi a marchio di qualità (Doc, Docg, Dop, Igp).…",
+    "data": "2026-12-29T10:34:36+01:00",
+    "fonte": "Regione Piemonte",
+    "fonte_id": "regione",
+    "colore": "#2563eb"
+  },
+  {
+    "id": "f0218a73c422",
+    "titolo": "Montagna, numeri record grazie agli investimenti",
+    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/montagna-numeri-record-grazie-agli-investimenti",
+    "descrizione": "La montagna è un patrimonio e un’eccellenza del Piemonte. Per celebrarla, la Regione ha scelto di riunire l’ultima seduta dell’anno della giunta in alta quota a Cesana Torinese, località delle montagne olimpiche interessata da uno dei più importanti progetti di riqualificazione e rilancio, che…",
+    "data": "2026-12-28T18:00:00+01:00",
+    "fonte": "Regione Piemonte",
+    "fonte_id": "regione",
+    "colore": "#2563eb"
+  },
+  {
     "id": "f7dbf9187bf9",
     "titolo": "Sicurezza stradale: i risultati della campagna ANCI della Polizia Locale contro alcol e droghe alla guida",
     "link": "https://www.comune.torino.it/novita/comunicati/sicurezza-stradale-risultati-della-campagna-anci-della-polizia-locale-contro",
@@ -1934,66 +1994,6 @@
     "titolo": "Lavori sulla fognatura in corso Unione Sovietica. Al via la prossima settimana riasfaltature e interventi sui marciapiedi",
     "link": "https://www.comune.torino.it/novita/comunicati/lavori-sulla-fognatura-corso-unione-sovietica-al-via-prossima-settimana",
     "descrizione": "Una riparazione della fognatura in corso Unione Sovietica, nuove riasfaltature, interventi sui marciapiedi e cantieri per la sicurezza degli incroci.",
-    "data": "2026-11-20T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "3c49ecbbe932",
-    "titolo": "Luci d’Artista, alla scoperta della 29esima edizione con i tour guidati nelle circoscrizioni",
-    "link": "https://www.comune.torino.it/novita/comunicati/luci-dartista-alla-scoperta-della-29esima-edizione-tour-guidati-nelle",
-    "descrizione": "Anche quest'anno Città di Torino e Fondazione Torino Musei organizza tour gratuiti dedicati ai residenti per ammirare le 31 installazioni.",
-    "data": "2026-11-20T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "783f6313c632",
-    "titolo": "Tennis Takes Over, Torino fa festa: sabato 21 e domenica 22 novembre una notte e una mattina tra musica, sport e cultura",
-    "link": "https://www.comune.torino.it/novita/comunicati/tennis-takes-over-torino-fa-festa-sabato-21-domenica-22-novembre-una-notte-una",
-    "descrizione": "In attesa delle ultime sfide all’Inalpi Arena, che decreteranno il campione dell’edizione 2026, Torino si prepara a vivere un altro fine settimana di festa.",
-    "data": "2026-11-20T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "9db29c9e141c",
-    "titolo": "Lavavetri molesto in zona Ospedale Molinette, denunciato",
-    "link": "https://www.comune.torino.it/novita/comunicati/lavavetri-molesto-zona-ospedale-molinette-denunciato",
-    "descrizione": "Chiedeva l’elemosina con insistenza arrivando anche, in un caso, ad atteggiamenti molesti verso una donna, che l'ha segnalato al Contact Center Polizia Locale.",
-    "data": "2026-11-20T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "e51891d676a3",
-    "titolo": "Regione e Comune in difesa del collegamento aereo Torino-Francoforte",
-    "link": "https://www.comune.torino.it/novita/comunicati/regione-comune-difesa-collegamento-aereo-torino-francoforte",
-    "descrizione": "La Regione Piemonte e la Città di Torino in una lettera firmata dal presidente Alberto Cirio e dal sindaco Stefano Lo Russo.",
-    "data": "2026-11-20T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "ffe171032648",
-    "titolo": "Notre Dame de Paris (04- 07 dicembre 2026) e concerto di Cesare Cremonini (09,10 e 12 dicembre 2026) presso Inalpi Arena - convocazione per assegnazione posteggi e rilascio concessioni temporanee",
-    "link": "https://www.comune.torino.it/novita/notizie/notre-dame-de-paris-04-07-dicembre-2026-concerto-cesare-cremonini-0910-12",
-    "descrizione": "L'assegnazione si terrà GIOVEDI' 26 NOVEMBRE alle ore 14,30 in Via Meucci, 4 , piano -1, nell’area antistante gli sportelli.",
-    "data": "2026-11-20T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "5ca6eb47f884",
-    "titolo": "Chicco di Grano, inaugurata la nuova sede in via Brissogne",
-    "link": "https://www.comune.torino.it/novita/comunicati/chicco-grano-inaugurata-nuova-sede-via-brissogne",
-    "descrizione": "Un’ex scuola dell’infanzia torna a essere un luogo dedicato alla crescita, all’educazione e alla vita della comunità. È stata inaugurata questo pomeriggio la nu",
     "data": "2026-11-20T12:00:00+00:00",
     "fonte": "Comune di Torino",
     "fonte_id": "comune_torino",
