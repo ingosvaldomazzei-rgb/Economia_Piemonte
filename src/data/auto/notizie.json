@@ -10,6 +10,36 @@
     "colore": "#dc2626"
   },
   {
+    "id": "82d4ecad47ad",
+    "titolo": "Cinema, oltre 4,2 milioni di euro per 13 nuove produzioni",
+    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/cinema-oltre-42-milioni-euro-per-13-nuove-produzioni",
+    "descrizione": "La Regione Piemonte rafforza il proprio investimento nell’industria cinematografica e audiovisiva, destinando 4.219.389,62 euro al finanziamento di 13 produzioni nell’ambito della seconda sessione 2026 del bando Piemonte Film TV Fund, sostenuto attraverso le…",
+    "data": "2026-12-30T12:10:55+01:00",
+    "fonte": "Regione Piemonte",
+    "fonte_id": "regione",
+    "colore": "#2563eb"
+  },
+  {
+    "id": "5e241972d2d8",
+    "titolo": "Iscrizioni alle scuole dell'infanzia Comunali, Statali e Convenzionate a.s. 2027/28",
+    "link": "https://www.comune.torino.it/novita/notizie/iscrizioni-alle-scuole-dellinfanzia-comunali-statali-convenzionate-as-202728",
+    "descrizione": "Il 12 gennaio 2027 si aprono le iscrizioni alle scuole dell'infanzia comunali, statali e convenzionate.",
+    "data": "2026-12-30T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
+    "id": "bb60f97990d4",
+    "titolo": "Oltre 24 milioni di euro per l'assistenza delle persone fragili",
+    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/oltre-24-milioni-euro-per-lassistenza-delle-persone-fragili",
+    "descrizione": "Ammontano a 24 milioni e 350 mila euro le risorse stanziate dalla Regione Piemonte per il 2027 a sostegno della rete dei servizi sociosanitari residenziali e semiresidenziali e delle strutture dedicate alle cure palliative. Si tratta di risorse aggiuntive che la Regione riconosce alle…",
+    "data": "2026-12-30T10:59:32+01:00",
+    "fonte": "Regione Piemonte",
+    "fonte_id": "regione",
+    "colore": "#2563eb"
+  },
+  {
     "id": "beef0c9ff475",
     "titolo": "Data Center, il Piemonte approva il disegno di legge per governare le infrastrutture della crescita digitale",
     "link": "https://www.regione.piemonte.it/web/pinforma/notizie/data-center-piemonte-approva-disegno-legge-per-governare-infrastrutture-della-crescita-digitale",
@@ -424,6 +454,16 @@
     "titolo": "In Sala Rossa l'interpellanza generale sulla bocciofila Michelotti",
     "link": "https://www.comune.torino.it/novita/comunicati/sala-rossa-linterpellanza-generale-sulla-bocciofila-michelotti",
     "descrizione": "La vicesindaca Michela Favaro è intervenuta, questo pomeriggio in Consiglio comunale, per rispondere all’interpellanza generale",
+    "data": "2026-12-21T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
+    "id": "355fb0de9367",
+    "titolo": "Chiusura natalizia dell'Ufficio Permessi di Circolazione ZTL e CUDE",
+    "link": "https://www.comune.torino.it/novita/avvisi/chiusura-natalizia-dellufficio-permessi-circolazione-ztl-cude",
+    "descrizione": "L'Ufficio resterà chiuso dal 24 dicembre 2026 al 1 gennaio 2027 compresi e mercoledì 6 gennaio",
     "data": "2026-12-21T12:00:00+00:00",
     "fonte": "Comune di Torino",
     "fonte_id": "comune_torino",
@@ -1955,46 +1995,6 @@
     "link": "https://www.comune.torino.it/novita/comunicati/catch-the-ball-flashmob-teatro-danza-via-roma",
     "descrizione": "Si è tenuto questa mattina in Via Roma, fronte Galleria San Federico, “Catch the ball!”, un flashmob di teatro-danza a cura di Andrea Carozzi.",
     "data": "2026-11-21T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "3bc4122a6a78",
-    "titolo": "Boom per il vino piemontese, cresce l'export in controtendenza con il dato nazionale",
-    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/boom-per-vino-piemontese-cresce-lexport-controtendenza-dato-nazionale",
-    "descrizione": "È boom per il vino piemontese. L'export del vino piemontese nel primo semestre 2026 viaggia in controtendenza positiva rispetto al resto d'Italia, e il Piemonte riconquista il secondo posto nazionale per valore…",
-    "data": "2026-11-20T15:14:48+01:00",
-    "fonte": "Regione Piemonte",
-    "fonte_id": "regione",
-    "colore": "#2563eb"
-  },
-  {
-    "id": "f7dae5392ba2",
-    "titolo": "Voucher scuola, la Regione finanzia tutte le domande",
-    "link": "https://www.regione.piemonte.it/web/pinforma/notizie/voucher-scuola-regione-finanzia-tutte-domande",
-    "descrizione": "Finanziato dal primo all’ultimo Voucher: la Regione Piemonte ha completato il finanziamento dei Voucher Scuola per l'anno scolastico 2026/2027. Dopo aver garantito, per la prima volta, la copertura del 100% delle domande ammissibili del Voucher B (destinato all'…",
-    "data": "2026-11-20T14:58:48+01:00",
-    "fonte": "Regione Piemonte",
-    "fonte_id": "regione",
-    "colore": "#2563eb"
-  },
-  {
-    "id": "c40f7450910f",
-    "titolo": "Un giardino per don Natale Fisanotti",
-    "link": "https://www.comune.torino.it/novita/comunicati/un-giardino-per-don-natale-fisanotti",
-    "descrizione": "Sabato 21 novembre 2026 alle ore 11 la cerimonia di intitolazione del giardino in via Ternengo angolo via Tollegno a Torino",
-    "data": "2026-11-20T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "547714305942",
-    "titolo": "Lavori sulla fognatura in corso Unione Sovietica. Al via la prossima settimana riasfaltature e interventi sui marciapiedi",
-    "link": "https://www.comune.torino.it/novita/comunicati/lavori-sulla-fognatura-corso-unione-sovietica-al-via-prossima-settimana",
-    "descrizione": "Una riparazione della fognatura in corso Unione Sovietica, nuove riasfaltature, interventi sui marciapiedi e cantieri per la sicurezza degli incroci.",
-    "data": "2026-11-20T12:00:00+00:00",
     "fonte": "Comune di Torino",
     "fonte_id": "comune_torino",
     "colore": "#dc2626"
