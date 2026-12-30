@@ -81,6 +81,154 @@
       "fonte_id": "consiglio"
     }
   ],
+  "bilancio-regionale": [
+    {
+      "id": "a17410b01685",
+      "titolo": "Lotta all’abusivismo nel settore turistico a Torino: il bilancio dei primi sei mesi di controlli contro le false guide turistiche",
+      "link": "https://www.comune.torino.it/novita/comunicati/lotta-allabusivismo-nel-settore-turistico-torino-bilancio-dei-primi-sei-mesi",
+      "data": "2026-12-30T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "f7dbf9187bf9",
+      "titolo": "Sicurezza stradale: i risultati della campagna ANCI della Polizia Locale contro alcol e droghe alla guida",
+      "link": "https://www.comune.torino.it/novita/comunicati/sicurezza-stradale-risultati-della-campagna-anci-della-polizia-locale-contro",
+      "data": "2026-12-28T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "f967cbfbe493",
+      "titolo": "Successo per il treno storico Torino-Ceres nelle Valli di Lanzo",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/successo-per-treno-storico-torino-ceres-nelle-valli-lanzo",
+      "data": "2026-12-28T09:13:09+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "a7b1d51e15db",
+      "titolo": "Polizia locale, dalla Regione 2 milioni a sostegno di 167 enti locali",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/polizia-locale-dalla-regione-2-milioni-sostegno-167-enti-locali",
+      "data": "2026-12-14T15:05:36+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "34433d0b62e2",
+      "titolo": "Approvati il Bilancio preventivo e il Documento di programmazione per il triennio 2027-29",
+      "link": "https://www.comune.torino.it/novita/comunicati/approvati-bilancio-preventivo-documento-programmazione-per-triennio-2027-29",
+      "data": "2026-12-14T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "07896bb08f09",
+      "titolo": "Dup e Bilancio di previsione finanziario 2027-2029, il dibattito in Sala Rossa",
+      "link": "https://www.comune.torino.it/novita/comunicati/dup-bilancio-previsione-finanziario-2027-2029-dibattito-sala-rossa",
+      "data": "2026-12-14T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "1f3fbdd3289b",
+      "titolo": "La relazione dell'assessora Nardelli apre la sessione di Bilancio preventivo",
+      "link": "https://www.comune.torino.it/novita/comunicati/relazione-dellassessora-nardelli-apre-sessione-bilancio-preventivo",
+      "data": "2026-12-14T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "dba0ac23b672",
+      "titolo": "Nuova Biblioteca Centrale, oltre 35mila visitatori e una festa lunga tre giorni per l’apertura",
+      "link": "https://www.comune.torino.it/novita/comunicati/nuova-biblioteca-centrale-oltre-35mila-visitatori-una-festa-lunga-tre-giorni-per",
+      "data": "2026-12-13T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "ad8a62a0909d",
+      "titolo": "Debiti fuori bilancio per 1,4 milioni, la Sala Rossa approva deliberazione",
+      "link": "https://www.comune.torino.it/novita/comunicati/debiti-fuori-bilancio-per-14-milioni-sala-rossa-approva-deliberazione",
+      "data": "2026-12-09T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "78eafc2c52a7",
+      "titolo": "Silicon Box, 9 milioni dalla Regione per le infrastrutture del sito di Novara",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/silicon-box-9-milioni-dalla-regione-per-infrastrutture-sito-novara",
+      "data": "2026-11-24T10:00:00+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "8474576c9af4",
+      "titolo": "Approvata sesta variazione al Bilancio di previsione 2026-2028",
+      "link": "https://www.comune.torino.it/novita/comunicati/approvata-sesta-variazione-al-bilancio-previsione-2026-2028",
+      "data": "2026-11-23T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    }
+  ],
+  "turismo": [
+    {
+      "id": "a17410b01685",
+      "titolo": "Lotta all’abusivismo nel settore turistico a Torino: il bilancio dei primi sei mesi di controlli contro le false guide turistiche",
+      "link": "https://www.comune.torino.it/novita/comunicati/lotta-allabusivismo-nel-settore-turistico-torino-bilancio-dei-primi-sei-mesi",
+      "data": "2026-12-30T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "6dfb548a0827",
+      "titolo": "CFM - vacanze di Natale",
+      "link": "https://www.comune.torino.it/novita/avvisi/cfm-vacanze-natale",
+      "data": "2026-12-23T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "8af0250ef660",
+      "titolo": "Costituzione della proprietà superficiaria novantanovennale con vincolo di destinazione d'uso dell'immobile di proprietà comunale sito in Torino, via Giordano Bruno n. 181 (ex MOI)",
+      "link": "https://www.comune.torino.it/novita/avvisi/costituzione-della-proprieta-superficiaria-novantanovennale-vincolo-destinazione",
+      "data": "2026-12-21T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "a548110c3572",
+      "titolo": "Distretti del Commercio, nuovo bando da 5 milioni",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/distretti-commercio-nuovo-bando-5-milioni",
+      "data": "2026-12-16T11:47:16+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "1c81fd0dc69a",
+      "titolo": "Turismo, ponte dell'Immacolata da record per il Piemonte",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/turismo-ponte-dellimmacolata-record-per-piemonte",
+      "data": "2026-12-06T12:00:00+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "b87097dc5dc2",
+      "titolo": "Commercio, un nuovo bando da oltre 5 milioni",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/commercio-un-nuovo-bando-oltre-5-milioni",
+      "data": "2026-12-01T09:39:27+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "c9f6ca2bf546",
+      "titolo": "Ristrutturazione edilizia finisce in sequestro. Realizzavano mini appartamenti senza autorizzazione, scoperti dalla Polizia Locale",
+      "link": "https://www.comune.torino.it/novita/comunicati/ristrutturazione-edilizia-finisce-sequestro-realizzavano-mini-appartamenti-senza",
+      "data": "2026-11-23T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    }
+  ],
   "sanita-regionale": [
     {
       "id": "bb60f97990d4",
@@ -843,88 +991,6 @@
       "fonte_id": "regione"
     }
   ],
-  "bilancio-regionale": [
-    {
-      "id": "f7dbf9187bf9",
-      "titolo": "Sicurezza stradale: i risultati della campagna ANCI della Polizia Locale contro alcol e droghe alla guida",
-      "link": "https://www.comune.torino.it/novita/comunicati/sicurezza-stradale-risultati-della-campagna-anci-della-polizia-locale-contro",
-      "data": "2026-12-28T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "f967cbfbe493",
-      "titolo": "Successo per il treno storico Torino-Ceres nelle Valli di Lanzo",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/successo-per-treno-storico-torino-ceres-nelle-valli-lanzo",
-      "data": "2026-12-28T09:13:09+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "a7b1d51e15db",
-      "titolo": "Polizia locale, dalla Regione 2 milioni a sostegno di 167 enti locali",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/polizia-locale-dalla-regione-2-milioni-sostegno-167-enti-locali",
-      "data": "2026-12-14T15:05:36+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "34433d0b62e2",
-      "titolo": "Approvati il Bilancio preventivo e il Documento di programmazione per il triennio 2027-29",
-      "link": "https://www.comune.torino.it/novita/comunicati/approvati-bilancio-preventivo-documento-programmazione-per-triennio-2027-29",
-      "data": "2026-12-14T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "07896bb08f09",
-      "titolo": "Dup e Bilancio di previsione finanziario 2027-2029, il dibattito in Sala Rossa",
-      "link": "https://www.comune.torino.it/novita/comunicati/dup-bilancio-previsione-finanziario-2027-2029-dibattito-sala-rossa",
-      "data": "2026-12-14T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "1f3fbdd3289b",
-      "titolo": "La relazione dell'assessora Nardelli apre la sessione di Bilancio preventivo",
-      "link": "https://www.comune.torino.it/novita/comunicati/relazione-dellassessora-nardelli-apre-sessione-bilancio-preventivo",
-      "data": "2026-12-14T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "dba0ac23b672",
-      "titolo": "Nuova Biblioteca Centrale, oltre 35mila visitatori e una festa lunga tre giorni per l’apertura",
-      "link": "https://www.comune.torino.it/novita/comunicati/nuova-biblioteca-centrale-oltre-35mila-visitatori-una-festa-lunga-tre-giorni-per",
-      "data": "2026-12-13T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "ad8a62a0909d",
-      "titolo": "Debiti fuori bilancio per 1,4 milioni, la Sala Rossa approva deliberazione",
-      "link": "https://www.comune.torino.it/novita/comunicati/debiti-fuori-bilancio-per-14-milioni-sala-rossa-approva-deliberazione",
-      "data": "2026-12-09T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "78eafc2c52a7",
-      "titolo": "Silicon Box, 9 milioni dalla Regione per le infrastrutture del sito di Novara",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/silicon-box-9-milioni-dalla-regione-per-infrastrutture-sito-novara",
-      "data": "2026-11-24T10:00:00+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "8474576c9af4",
-      "titolo": "Approvata sesta variazione al Bilancio di previsione 2026-2028",
-      "link": "https://www.comune.torino.it/novita/comunicati/approvata-sesta-variazione-al-bilancio-previsione-2026-2028",
-      "data": "2026-11-23T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    }
-  ],
   "ambiente-qualita-aria": [
     {
       "id": "4649aa629bbd",
@@ -1028,56 +1094,6 @@
       "id": "88538498622e",
       "titolo": "Il Set Perfetto: presentati i numeri finali di Casa Tennis, Casa Gusto e degli eventi diffusi organizzati per le Nitto ATP Finals",
       "link": "https://www.comune.torino.it/novita/comunicati/set-perfetto-presentati-numeri-finali-casa-tennis-casa-gusto-degli-eventi",
-      "data": "2026-11-23T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    }
-  ],
-  "turismo": [
-    {
-      "id": "6dfb548a0827",
-      "titolo": "CFM - vacanze di Natale",
-      "link": "https://www.comune.torino.it/novita/avvisi/cfm-vacanze-natale",
-      "data": "2026-12-23T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "8af0250ef660",
-      "titolo": "Costituzione della proprietà superficiaria novantanovennale con vincolo di destinazione d'uso dell'immobile di proprietà comunale sito in Torino, via Giordano Bruno n. 181 (ex MOI)",
-      "link": "https://www.comune.torino.it/novita/avvisi/costituzione-della-proprieta-superficiaria-novantanovennale-vincolo-destinazione",
-      "data": "2026-12-21T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "a548110c3572",
-      "titolo": "Distretti del Commercio, nuovo bando da 5 milioni",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/distretti-commercio-nuovo-bando-5-milioni",
-      "data": "2026-12-16T11:47:16+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "1c81fd0dc69a",
-      "titolo": "Turismo, ponte dell'Immacolata da record per il Piemonte",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/turismo-ponte-dellimmacolata-record-per-piemonte",
-      "data": "2026-12-06T12:00:00+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "b87097dc5dc2",
-      "titolo": "Commercio, un nuovo bando da oltre 5 milioni",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/commercio-un-nuovo-bando-oltre-5-milioni",
-      "data": "2026-12-01T09:39:27+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "c9f6ca2bf546",
-      "titolo": "Ristrutturazione edilizia finisce in sequestro. Realizzavano mini appartamenti senza autorizzazione, scoperti dalla Polizia Locale",
-      "link": "https://www.comune.torino.it/novita/comunicati/ristrutturazione-edilizia-finisce-sequestro-realizzavano-mini-appartamenti-senza",
       "data": "2026-11-23T12:00:00+00:00",
       "fonte": "Comune di Torino",
       "fonte_id": "comune_torino"
