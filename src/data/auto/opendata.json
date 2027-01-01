@@ -1,5 +1,5 @@
 {
-  "ultimo_aggiornamento": "2026-12-31T23:20:23",
+  "ultimo_aggiornamento": "2027-01-01T06:09:17",
   "dati_piemonte": {
     "datasets_recenti": [],
     "tags_principali": [],
@@ -8,29 +8,29 @@
   "opendata_torino": [
     {
       "dataset": "atti",
-      "anno": 2026,
-      "url": "https://servizi.comune.torino.it/consiglio/prg/documenti/documentazione/opendata/atti2026.csv",
+      "anno": 2027,
+      "url": "https://servizi.comune.torino.it/consiglio/prg/documenti/documentazione/opendata/atti2027.csv",
       "disponibile": false,
       "dimensione": "N/D"
     },
     {
       "dataset": "votazioni",
-      "anno": 2026,
-      "url": "https://servizi.comune.torino.it/consiglio/prg/documenti/documentazione/opendata/votazioni2026.csv",
+      "anno": 2027,
+      "url": "https://servizi.comune.torino.it/consiglio/prg/documenti/documentazione/opendata/votazioni2027.csv",
       "disponibile": false,
       "dimensione": "N/D"
     },
     {
       "dataset": "presenze",
-      "anno": 2026,
-      "url": "https://servizi.comune.torino.it/consiglio/prg/documenti/documentazione/opendata/presenze2026.csv",
+      "anno": 2027,
+      "url": "https://servizi.comune.torino.it/consiglio/prg/documenti/documentazione/opendata/presenze2027.csv",
       "disponibile": false,
       "dimensione": "N/D"
     },
     {
       "dataset": "sedute",
-      "anno": 2026,
-      "url": "https://servizi.comune.torino.it/consiglio/prg/documenti/documentazione/opendata/sedute2026.csv",
+      "anno": 2027,
+      "url": "https://servizi.comune.torino.it/consiglio/prg/documenti/documentazione/opendata/sedute2027.csv",
       "disponibile": false,
       "dimensione": "N/D"
     }
