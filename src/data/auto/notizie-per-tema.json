@@ -1,4 +1,78 @@
 {
+  "universita-ricerca": [
+    {
+      "id": "5b0911c1d4f0",
+      "titolo": "Concerto di Capodanno all’Inalpi Arena: oltre diecimila presenze",
+      "link": "https://www.comune.torino.it/novita/comunicati/concerto-capodanno-allinalpi-arena-oltre-diecimila-presenze",
+      "data": "2027-01-01T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "bc02643ad3c6",
+      "titolo": "Distretto Aerospazio Piemonte, numeri in crescita e visione strategica",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/distretto-aerospazio-piemonte-numeri-crescita-visione-strategica",
+      "data": "2026-12-22T11:41:29+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "9e1807fc3edf",
+      "titolo": "Sei tirocini a Bruxelles per studenti e neolaureati: arriva la nona edizione",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/sei-tirocini-bruxelles-per-studenti-neolaureati-arriva-nona-edizione",
+      "data": "2026-12-16T17:00:49+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "179f7075bb8c",
+      "titolo": "T. rex vs. T. rex: la sinergia tra Museo del Cinema e Museo Regionale di Scienze Naturali",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/t-rex-vs-t-rex-sinergia-museo-cinema-museo-regionale-scienze-naturali",
+      "data": "2026-12-16T14:46:31+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "523abf268c67",
+      "titolo": "Regione Piemonte e Fondazione Crt insieme per scuola, università e sport",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/regione-piemonte-fondazione-crt-insieme-per-scuola-universita-sport",
+      "data": "2026-12-16T14:26:31+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "0bdc20ed3389",
+      "titolo": "IRCCS Novara, visita della Commissione Ministeriale all'Azienda Ospedaliera",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/irccs-novara-visita-della-commissione-ministeriale-allazienda-ospedaliera",
+      "data": "2026-12-15T16:29:16+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "1d749844a3e6",
+      "titolo": "Diritto allo studio, borse di studio garantite al 100% degli idonei",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/diritto-allo-studio-borse-studio-garantite-al-100-degli-idonei",
+      "data": "2026-12-14T13:49:06+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    },
+    {
+      "id": "1f3fbdd3289b",
+      "titolo": "La relazione dell'assessora Nardelli apre la sessione di Bilancio preventivo",
+      "link": "https://www.comune.torino.it/novita/comunicati/relazione-dellassessora-nardelli-apre-sessione-bilancio-preventivo",
+      "data": "2026-12-14T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "836e2efabfb4",
+      "titolo": "Alcotra, approvati a Nizza 24 progetti Italia- Francia",
+      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/alcotra-approvati-nizza-24-progetti-italia-francia",
+      "data": "2026-12-07T10:00:12+01:00",
+      "fonte": "Regione Piemonte",
+      "fonte_id": "regione"
+    }
+  ],
   "sport": [
     {
       "id": "7bdd70d9cd7e",
@@ -125,6 +199,48 @@
       "titolo": "Il Set Perfetto: presentati i numeri finali di Casa Tennis, Casa Gusto e degli eventi diffusi organizzati per le Nitto ATP Finals",
       "link": "https://www.comune.torino.it/novita/comunicati/set-perfetto-presentati-numeri-finali-casa-tennis-casa-gusto-degli-eventi",
       "data": "2026-11-23T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    }
+  ],
+  "ambiente-qualita-aria": [
+    {
+      "id": "5b70dfeb9545",
+      "titolo": "Semaforo antismog: da domani, venerdì 1° gennaio, torna il livello 0 (bianco)",
+      "link": "https://www.comune.torino.it/novita/comunicati/semaforo-antismog-domani-venerdi-1deg-gennaio-torna-livello-0-bianco",
+      "data": "2026-12-31T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "4649aa629bbd",
+      "titolo": "Semaforo antismog: da domani, martedì 29 dicembre, scatta il livello 1 (arancio)",
+      "link": "https://www.comune.torino.it/novita/comunicati/semaforo-antismog-domani-martedi-29-dicembre-scatta-livello-1-arancio",
+      "data": "2026-12-28T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "508cbbb8bba3",
+      "titolo": "Misure antismog: da domani, sabato 19 dicembre, torna il livello 0 (bianco)",
+      "link": "https://www.comune.torino.it/novita/comunicati/misure-antismog-domani-sabato-19-dicembre-torna-livello-0-bianco",
+      "data": "2026-12-18T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "039be69c1fb1",
+      "titolo": "Tariffe 2027 per urbanistica, edilizia privata e ambiente urbano",
+      "link": "https://www.comune.torino.it/novita/avvisi/tariffe-2027-per-urbanistica-edilizia-privata-ambiente-urbano",
+      "data": "2026-12-18T12:00:00+00:00",
+      "fonte": "Comune di Torino",
+      "fonte_id": "comune_torino"
+    },
+    {
+      "id": "4320dd5e37e0",
+      "titolo": "Semaforo antismog: domani, giovedì 3 dicembre, scatta il livello 2 (rosso)",
+      "link": "https://www.comune.torino.it/novita/comunicati/semaforo-antismog-domani-giovedi-3-dicembre-scatta-livello-2-rosso",
+      "data": "2026-12-02T12:00:00+00:00",
       "fonte": "Comune di Torino",
       "fonte_id": "comune_torino"
     }
@@ -1121,40 +1237,6 @@
       "fonte_id": "regione"
     }
   ],
-  "ambiente-qualita-aria": [
-    {
-      "id": "4649aa629bbd",
-      "titolo": "Semaforo antismog: da domani, martedì 29 dicembre, scatta il livello 1 (arancio)",
-      "link": "https://www.comune.torino.it/novita/comunicati/semaforo-antismog-domani-martedi-29-dicembre-scatta-livello-1-arancio",
-      "data": "2026-12-28T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "508cbbb8bba3",
-      "titolo": "Misure antismog: da domani, sabato 19 dicembre, torna il livello 0 (bianco)",
-      "link": "https://www.comune.torino.it/novita/comunicati/misure-antismog-domani-sabato-19-dicembre-torna-livello-0-bianco",
-      "data": "2026-12-18T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "039be69c1fb1",
-      "titolo": "Tariffe 2027 per urbanistica, edilizia privata e ambiente urbano",
-      "link": "https://www.comune.torino.it/novita/avvisi/tariffe-2027-per-urbanistica-edilizia-privata-ambiente-urbano",
-      "data": "2026-12-18T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "4320dd5e37e0",
-      "titolo": "Semaforo antismog: domani, giovedì 3 dicembre, scatta il livello 2 (rosso)",
-      "link": "https://www.comune.torino.it/novita/comunicati/semaforo-antismog-domani-giovedi-3-dicembre-scatta-livello-2-rosso",
-      "data": "2026-12-02T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    }
-  ],
   "commercio-artigianato": [
     {
       "id": "127500603db7",
@@ -1235,72 +1317,6 @@
       "titolo": "Distretto Aerospazio Piemonte, numeri in crescita e visione strategica",
       "link": "https://www.regione.piemonte.it/web/pinforma/notizie/distretto-aerospazio-piemonte-numeri-crescita-visione-strategica",
       "data": "2026-12-22T11:41:29+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    }
-  ],
-  "universita-ricerca": [
-    {
-      "id": "bc02643ad3c6",
-      "titolo": "Distretto Aerospazio Piemonte, numeri in crescita e visione strategica",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/distretto-aerospazio-piemonte-numeri-crescita-visione-strategica",
-      "data": "2026-12-22T11:41:29+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "9e1807fc3edf",
-      "titolo": "Sei tirocini a Bruxelles per studenti e neolaureati: arriva la nona edizione",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/sei-tirocini-bruxelles-per-studenti-neolaureati-arriva-nona-edizione",
-      "data": "2026-12-16T17:00:49+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "179f7075bb8c",
-      "titolo": "T. rex vs. T. rex: la sinergia tra Museo del Cinema e Museo Regionale di Scienze Naturali",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/t-rex-vs-t-rex-sinergia-museo-cinema-museo-regionale-scienze-naturali",
-      "data": "2026-12-16T14:46:31+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "523abf268c67",
-      "titolo": "Regione Piemonte e Fondazione Crt insieme per scuola, università e sport",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/regione-piemonte-fondazione-crt-insieme-per-scuola-universita-sport",
-      "data": "2026-12-16T14:26:31+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "0bdc20ed3389",
-      "titolo": "IRCCS Novara, visita della Commissione Ministeriale all'Azienda Ospedaliera",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/irccs-novara-visita-della-commissione-ministeriale-allazienda-ospedaliera",
-      "data": "2026-12-15T16:29:16+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "1d749844a3e6",
-      "titolo": "Diritto allo studio, borse di studio garantite al 100% degli idonei",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/diritto-allo-studio-borse-studio-garantite-al-100-degli-idonei",
-      "data": "2026-12-14T13:49:06+01:00",
-      "fonte": "Regione Piemonte",
-      "fonte_id": "regione"
-    },
-    {
-      "id": "1f3fbdd3289b",
-      "titolo": "La relazione dell'assessora Nardelli apre la sessione di Bilancio preventivo",
-      "link": "https://www.comune.torino.it/novita/comunicati/relazione-dellassessora-nardelli-apre-sessione-bilancio-preventivo",
-      "data": "2026-12-14T12:00:00+00:00",
-      "fonte": "Comune di Torino",
-      "fonte_id": "comune_torino"
-    },
-    {
-      "id": "836e2efabfb4",
-      "titolo": "Alcotra, approvati a Nizza 24 progetti Italia- Francia",
-      "link": "https://www.regione.piemonte.it/web/pinforma/notizie/alcotra-approvati-nizza-24-progetti-italia-francia",
-      "data": "2026-12-07T10:00:12+01:00",
       "fonte": "Regione Piemonte",
       "fonte_id": "regione"
     }

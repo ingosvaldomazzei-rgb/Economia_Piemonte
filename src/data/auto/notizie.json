@@ -10,10 +10,30 @@
     "colore": "#dc2626"
   },
   {
+    "id": "5b0911c1d4f0",
+    "titolo": "Concerto di Capodanno all’Inalpi Arena: oltre diecimila presenze",
+    "link": "https://www.comune.torino.it/novita/comunicati/concerto-capodanno-allinalpi-arena-oltre-diecimila-presenze",
+    "descrizione": "Torino ha accolto il 2027 all’Inalpi Arena con una serata di musica dal vivo che ha riunito oltre diecimila persone per “La Prima Notte del ’27”.",
+    "data": "2027-01-01T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
     "id": "7bdd70d9cd7e",
     "titolo": "Capodanno 2027",
     "link": "https://www.comune.torino.it/novita/avvisi/capodanno-2027",
     "descrizione": "Orari, trasporto, accoglienza.",
+    "data": "2026-12-31T12:00:00+00:00",
+    "fonte": "Comune di Torino",
+    "fonte_id": "comune_torino",
+    "colore": "#dc2626"
+  },
+  {
+    "id": "5b70dfeb9545",
+    "titolo": "Semaforo antismog: da domani, venerdì 1° gennaio, torna il livello 0 (bianco)",
+    "link": "https://www.comune.torino.it/novita/comunicati/semaforo-antismog-domani-venerdi-1deg-gennaio-torna-livello-0-bianco",
+    "descrizione": "Da domani, venerdì 1° gennaio e fino a lunedì 4 gennaio 2027, le misure di limitazione del traffico torneranno al livello 0 (bianco).",
     "data": "2026-12-31T12:00:00+00:00",
     "fonte": "Comune di Torino",
     "fonte_id": "comune_torino",
@@ -1974,26 +1994,6 @@
     "titolo": "Protezione Civile, Torino rinnova la Sala Unità di Crisi: nove schermi e nuove radio per gestire le emergenze anche senza le reti di comunicazione ordinarie",
     "link": "https://www.comune.torino.it/novita/comunicati/protezione-civile-torino-rinnova-sala-unita-crisi-nove-schermi-nuove-radio-per",
     "descrizione": "Una parete di nove monitor collegati tra loro, per seguire in tempo reale i livelli dei corsi d'acqua, ricevere le immagini dei droni e collegarsi altre sale.",
-    "data": "2026-11-23T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "b093c75d437e",
-    "titolo": "Città per la Vita 2026, a Palazzo Civico l’attivista ugandese contro la pena capitale, Susan Kigula",
-    "link": "https://www.comune.torino.it/novita/comunicati/citta-per-vita-2026-palazzo-civico-lattivista-ugandese-contro-pena-capitale",
-    "descrizione": "Sedici anni nel braccio della morte da innocente, lo studio per diventare avvocata e la battaglia contro la pena di morte",
-    "data": "2026-11-23T12:00:00+00:00",
-    "fonte": "Comune di Torino",
-    "fonte_id": "comune_torino",
-    "colore": "#dc2626"
-  },
-  {
-    "id": "6ad045f6194d",
-    "titolo": "Il cibo è: all'Archivio Storico un incontro su come cambia una città attraverso il cibo",
-    "link": "https://www.comune.torino.it/novita/notizie/cibo-allarchivio-storico-un-incontro-come-cambia-una-citta-attraverso-cibo",
-    "descrizione": "Tredici parole chiave guidano il confronto fra documenti e fotografie storiche e immagini contemporanee nell’ambito della mostra \"Il gusto della storia\"",
     "data": "2026-11-23T12:00:00+00:00",
     "fonte": "Comune di Torino",
     "fonte_id": "comune_torino",
